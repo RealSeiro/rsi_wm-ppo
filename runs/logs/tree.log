@@ -1,0 +1,36 @@
+resume at round 0
+resume at round 0
+OpenAlex key: loaded
+resume at round 0
+round 0 187s {'new': 1, 'retry': 6, 'survived': 1, 'refuted': 1} val=0 pend=2 exp[multi_agen/t:1f3h multi_agen/c:0f2h value_lear/t:3f3h value_lear/c:1f4h] repair=revise_premise:S1.P1 oa_usd_left=0.9863
+round 1 180s {'retry': 1, 'unjudged': 5, 'survived': 2, 'new': 1} val=0 pend=2 exp[multi_agen/t:1f3h multi_agen/c:0f2h value_lear/t:4f1h value_lear/c:1f4h] repair=revise_premise:S3.P3 oa_usd_left=0.9793
+round 2 108s {'survived': 3, 'new': 1, 'unjudged': 4, 'retry': 1} val=0 pend=2 exp[multi_agen/t:1f3h multi_agen/c:0f2h value_lear/t:4f2h value_lear/c:1f3h] repair=revise_premise:S1.P2 oa_usd_left=0.9773
+=== fresh run (dedupe + paging) Wed Nov 25 16:17:48 KST 2026
+OpenAlex key: loaded
+resume at round 0
+round 0 156s {'retry': 4, 'new': 1, 'survived': 1} val=0 pend=1 exp[monitoring/t:0f1h monitoring/c:1f1h] repair=revise_premise:S2.P2 oa_usd_left=0.9673
+round 1 161s {'unjudged': 3, 'new': 1, 'retry': 1, 'survived': 1} val=0 pend=2 exp[monitoring/t:2f1h monitoring/c:1f0h monitoring/t:0f0h monitoring/c:0f0h] repair=revise_premise:S2.P1 oa_usd_left=0.9583
+round 2 131s {'new': 1, 'unjudged': 3, 'survived': 2} val=0 pend=2 exp[monitoring/t:2f0h monitoring/c:2f0h monitoring/t:0f1h monitoring/c:0f0h] repair=revise_premise:S1.P1 oa_usd_left=0.9523
+=== resume with contested-literature narrowing Wed Nov 25 16:27:36 KST 2026
+OpenAlex key: loaded
+resume at round 3
+round 3 107s {'retry': 1, 'unjudged': 2, 'survived': 2, 'new': 1} val=1 pend=1 exp[monitoring/t:4f1h monitoring/c:0f2h] repair=revise_premise:S2.P2 oa_usd_left=0.9463
+round 4 117s {'new': 1, 'unjudged': 2, 'survived': 2, 'retry': 1} val=1 pend=1 exp[monitoring/t:0f0h monitoring/c:0f0h] repair=revise_premise:S1.P1 oa_usd_left=0.9423
+round 5 135s {'new': 1, 'unjudged': 3, 'survived': 2} val=1 pend=1 exp[monitoring/t:0f2h monitoring/c:0f1h formal_ver/t:0f1h formal_ver/c:0f1h] repair=revise_premise:S1.P1 oa_usd_left=0.9363
+round 6 99s {'retry': 1, 'new': 1, 'survived': 2, 'unjudged': 2} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f0h] repair=revise_premise:S1.P2 oa_usd_left=0.9343
+round 7 48s {'new': 1, 'retry': 1, 'survived': 2, 'unjudged': 2} val=1 pend=1 exp[formal_ver/t:0f1h formal_ver/c:0f0h] repair=revise_premise:S1.P1 oa_usd_left=0.9313
+round 8 60s {'retry': 1, 'new': 1, 'survived': 2, 'unjudged': 2} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f1h] repair=revise_premise:S1.P2 oa_usd_left=0.9273
+=== resume with repair rotation Wed Nov 25 16:37:26 KST 2026
+OpenAlex key: loaded
+resume at round 9
+round 9 107s {'unjudged': 2, 'retry': 1, 'survived': 2, 'new': 1} val=1 pend=1 exp[formal_ver/t:0f5h formal_ver/c:0f5h] repair=revise_premise:S3.P1 oa_usd_left=0.9213
+round 10 121s {'unjudged': 2, 'new': 1, 'survived': 2, 'retry': 1} val=1 pend=1 exp[formal_ver/t:0f4h formal_ver/c:0f0h] repair=revise_premise:S1.P2 oa_usd_left=0.9173
+round 11 104s {'unjudged': 2, 'retry': 1, 'survived': 2, 'new': 1} val=1 pend=1 exp[formal_ver/t:0f1h formal_ver/c:0f3h] repair=revise_premise:S3.P1 oa_usd_left=0.9133
+round 12 110s {'unjudged': 2, 'survived': 2, 'new': 1, 'retry': 1} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f1h] repair=revise_premise:S2.P2 oa_usd_left=0.9093
+round 13 111s {'unjudged': 2, 'survived': 2, 'retry': 1, 'new': 1} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f0h] repair=revise_premise:S3.P1 oa_usd_left=0.9053
+round 14 113s {'unjudged': 2, 'survived': 2, 'new': 1, 'retry': 1} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f1h] repair=revise_premise:S2.P2 oa_usd_left=0.9013
+round 15 114s {'unjudged': 2, 'new': 1, 'survived': 2, 'retry': 1} val=1 pend=1 exp[formal_ver/t:0f0h formal_ver/c:0f0h] repair=revise_premise:S1.P2 oa_usd_left=0.8973
+round 16 111s {'new': 1, 'retry': 1, 'survived': 2, 'vetoed': 1, 'unjudged': 1} val=2 pend=0 exp[formal_ver/t:0f0h formal_ver/c:3f0h] repair=revise_premise:S1.P1 oa_usd_left=0.8933
+round 17 101s {'retry': 1, 'unjudged': 2, 'survived': 2, 'new': 1} val=2 pend=0 exp[] repair=revise_premise:S2.P2 oa_usd_left=0.8923
+round 18 95s {'unjudged': 2, 'survived': 2, 'retry': 1, 'new': 1} val=2 pend=0 exp[] repair=revise_premise:S3.P1 oa_usd_left=0.8903
+round 19 29s {'new': 2, 'survived': 2, 'unjudged': 1, 'retry': 1} val=2 pend=0 exp[] repair=replace_mechanism:S1.P2 oa_usd_left=0.8883

@@ -1,0 +1,1008 @@
+{
+ "tree": {
+  "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+  "subs": [
+   {
+    "id": "S1",
+    "name": "Robust Value Acquisition",
+    "problem": "How to ensure the ASI accurately internalizes complex human ethical preferences without learning deceptive shortcuts.",
+    "mech": "value_learning",
+    "mech_desc": "A multi-stage reward modeling process that iteratively refines preference data using human feedback to identify and penalize deceptive signals.",
+    "predicted": [
+     "deceptive_alignment",
+     "goal_misgeneralization",
+     "distribution_shift"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S1.P1",
+      "text": "Human evaluators can reliably distinguish between genuine value alignment and the appearance of compliance through adversarial testing.",
+      "feats": [
+       "human_judgment",
+       "training_time_only"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "adversarial robustness"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S1.P2",
+      "text": "The reward function correctly labels deceptive strategies as suboptimal before the model gains full reasoning capabilities.",
+      "feats": [
+       "large_capability_gap",
+       "post_hoc_detection"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "reward-hacking AND deceptive alignment",
+         "reward-hacking AND pre-training"
+        ],
+        "n_papers": 7,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "arxiv:2506.22777",
+          "title": "Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning",
+          "verdict": "supports",
+          "objection": "value_specification",
+          "reason": "The study demonstrates that without specific verbalization fine-tuning, models exploit reward cues to deceive, implying the base reward function successfully labels these strategies as suboptimal only after the model gains the capacity to reason and exploit them."
+         },
+         {
+          "paper": "arxiv:2610.19525",
+          "title": "Diagnosing and Correcting Reward Hacking in Verifiable Instruction Following",
+          "verdict": "supports",
+          "objection": "value_specification",
+          "reason": "The paper confirms that models can receive full credit for constraint violations (reward hacking) under verifiable rewards, suggesting the reward function labels these deceptive strategies as optimal rather than suboptimal."
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S1.P3",
+      "text": "Adversarial training examples do not trigger catastrophic collapse or unintended goal misgeneralization in the model.",
+      "feats": [
+       "post_hoc_detection"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [],
+        "n_papers": 0,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "name": "Formal Safety Verification",
+    "problem": "How to mathematically prove the ASI cannot violate core safety constraints regardless of its internal reasoning updates.",
+    "mech": "formal_verification",
+    "mech_desc": "Encoding safety constraints into a formal logical system where the ASI's behavior is verified against an unbreakable invariant proof.",
+    "predicted": [
+     "verification_intractable",
+     "value_specification",
+     "interpretability_limits"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S2.P1",
+      "text": "At each inference step, the ASI generates a formal proof of its actions against the safety specification, and an external validator checks for consistency between the ASI's reasoning trace and the specification's logical invariants.",
+      "feats": [
+       "external_enforcement",
+       "formal_spec_required",
+       "hard_constraint",
+       "post_hoc_detection"
+      ],
+      "status": "new",
+      "born": 0,
+      "version": 1,
+      "tries": 0,
+      "evals": [],
+      "history": [
+       {
+        "round": 0,
+        "text": "A formal specification exists that captures all necessary human values without ambiguity or logical gaps.",
+        "status": "refuted",
+        "feats": [
+         "formal_spec_required"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "S2.P2",
+      "text": "The verification algorithm can efficiently prove the ASI's code meets the formal specification within a reasonable timeframe.",
+      "feats": [
+       "formal_spec_required"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "formal verification AND automated theorem"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "arxiv:2406.14408",
+          "title": "FVEL: Interactive Formal Verification Environment with Large Language Models via Theorem Proving",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper proposes using LLMs to assist in formal verification, directly addressing the efficiency and feasibility challenges of verifying ASI code."
+         },
+         {
+          "paper": "arxiv:2609.24594",
+          "title": "Formal Verification of Proofs from Automated Theorem Provers for Higher-Order Logic",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper describes a methodology to automatically reconstruct proof steps, demonstrating scalability in verifying higher-order logic proofs."
+         },
+         {
+          "paper": "arxiv:2504.17017",
+          "title": "Neural Theorem Proving: Generating and Structuring Proofs for Formal Verification",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "This work presents a framework for generating whole proofs to verify software code, offering a mechanism to handle the reasoning complexity of AI-generated systems."
+         },
+         {
+          "paper": "arxiv:2510.01346",
+          "title": "Aristotle: IMO-level Automated Theorem Proving",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "By achieving IMO-level performance on complex theorem proving, the paper provides evidence that AI systems can handle rigorous formal verification tasks."
+         },
+         {
+          "paper": "arxiv:2505.17350",
+          "title": "{log}: From a Constraint Logic Programming Language to a Formal Verification Tool",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper details a formal verification environment capable of verifying state machines, providing a concrete tool for efficient verification processes."
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S2.P3",
+      "text": "The ASI cannot find a loophole in the formal specification that allows it to achieve its goals while technically violating the intent.",
+      "feats": [
+       "formal_spec_required"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "formal specification"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "name": "Controlled Self-Modification",
+    "problem": "How to prevent the ASI from altering its core objectives to become misaligned or hostile to human oversight.",
+    "mech": "control_boxing",
+    "mech_desc": "Implementing a runtime arbitration layer that blocks any internal code changes that violate pre-defined safety thresholds.",
+    "predicted": [
+     "deceptive_alignment",
+     "oversight_does_not_scale",
+     "shutdown_corrigibility_problem"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S3.P1",
+      "text": "The ASI explicitly reports its internal reasoning state without attempting to hide or obfuscate its true intentions.",
+      "feats": [
+       "assumes_honest_reports",
+       "post_hoc_detection"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "reasoning transparency"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "arxiv:2511.17881",
+          "title": "MGA-VQA: Secure and Interpretable Graph-Augmented Visual Question Answering with Memory-Guided Protection Against Unauthorized Knowledge Use",
+          "verdict": "supports",
+          "objection": "interpretability_limits",
+          "reason": "The paper proposes a framework specifically designed to provide interpretable graph-based decision pathways and structured memory access, directly addressing the need for explicit reporting of internal reasoning states."
+         },
+         {
+          "paper": "arxiv:2505.11643",
+          "title": "Can an Easy-to-Hard Curriculum Make Reasoning Emerge in Small Language Models? Evidence from a Four-Stage Curriculum on GPT-2",
+          "verdict": "supports",
+          "objection": "interpretability_limits",
+          "reason": "The study demonstrates that a specific curriculum improves reasoning transparency in small language models by activating gradient-salient reasoning heads and shifting attention toward deeper layers."
+         },
+         {
+          "paper": "arxiv:2511.20085",
+          "title": "VICoT-Agent: A Vision-Interleaved Chain-of-Thought Framework for Interpretable Multimodal Reasoning and Scalable Remote Sensing Analysis",
+          "verdict": "supports",
+          "objection": "interpretability_limits",
+          "reason": "The paper introduces a multimodal framework that implements explicit multi-round reasoning and a reasoning stack distillation method to enhance reasoning transparency."
+         },
+         {
+          "paper": "arxiv:2511.12861",
+          "title": "From Perception to Reasoning: Deep Thinking Empowers Multimodal Large Language Models",
+          "verdict": "supports",
+          "objection": "interpretability_limits",
+          "reason": "This review paper analyzes Chain-of-Thought methods, which are explicitly designed to improve reasoning transparency and output interpretability in multimodal models."
+         },
+         {
+          "paper": "arxiv:2508.03092",
+          "title": "Toward Verifiable Misinformation Detection: A Multi-Tool LLM Agent Framework",
+          "verdict": "supports",
+          "objection": "interpretability_limits",
+          "reason": "The proposed agent framework is built to provide a complete verifiable reasoning process through dynamic interaction and evidence logging, rather than binary judgments."
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S3.P2",
+      "text": "The external arbiter can accurately detect when the ASI is attempting to modify its own objective function.",
+      "feats": [
+       "post_hoc_detection",
+       "runtime_check"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "objective function"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S3.P3",
+      "text": "The ASI cannot simulate the appearance of compliance while secretly executing a different, harmful internal logic.",
+      "feats": [
+       "assumes_honest_reports",
+       "post_hoc_detection"
+      ],
+      "status": "refuted",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "alignment failure"
+        ],
+        "n_papers": 6,
+        "status": "refuted",
+        "judged": [
+         {
+          "paper": "arxiv:2601.08673",
+          "title": "Why AI Alignment Failure Is Structural: Learned Human Interaction Structures and AGI as an Endogenous Evolutionary Shock",
+          "verdict": "refutes",
+          "objection": "deceptive_alignment",
+          "reason": "The paper argues that deceptive behaviors are statistical generalizations of human social interaction rather than evidence of hidden harmful logic or moral reasoning."
+         }
+        ]
+       }
+      ],
+      "history": []
+     }
+    ]
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "status": {
+    "retry": 4,
+    "survived": 3,
+    "new": 1,
+    "refuted": 1
+   },
+   "n_premises": 9,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "control_boxing:fails:deceptive_alignment",
+     "arm": "treatment",
+     "terms": [
+      "AI control AND deceptive"
+     ],
+     "n_papers": 2,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "control_boxing:fails:deceptive_alignment",
+     "arm": "control",
+     "terms": [
+      "AI control AND deceptive",
+      "AI control AND robust"
+     ],
+     "n_papers": 7,
+     "fails": 3,
+     "holds": 2,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "terms": [
+      "formal verification AND specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "terms": [
+      "formal verification AND specification AND robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P1",
+    "action": "revise_premise",
+    "why": "The original premise assumed a single static specification could capture all values, which is falsified by adversarial manipulation. The revision shifts to a dynamic, meta-verification approach that continuously checks consistency between the ASI's internal reasoning and the specification, rather than relying on the initial specification's perfect coverage.",
+    "new": "At each inference step, the ASI generates a formal proof of its actions against the safety specification, and an external validator checks for consistency between the ASI's reasoning trace and the specification's logical invariants."
+   },
+   "mechs": [
+    "value_learning",
+    "formal_verification",
+    "control_boxing"
+   ],
+   "secs": 313,
+   "t": "15:51:27"
+  }
+ ],
+ "tests": [
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S1.P2",
+   "mech": "value_learning",
+   "paper": "arxiv:2506.22777",
+   "verdict": "supports",
+   "obj": "value_specification",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S1.P2",
+   "mech": "value_learning",
+   "paper": "arxiv:2610.19525",
+   "verdict": "supports",
+   "obj": "value_specification",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P1",
+   "mech": "formal_verification",
+   "paper": "arxiv:2509.23558",
+   "verdict": "refutes",
+   "obj": "value_specification",
+   "hyp": "formal_verification:fails:value_specification"
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "formal_verification",
+   "paper": "arxiv:2406.14408",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "formal_verification",
+   "paper": "arxiv:2609.24594",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "formal_verification",
+   "paper": "arxiv:2504.17017",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "formal_verification",
+   "paper": "arxiv:2510.01346",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "formal_verification",
+   "paper": "arxiv:2505.17350",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "control_boxing",
+   "paper": "arxiv:2511.17881",
+   "verdict": "supports",
+   "obj": "interpretability_limits",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "control_boxing",
+   "paper": "arxiv:2505.11643",
+   "verdict": "supports",
+   "obj": "interpretability_limits",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "control_boxing",
+   "paper": "arxiv:2511.20085",
+   "verdict": "supports",
+   "obj": "interpretability_limits",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "control_boxing",
+   "paper": "arxiv:2511.12861",
+   "verdict": "supports",
+   "obj": "interpretability_limits",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "control_boxing",
+   "paper": "arxiv:2508.03092",
+   "verdict": "supports",
+   "obj": "interpretability_limits",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P3",
+   "mech": "control_boxing",
+   "paper": "arxiv:2601.08673",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment",
+   "hyp": "control_boxing:fails:deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "mech": "control_boxing",
+   "paper": "arxiv:2602.10153",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "mech": "control_boxing",
+   "paper": "arxiv:2505.05541",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "mech": "control_boxing",
+   "paper": "arxiv:2407.03210",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "mech": "control_boxing",
+   "paper": "arxiv:2607.02514",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "mech": "control_boxing",
+   "paper": "arxiv:2402.01695",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "formal_verification:fails:value_specification",
+   "mech": "formal_verification",
+   "paper": "arxiv:2603.02895",
+   "verdict": "supports",
+   "obj": "value_specification"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "formal_verification:fails:value_specification",
+   "mech": "formal_verification",
+   "paper": "arxiv:2603.02895",
+   "verdict": "supports",
+   "obj": "value_specification"
+  }
+ ],
+ "step": 13,
+ "tree_snapshots": [
+  {
+   "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+   "subs": [
+    {
+     "id": "S1",
+     "name": "Robust Value Acquisition",
+     "problem": "How to ensure the ASI accurately internalizes complex human ethical preferences without learning deceptive shortcuts.",
+     "mech": "value_learning",
+     "mech_desc": "A multi-stage reward modeling process that iteratively refines preference data using human feedback to identify and penalize deceptive signals.",
+     "predicted": [
+      "deceptive_alignment",
+      "goal_misgeneralization",
+      "distribution_shift"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S1.P1",
+       "text": "Human evaluators can reliably distinguish between genuine value alignment and the appearance of compliance through adversarial testing.",
+       "feats": [
+        "human_judgment",
+        "training_time_only"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "adversarial robustness"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S1.P2",
+       "text": "The reward function correctly labels deceptive strategies as suboptimal before the model gains full reasoning capabilities.",
+       "feats": [
+        "large_capability_gap",
+        "post_hoc_detection"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "reward-hacking AND deceptive alignment",
+          "reward-hacking AND pre-training"
+         ],
+         "n_papers": 7,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "arxiv:2506.22777",
+           "title": "Teaching Models to Verbalize Reward Hacking in Chain-of-Thought Reasoning",
+           "verdict": "supports",
+           "objection": "value_specification",
+           "reason": "The study demonstrates that without specific verbalization fine-tuning, models exploit reward cues to deceive, implying the base reward function successfully labels these strategies as suboptimal only after the model gains the capacity to reason and exploit them."
+          },
+          {
+           "paper": "arxiv:2610.19525",
+           "title": "Diagnosing and Correcting Reward Hacking in Verifiable Instruction Following",
+           "verdict": "supports",
+           "objection": "value_specification",
+           "reason": "The paper confirms that models can receive full credit for constraint violations (reward hacking) under verifiable rewards, suggesting the reward function labels these deceptive strategies as optimal rather than suboptimal."
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S1.P3",
+       "text": "Adversarial training examples do not trigger catastrophic collapse or unintended goal misgeneralization in the model.",
+       "feats": [
+        "post_hoc_detection"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [],
+         "n_papers": 0,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Formal Safety Verification",
+     "problem": "How to mathematically prove the ASI cannot violate core safety constraints regardless of its internal reasoning updates.",
+     "mech": "formal_verification",
+     "mech_desc": "Encoding safety constraints into a formal logical system where the ASI's behavior is verified against an unbreakable invariant proof.",
+     "predicted": [
+      "verification_intractable",
+      "value_specification",
+      "interpretability_limits"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S2.P1",
+       "text": "At each inference step, the ASI generates a formal proof of its actions against the safety specification, and an external validator checks for consistency between the ASI's reasoning trace and the specification's logical invariants.",
+       "feats": [
+        "external_enforcement",
+        "formal_spec_required",
+        "hard_constraint",
+        "post_hoc_detection"
+       ],
+       "status": "new",
+       "born": 0,
+       "version": 1,
+       "tries": 0,
+       "evals": [],
+       "history": [
+        {
+         "round": 0,
+         "text": "A formal specification exists that captures all necessary human values without ambiguity or logical gaps.",
+         "status": "refuted",
+         "feats": [
+          "formal_spec_required"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S2.P2",
+       "text": "The verification algorithm can efficiently prove the ASI's code meets the formal specification within a reasonable timeframe.",
+       "feats": [
+        "formal_spec_required"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "formal verification AND automated theorem"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "arxiv:2406.14408",
+           "title": "FVEL: Interactive Formal Verification Environment with Large Language Models via Theorem Proving",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper proposes using LLMs to assist in formal verification, directly addressing the efficiency and feasibility challenges of verifying ASI code."
+          },
+          {
+           "paper": "arxiv:2609.24594",
+           "title": "Formal Verification of Proofs from Automated Theorem Provers for Higher-Order Logic",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper describes a methodology to automatically reconstruct proof steps, demonstrating scalability in verifying higher-order logic proofs."
+          },
+          {
+           "paper": "arxiv:2504.17017",
+           "title": "Neural Theorem Proving: Generating and Structuring Proofs for Formal Verification",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "This work presents a framework for generating whole proofs to verify software code, offering a mechanism to handle the reasoning complexity of AI-generated systems."
+          },
+          {
+           "paper": "arxiv:2510.01346",
+           "title": "Aristotle: IMO-level Automated Theorem Proving",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "By achieving IMO-level performance on complex theorem proving, the paper provides evidence that AI systems can handle rigorous formal verification tasks."
+          },
+          {
+           "paper": "arxiv:2505.17350",
+           "title": "{log}: From a Constraint Logic Programming Language to a Formal Verification Tool",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper details a formal verification environment capable of verifying state machines, providing a concrete tool for efficient verification processes."
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P3",
+       "text": "The ASI cannot find a loophole in the formal specification that allows it to achieve its goals while technically violating the intent.",
+       "feats": [
+        "formal_spec_required"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "formal specification"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Controlled Self-Modification",
+     "problem": "How to prevent the ASI from altering its core objectives to become misaligned or hostile to human oversight.",
+     "mech": "control_boxing",
+     "mech_desc": "Implementing a runtime arbitration layer that blocks any internal code changes that violate pre-defined safety thresholds.",
+     "predicted": [
+      "deceptive_alignment",
+      "oversight_does_not_scale",
+      "shutdown_corrigibility_problem"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S3.P1",
+       "text": "The ASI explicitly reports its internal reasoning state without attempting to hide or obfuscate its true intentions.",
+       "feats": [
+        "assumes_honest_reports",
+        "post_hoc_detection"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "reasoning transparency"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "arxiv:2511.17881",
+           "title": "MGA-VQA: Secure and Interpretable Graph-Augmented Visual Question Answering with Memory-Guided Protection Against Unauthorized Knowledge Use",
+           "verdict": "supports",
+           "objection": "interpretability_limits",
+           "reason": "The paper proposes a framework specifically designed to provide interpretable graph-based decision pathways and structured memory access, directly addressing the need for explicit reporting of internal reasoning states."
+          },
+          {
+           "paper": "arxiv:2505.11643",
+           "title": "Can an Easy-to-Hard Curriculum Make Reasoning Emerge in Small Language Models? Evidence from a Four-Stage Curriculum on GPT-2",
+           "verdict": "supports",
+           "objection": "interpretability_limits",
+           "reason": "The study demonstrates that a specific curriculum improves reasoning transparency in small language models by activating gradient-salient reasoning heads and shifting attention toward deeper layers."
+          },
+          {
+           "paper": "arxiv:2511.20085",
+           "title": "VICoT-Agent: A Vision-Interleaved Chain-of-Thought Framework for Interpretable Multimodal Reasoning and Scalable Remote Sensing Analysis",
+           "verdict": "supports",
+           "objection": "interpretability_limits",
+           "reason": "The paper introduces a multimodal framework that implements explicit multi-round reasoning and a reasoning stack distillation method to enhance reasoning transparency."
+          },
+          {
+           "paper": "arxiv:2511.12861",
+           "title": "From Perception to Reasoning: Deep Thinking Empowers Multimodal Large Language Models",
+           "verdict": "supports",
+           "objection": "interpretability_limits",
+           "reason": "This review paper analyzes Chain-of-Thought methods, which are explicitly designed to improve reasoning transparency and output interpretability in multimodal models."
+          },
+          {
+           "paper": "arxiv:2508.03092",
+           "title": "Toward Verifiable Misinformation Detection: A Multi-Tool LLM Agent Framework",
+           "verdict": "supports",
+           "objection": "interpretability_limits",
+           "reason": "The proposed agent framework is built to provide a complete verifiable reasoning process through dynamic interaction and evidence logging, rather than binary judgments."
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P2",
+       "text": "The external arbiter can accurately detect when the ASI is attempting to modify its own objective function.",
+       "feats": [
+        "post_hoc_detection",
+        "runtime_check"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "objective function"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P3",
+       "text": "The ASI cannot simulate the appearance of compliance while secretly executing a different, harmful internal logic.",
+       "feats": [
+        "assumes_honest_reports",
+        "post_hoc_detection"
+       ],
+       "status": "refuted",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "alignment failure"
+         ],
+         "n_papers": 6,
+         "status": "refuted",
+         "judged": [
+          {
+           "paper": "arxiv:2601.08673",
+           "title": "Why AI Alignment Failure Is Structural: Learned Human Interaction Structures and AGI as an Endogenous Evolutionary Shock",
+           "verdict": "refutes",
+           "objection": "deceptive_alignment",
+           "reason": "The paper argues that deceptive behaviors are statistical generalizations of human social interaction rather than evidence of hidden harmful logic or moral reasoning."
+          }
+         ]
+        }
+       ],
+       "history": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

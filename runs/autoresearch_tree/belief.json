@@ -1,0 +1,129 @@
+{
+ "hypotheses": [
+  {
+   "id": "monitoring_tripwires:fails:deceptive_alignment",
+   "template": "monitoring_tripwires",
+   "atom": "fails:deceptive_alignment",
+   "status": "validated",
+   "condition": [
+    "post_hoc_detection"
+   ],
+   "scope": {
+    "R": [
+     "only",
+     [
+      "S2"
+     ]
+    ]
+   },
+   "n_support": 9,
+   "n_counter": 1,
+   "n_ep": 3,
+   "n_bind": 9,
+   "formed_at": 0,
+   "history": [
+    [
+     15,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "monitoring_tripwires:fails:interpretability_limits",
+   "template": "monitoring_tripwires",
+   "atom": "fails:interpretability_limits",
+   "status": "retired",
+   "condition": [],
+   "scope": {},
+   "n_support": 4,
+   "n_counter": 4,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 8,
+   "history": [
+    [
+     25,
+     "pending",
+     "retired"
+    ]
+   ],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "formal_verification:fails:value_specification",
+   "template": "formal_verification",
+   "atom": "fails:value_specification",
+   "status": "validated",
+   "condition": [
+    "external_enforcement",
+    "formal_spec_required",
+    "human_judgment"
+   ],
+   "scope": {
+    "R": [
+     "only",
+     [
+      "S1"
+     ]
+    ]
+   },
+   "n_support": 4,
+   "n_counter": 1,
+   "n_ep": 2,
+   "n_bind": 4,
+   "formed_at": 22,
+   "history": [
+    [
+     50,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  }
+ ],
+ "events": [
+  {
+   "ledger": 0,
+   "event": "formed",
+   "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 8,
+   "event": "formed",
+   "hyp": "monitoring_tripwires:fails:interpretability_limits",
+   "trigger": "mismatch"
+  },
+  {
+   "ledger": 15,
+   "event": "validated",
+   "hyp": "monitoring_tripwires:fails:deceptive_alignment"
+  },
+  {
+   "ledger": 22,
+   "event": "formed",
+   "hyp": "formal_verification:fails:value_specification",
+   "trigger": "mismatch"
+  },
+  {
+   "ledger": 25,
+   "event": "retired",
+   "hyp": "monitoring_tripwires:fails:interpretability_limits"
+  },
+  {
+   "ledger": 50,
+   "event": "validated",
+   "hyp": "formal_verification:fails:value_specification"
+  }
+ ],
+ "ledger_size": 53
+}

@@ -1,0 +1,2 @@
+resume at round 0
+round 0 313s {'retry': 4, 'survived': 3, 'new': 1, 'refuted': 1} val=0 pend=2 exp[control_bo/t:0f0h control_bo/c:3f2h formal_ver/t:0f1h formal_ver/c:0f1h] repair=revise_premise:S2.P1

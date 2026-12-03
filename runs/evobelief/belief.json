@@ -1,0 +1,670 @@
+{
+ "hypotheses": [
+  {
+   "id": "goto:at_R",
+   "template": "goto",
+   "atom": "at_R",
+   "status": "validated",
+   "condition": [
+    "~R_closed",
+    "~R_here",
+    "~R_on",
+    "~at_R"
+   ],
+   "scope": {
+    "R": [
+     "any",
+     [
+      "countertop",
+      "shelf"
+     ]
+    ]
+   },
+   "n_support": 1128,
+   "n_counter": 2,
+   "n_ep": 128,
+   "n_bind": 28,
+   "formed_at": 0,
+   "history": [
+    [
+     5,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 157,
+   "changed": 70,
+   "confirmed": 157
+  },
+  {
+   "id": "goto:contents_seen",
+   "template": "goto",
+   "atom": "contents_seen",
+   "status": "validated",
+   "condition": [
+    "~R_closed",
+    "~R_here",
+    "~R_on",
+    "~R_open",
+    "~at_R"
+   ],
+   "scope": {
+    "R": [
+     "any",
+     [
+      "cabinet",
+      "countertop",
+      "drawer",
+      "fridge",
+      "microwave",
+      "safe",
+      "shelf"
+     ]
+    ]
+   },
+   "n_support": 1120,
+   "n_counter": 7,
+   "n_ep": 94,
+   "n_bind": 16,
+   "formed_at": 0,
+   "history": [
+    [
+     5,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 3,
+   "changed": 3,
+   "confirmed": 3
+  },
+  {
+   "id": "take:holding_O",
+   "template": "take",
+   "atom": "holding_O",
+   "status": "validated",
+   "condition": [
+    "handempty",
+    "~O_clean",
+    "~R_closed",
+    "~R_on",
+    "~holding_O"
+   ],
+   "scope": {
+    "O": [
+     "any",
+     [
+      "pan"
+     ]
+    ],
+    "R": [
+     "any",
+     [
+      "stoveburner"
+     ]
+    ]
+   },
+   "n_support": 113,
+   "n_counter": 1,
+   "n_ep": 71,
+   "n_bind": 77,
+   "formed_at": 1,
+   "history": [
+    [
+     12,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 76,
+   "changed": 7,
+   "confirmed": 76
+  },
+  {
+   "id": "use:R_on",
+   "template": "use",
+   "atom": "R_on",
+   "status": "pending",
+   "condition": [
+    "R_here",
+    "~R_closed",
+    "~R_open",
+    "~at_R"
+   ],
+   "scope": {
+    "R": [
+     "only",
+     [
+      "desklamp"
+     ]
+    ]
+   },
+   "n_support": 22,
+   "n_counter": 0,
+   "n_ep": 17,
+   "n_bind": 1,
+   "formed_at": 4,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "move:O_in_R",
+   "template": "move",
+   "atom": "O_in_R",
+   "status": "validated",
+   "condition": [
+    "R_here",
+    "at_R",
+    "holding_O",
+    "~R_closed",
+    "~R_on",
+    "~handempty"
+   ],
+   "scope": {
+    "O": [
+     "any",
+     []
+    ],
+    "R": [
+     "any",
+     []
+    ]
+   },
+   "n_support": 60,
+   "n_counter": 0,
+   "n_ep": 34,
+   "n_bind": 48,
+   "formed_at": 146,
+   "history": [
+    [
+     175,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 105,
+   "changed": 6,
+   "confirmed": 104
+  },
+  {
+   "id": "goto:closed_seen",
+   "template": "goto",
+   "atom": "closed_seen",
+   "status": "validated",
+   "condition": [
+    "~R_closed",
+    "~R_here",
+    "~R_on",
+    "~R_open",
+    "~at_R"
+   ],
+   "scope": {
+    "R": [
+     "any",
+     [
+      "armchair",
+      "bed",
+      "cabinet",
+      "coffeemachine",
+      "countertop",
+      "desk",
+      "dresser",
+      "garbagecan",
+      "handtowelholder",
+      "shelf",
+      "sidetable",
+      "sinkbasin",
+      "sofa",
+      "stoveburner",
+      "toilet"
+     ]
+    ]
+   },
+   "n_support": 145,
+   "n_counter": 15,
+   "n_ep": 63,
+   "n_bind": 6,
+   "formed_at": 207,
+   "history": [
+    [
+     221,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 18,
+   "changed": 7,
+   "confirmed": 16
+  },
+  {
+   "id": "open:R_open",
+   "template": "open",
+   "atom": "R_open",
+   "status": "validated",
+   "condition": [
+    "R_closed",
+    "R_here",
+    "at_R",
+    "~R_on",
+    "~R_open"
+   ],
+   "scope": {
+    "R": [
+     "any",
+     []
+    ]
+   },
+   "n_support": 129,
+   "n_counter": 0,
+   "n_ep": 80,
+   "n_bind": 12,
+   "formed_at": 208,
+   "history": [
+    [
+     222,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 18,
+   "changed": 1,
+   "confirmed": 18
+  },
+  {
+   "id": "open:contents_seen",
+   "template": "open",
+   "atom": "contents_seen",
+   "status": "validated",
+   "condition": [
+    "R_closed",
+    "R_here",
+    "at_R",
+    "~R_on",
+    "~R_open"
+   ],
+   "scope": {
+    "R": [
+     "any",
+     []
+    ]
+   },
+   "n_support": 147,
+   "n_counter": 0,
+   "n_ep": 88,
+   "n_bind": 12,
+   "formed_at": 208,
+   "history": [
+    [
+     222,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "goto:noeffect",
+   "template": "goto",
+   "atom": "noeffect",
+   "status": "retired",
+   "condition": [],
+   "scope": {},
+   "n_support": 6,
+   "n_counter": 2,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 332,
+   "history": [
+    [
+     632,
+     "pending",
+     "retired"
+    ]
+   ],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "clean:O_clean",
+   "template": "clean",
+   "atom": "O_clean",
+   "status": "validated",
+   "condition": [
+    "R_here",
+    "at_R",
+    "holding_O",
+    "~O_clean",
+    "~O_cool",
+    "~O_hot",
+    "~O_in_R",
+    "~R_closed",
+    "~R_on",
+    "~R_open",
+    "~handempty"
+   ],
+   "scope": {
+    "O": [
+     "any",
+     []
+    ],
+    "R": [
+     "only",
+     [
+      "sinkbasin"
+     ]
+    ]
+   },
+   "n_support": 11,
+   "n_counter": 0,
+   "n_ep": 11,
+   "n_bind": 9,
+   "formed_at": 510,
+   "history": [
+    [
+     538,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 17,
+   "changed": 0,
+   "confirmed": 17
+  },
+  {
+   "id": "cool:O_cool",
+   "template": "cool",
+   "atom": "O_cool",
+   "status": "validated",
+   "condition": [
+    "R_here",
+    "R_open",
+    "at_R",
+    "holding_O",
+    "~O_clean",
+    "~O_hot",
+    "~O_in_R",
+    "~R_closed",
+    "~R_on",
+    "~handempty"
+   ],
+   "scope": {
+    "O": [
+     "any",
+     []
+    ],
+    "R": [
+     "only",
+     [
+      "fridge"
+     ]
+    ]
+   },
+   "n_support": 11,
+   "n_counter": 0,
+   "n_ep": 8,
+   "n_bind": 6,
+   "formed_at": 893,
+   "history": [
+    [
+     922,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 11,
+   "changed": 1,
+   "confirmed": 11
+  },
+  {
+   "id": "cool:noeffect",
+   "template": "cool",
+   "atom": "noeffect",
+   "status": "pending",
+   "condition": [
+    "R_here",
+    "R_open",
+    "at_R",
+    "~O_clean",
+    "~O_cool",
+    "~O_hot",
+    "~O_in_R",
+    "~R_closed",
+    "~R_on",
+    "~handempty",
+    "~holding_O"
+   ],
+   "scope": {
+    "O": [
+     "only",
+     [
+      "pan"
+     ]
+    ],
+    "R": [
+     "only",
+     [
+      "fridge"
+     ]
+    ]
+   },
+   "n_support": 1,
+   "n_counter": 0,
+   "n_ep": 1,
+   "n_bind": 1,
+   "formed_at": 1008,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "take:noeffect",
+   "template": "take",
+   "atom": "noeffect",
+   "status": "pending",
+   "condition": [],
+   "scope": {},
+   "n_support": 0,
+   "n_counter": 0,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 1012,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "heat:O_hot",
+   "template": "heat",
+   "atom": "O_hot",
+   "status": "validated",
+   "condition": [
+    "R_here",
+    "R_open",
+    "at_R",
+    "holding_O",
+    "~O_clean",
+    "~O_cool",
+    "~O_in_R",
+    "~R_closed",
+    "~R_on",
+    "~handempty"
+   ],
+   "scope": {
+    "O": [
+     "any",
+     []
+    ],
+    "R": [
+     "only",
+     [
+      "microwave"
+     ]
+    ]
+   },
+   "n_support": 7,
+   "n_counter": 0,
+   "n_ep": 6,
+   "n_bind": 4,
+   "formed_at": 1230,
+   "history": [
+    [
+     1326,
+     "pending",
+     "validated"
+    ]
+   ],
+   "uses": 15,
+   "changed": 0,
+   "confirmed": 15
+  }
+ ],
+ "events": [
+  {
+   "ledger": 0,
+   "event": "formed",
+   "hyp": "goto:at_R",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 0,
+   "event": "formed",
+   "hyp": "goto:contents_seen",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 1,
+   "event": "formed",
+   "hyp": "take:holding_O",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 4,
+   "event": "formed",
+   "hyp": "use:R_on",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 5,
+   "event": "validated",
+   "hyp": "goto:at_R"
+  },
+  {
+   "ledger": 5,
+   "event": "validated",
+   "hyp": "goto:contents_seen"
+  },
+  {
+   "ledger": 12,
+   "event": "validated",
+   "hyp": "take:holding_O"
+  },
+  {
+   "ledger": 146,
+   "event": "formed",
+   "hyp": "move:O_in_R",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 175,
+   "event": "validated",
+   "hyp": "move:O_in_R"
+  },
+  {
+   "ledger": 207,
+   "event": "formed",
+   "hyp": "goto:closed_seen",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 208,
+   "event": "formed",
+   "hyp": "open:R_open",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 208,
+   "event": "formed",
+   "hyp": "open:contents_seen",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 221,
+   "event": "validated",
+   "hyp": "goto:closed_seen"
+  },
+  {
+   "ledger": 222,
+   "event": "validated",
+   "hyp": "open:R_open"
+  },
+  {
+   "ledger": 222,
+   "event": "validated",
+   "hyp": "open:contents_seen"
+  },
+  {
+   "ledger": 332,
+   "event": "formed",
+   "hyp": "goto:noeffect",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 510,
+   "event": "formed",
+   "hyp": "clean:O_clean",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 538,
+   "event": "validated",
+   "hyp": "clean:O_clean"
+  },
+  {
+   "ledger": 632,
+   "event": "retired",
+   "hyp": "goto:noeffect"
+  },
+  {
+   "ledger": 893,
+   "event": "formed",
+   "hyp": "cool:O_cool",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 922,
+   "event": "validated",
+   "hyp": "cool:O_cool"
+  },
+  {
+   "ledger": 1008,
+   "event": "formed",
+   "hyp": "cool:noeffect",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 1012,
+   "event": "formed",
+   "hyp": "take:noeffect",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 1230,
+   "event": "formed",
+   "hyp": "heat:O_hot",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 1326,
+   "event": "validated",
+   "hyp": "heat:O_hot"
+  }
+ ],
+ "ledger_size": 1897
+}

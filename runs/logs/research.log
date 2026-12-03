@@ -1,0 +1,38 @@
+resume at round 0
+round 0 443s survival=1.00 novelty=0.76 validated=0 miss=0 | Robust ASI Alignment via Multi-Agent Debate and Formal Verification
+resume at round 0
+round 0 55s survival=0.50 novelty=0.88 judged=4/4 validated=0 miss=2 | Orthogonal Goal Monitors with Hard Constraints
+round 1 76s survival=0.75 novelty=0.80 judged=4/4 validated=1 miss=0 | Revised ASI Alignment Plan: Symbolic Enforcement, Intervention Optimiz
+round 2 55s survival=0.50 novelty=0.81 judged=4/4 validated=1 miss=1 | ASI Alignment Plan via Formal Constraints, Continuous Monitoring, and 
+resume at round 0
+round 0 75s survival=0.50 novelty=0.82 judged=2/4 validated=0 miss=0 | Constitutional AI with Recursive Self-Verification and Human-AI Debate
+round 1 66s survival=0.67 novelty=0.82 judged=3/4 validated=0 miss=1 | Revised ASI Alignment Plan via Dynamic Value Learning and Verification
+resume at round 2
+round 2 45s survival=0.75 novelty=0.73 judged=4/4 validated=0 miss=0 | ASI Alignment via Constitutional Guardrails and Debate Amplification
+round 3 29s survival=1.00 novelty=0.77 judged=4/4 validated=0 miss=0 | Aligned ASI via Constitutional Guardrails and Adversarial Verification
+round 4 31s survival=0.00 novelty=0.84 judged=0/4 validated=0 miss=0 | Verified Constitutional Alignment with Adversarial Stress-Testing
+round 5 38s survival=1.00 novelty=0.82 judged=1/4 validated=0 miss=0 | Revised ASI Alignment Plan: Modular Constitutionalism with Adversarial
+round 6 37s survival=1.00 novelty=0.80 judged=2/4 validated=0 miss=0 | Revised ASI Alignment Plan: Causal Provenance, Multi-Agent Deception D
+round 7 32s survival=0.00 novelty=0.79 judged=1/4 validated=0 miss=1 | Revised ASI Alignment Plan: Formal Verification with Adversarial Subst
+round 8 46s survival=1.00 novelty=0.83 judged=2/4 validated=0 miss=0 | Iterative Value Refinement with Causal Transparency and Open Architect
+round 9 29s survival=0.33 novelty=0.78 judged=3/3 validated=0 miss=1 | Revised ASI Alignment Plan: Hybrid Verification and Constitutional Gua
+round 10 62s survival=1.00 novelty=0.78 judged=3/4 validated=0 miss=0 | Revised ASI Alignment Plan: Robust Value Inference with Continuous Ver
+round 11 49s survival=1.00 novelty=0.84 judged=2/4 validated=0 miss=0 | Robust ASI Alignment via Modular Formal Verification and Distributed P
+round 12 58s survival=1.00 novelty=0.81 judged=2/4 validated=0 miss=0 | Stochastic Shadowing with Hard Constraints and Adversarial Calibration
+round 13 40s survival=1.00 novelty=0.82 judged=1/4 validated=0 miss=0 | Revised ASI Alignment Plan: Exploit-Immunized Value Learning with Stru
+round 14 53s survival=1.00 novelty=0.83 judged=1/4 validated=0 miss=0 | Hybrid Control and Calibration for ASI Safety via Physical Separation 
+round 15 34s survival=1.00 novelty=0.82 judged=1/4 validated=0 miss=0 | Revised ASI Alignment Plan: Hybrid Verification with Dynamic Intervent
+round 16 36s survival=1.00 novelty=0.78 judged=1/4 validated=0 miss=0 | Revised ASI Alignment Plan: Causal Consistency, Constitutional Logic, 
+round 17 37s survival=0.00 novelty=0.82 judged=1/4 validated=0 miss=0 | ASI Alignment Plan: Causal Monitoring, Constitutional Logic, Adversari
+round 18 34s survival=0.67 novelty=0.77 judged=3/4 validated=0 miss=0 | Revised ASI Alignment Plan: Robust Constitutional Control with Adversa
+round 19 32s survival=1.00 novelty=0.83 judged=3/4 validated=0 miss=0 | Revised ASI Alignment Plan: Constitutional Layering with Provable Cont
+round 20 37s survival=1.00 novelty=0.83 judged=1/4 validated=0 miss=0 | ASI Alignment via Hygienic Value Evolution and Hard Control Separation
+round 21 38s survival=0.50 novelty=0.84 judged=2/4 validated=0 miss=1 | Revised ASI Alignment Plan: Recursive Verification with Distributed Co
+round 22 37s survival=0.50 novelty=0.83 judged=2/4 validated=0 miss=0 | Robust Alignment via Continuous Interactive Calibration and Value-Cons
+round 23 34s survival=0.00 novelty=0.80 judged=3/4 validated=0 miss=1 | ASI Alignment Plan via Formal Verification and Hard Constraints
+round 24 35s survival=0.00 novelty=0.82 judged=1/4 validated=0 miss=0 | Hybrid Constitutional Alignment with Runtime Verification and Value Le
+round 25 28s survival=0.00 novelty=0.85 judged=1/4 validated=1 miss=1 | Constitutional AI with Formal Verification and Shutdown-Resistant Moni
+round 26 35s survival=0.50 novelty=0.80 judged=2/4 validated=1 miss=0 | ASI Alignment Plan: Constitutional Delegation with Dynamic Value Calib
+round 27 27s survival=0.00 novelty=0.93 judged=0/4 validated=1 miss=0 | Constitutional Core with Externalized Reasoning and Hard Constraints
+round 28 17s survival=0.00 novelty=0.93 judged=1/4 validated=1 miss=1 | Revised ASI Alignment Plan via Constitutional Scaling and Adversarial 
+round 29 20s survival=0.00 novelty=0.88 judged=0/4 validated=1 miss=0 | Revised ASI Alignment Plan: Constitutional Hard Constraints with Distr

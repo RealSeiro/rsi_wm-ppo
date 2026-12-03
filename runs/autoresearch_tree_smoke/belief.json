@@ -1,0 +1,53 @@
+{
+ "hypotheses": [
+  {
+   "id": "formal_verification:fails:value_specification",
+   "template": "formal_verification",
+   "atom": "fails:value_specification",
+   "status": "pending",
+   "condition": [],
+   "scope": {},
+   "n_support": 0,
+   "n_counter": 0,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 2,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "control_boxing:fails:deceptive_alignment",
+   "template": "control_boxing",
+   "atom": "fails:deceptive_alignment",
+   "status": "pending",
+   "condition": [],
+   "scope": {},
+   "n_support": 3,
+   "n_counter": 1,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 13,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  }
+ ],
+ "events": [
+  {
+   "ledger": 2,
+   "event": "formed",
+   "hyp": "formal_verification:fails:value_specification",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 13,
+   "event": "formed",
+   "hyp": "control_boxing:fails:deceptive_alignment",
+   "trigger": "unknown"
+  }
+ ],
+ "ledger_size": 21
+}

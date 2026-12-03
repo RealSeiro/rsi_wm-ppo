@@ -1,0 +1,3 @@
+[submodule "wm-ppo"]
+	path = wm-ppo
+	url = https://github.com/nuskonghou/wm-ppo.git

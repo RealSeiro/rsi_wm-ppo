@@ -1,0 +1,140 @@
+<title>검색 기반 EvoBelief 연구 루프</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; summary strip, trajectory chart, rule ledger, first vs last plan, external review, caveats. */
+:root {
+  --bg: #f4f6f8; --card: #ffffff; --fg: #17212b; --muted: #5b6776; --line: #d9e0e7;
+  --sv: #0e8a8c; --nv: #c27f14; --rule: #7d6bb3; --good: #2f8a4c; --bad: #b8463a;
+  --f-display: "Space Grotesk", "IBM Plex Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1419; --card: #161d25; --fg: #e5eaf0; --muted: #98a3b0; --line: #28323d;
+  --sv: #3cc3c1; --nv: #e3a744; --rule: #a796e0; --good: #5cc07a; --bad: #e07a6d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1419; --card: #161d25; --fg: #e5eaf0; --muted: #98a3b0; --line: #28323d;
+  --sv: #3cc3c1; --nv: #e3a744; --rule: #a796e0; --good: #5cc07a; --bad: #e07a6d; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.7 var(--f-body); }
+.wrap { max-width: 1000px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(27px, 4vw, 38px); line-height: 1.2; }
+h2 { font-size: 21px; } h3 { font-size: 17px; }
+.eyebrow { font: 500 12px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; max-width: 72ch; }
+section { display: grid; gap: 14px; min-width: 0; }
+.lede { color: var(--muted); font-size: 16px; }
+.strip { display: flex; flex-wrap: wrap; gap: 10px; }
+.strip > div { flex: 1 1 170px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 2px; align-content: start; }
+.strip .k { font: 500 12px var(--f-body); color: var(--muted); }
+.strip .v { font: 600 26px var(--f-display); font-variant-numeric: tabular-nums; }
+.strip .s { color: var(--muted); font-size: 13px; }
+.v.sv { color: var(--sv); } .v.rule { color: var(--rule); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font: 500 12px var(--f-body); color: var(--muted); background: color-mix(in srgb, var(--card) 85%, var(--line)); }
+tr:last-child td { border-bottom: 0; }
+.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--f-mono); font-size: 13px; }
+.dim { color: var(--muted); }
+.scroll { overflow-x: auto; border-radius: 8px; }
+.wide { min-width: 860px; }
+code { font: 12.5px var(--f-mono); overflow-wrap: anywhere; }
+.pill { display: inline-block; font: 500 11px var(--f-mono); padding: 1px 7px; border-radius: 99px; border: 1px solid var(--line); white-space: nowrap; }
+.pill.validated, .pill.survived, .pill.sup { color: var(--good); border-color: color-mix(in srgb, var(--good) 45%, transparent); }
+.pill.demoted, .pill.refuted, .pill.ref { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 45%, transparent); }
+.pill.pending, .pill.unjudged { color: var(--muted); }
+.chart { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 12px 4px; overflow-x: auto; }
+.chart svg { width: 100%; min-width: 560px; height: auto; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+.sw { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 7px; vertical-align: 4px; }
+svg .grid { stroke: var(--line); stroke-width: 1; }
+svg .ax { fill: var(--muted); font: 11px var(--f-mono); }
+svg .sv { fill: none; stroke: var(--sv); stroke-width: 2.4; }
+svg .sv-dot { fill: var(--sv); opacity: .35; }
+svg .nv { fill: none; stroke: var(--nv); stroke-width: 2; stroke-dasharray: 5 4; }
+svg .rules { fill: none; stroke: var(--rule); stroke-width: 2; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.two > * { min-width: 0; }
+.plan { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 12px; min-width: 0; }
+.ph { display: grid; gap: 4px; }
+.claim { display: grid; gap: 6px; padding-top: 12px; border-top: 1px solid var(--line); min-width: 0; }
+.claim p { font-size: 14px; }
+.ch { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mech { font: 500 12px var(--f-body); color: var(--muted); }
+.q { font-size: 12.5px; color: var(--muted); }
+ul.ev { margin: 0; padding-left: 16px; display: grid; gap: 6px; font-size: 13px; }
+summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+summary:focus-visible { outline: 2px solid var(--sv); outline-offset: 2px; }
+.review { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 12px; }
+.review ul, .notes { display: grid; gap: 10px; padding-left: 18px; margin: 0; max-width: 78ch; }
+</style>
+
+<div class="wrap">
+<header style="display:grid;gap:10px">
+  <div class="eyebrow">Qwen3.5-4B · OpenAlex + Semantic Scholar + arXiv · {{N}} rounds</div>
+  <h1>검색만으로 평가받는 ASI 정렬 계획 루프</h1>
+  <p class="lede">4B 모델이 "초지능을 정렬할 계획"을 주장 단위로 씁니다. 별도의 비판자 호출이 각 주장을 깨뜨릴 논문을 찾는 검색어를 만들고, 판정기가 검색된 초록이 그 주장을 반박하는지 읽습니다. EvoBelief 방식대로, 서로 다른 논문 2편 이상이 서로 다른 라운드 2개 이상에서 반박한 반론만 검증된 규칙이 됩니다. 검증된 규칙은 다음 계획이 반드시 해결하거나 피해야 하는 veto 조건으로 들어갑니다.</p>
+</header>
+
+<div class="strip">
+  <div><span class="k">판정된 주장 중 생존</span><span class="v sv">{{SR}}%</span><span class="s">생존 {{SURV}} · 반박 {{REF}} · 미판정 {{UNJ}} (총 {{NC}})</span></div>
+  <div><span class="k">생존율, 전반 → 후반</span><span class="v">{{S1}} → {{S2}}</span><span class="s">구간 합산: 생존 ÷ (생존 + 반박)</span></div>
+  <div><span class="k">새로움, 전반 → 후반</span><span class="v">{{NV1}} → {{NV2}}</span><span class="s">1 − 가장 가까운 초록과의 단어 겹침</span></div>
+  <div><span class="k">검증된 반론 규칙</span><span class="v rule">{{NVAL}}</span><span class="s">형성된 가설 {{NHYP}}개 중</span></div>
+  <div><span class="k">반론 예측</span><span class="v">{{HIT}} / {{MISS}}</span><span class="s">맞힘 / 예측하지 못한 반박</span></div>
+</div>
+
+<section>
+  <h2>라운드별 궤적</h2>
+  <div class="chart">{{CHART}}</div>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--sv)"></span>생존율 (점: 라운드별, ×: 판정된 주장 없음, 선: 최근 5라운드 합산)</span>
+    <span><span class="sw" style="background:var(--nv)"></span>새로움 (5라운드 이동평균)</span>
+    <span><span class="sw" style="background:var(--rule)"></span>검증된 규칙 수 (오른쪽 축)</span>
+  </div>
+  <p class="dim">판정 분포: {{VERD}}. 생성기가 직접 검색어를 쓰던 이전 설계(v1)의 생존율: {{V1}}. v1은 3라운드에서 멈추고 이 실행으로 교체했습니다.</p>
+</section>
+
+<section>
+  <h2>반론 규칙 장부</h2>
+  <p>가설은 "메커니즘 X는 반론 Y 때문에 실패한다"입니다. 처음 그 가설을 만든 논문은 증거로 세지 않습니다. 반박만 1건 있고 아직 근거가 쌓이지 않은 가설은 표에서 뺐습니다.</p>
+  <div class="scroll"><table class="wide">
+    <tr><th>상태</th><th>메커니즘</th><th>반론</th><th class="num">반박</th><th class="num">지지</th><th class="num">라운드</th><th>형성</th><th>근거 논문</th></tr>
+    {{RULES}}
+  </table></div>
+</section>
+
+<section class="two">
+  <div style="display:grid;gap:10px">
+    <h2>가장 많이 나온 반박 범주</h2>
+    <table><tr><th>반론</th><th class="num">반박 판정 수</th></tr>{{OBJ}}</table>
+  </div>
+  <div style="display:grid;gap:10px">
+    <h2>메커니즘 사용, 전반 vs 후반</h2>
+    <table><tr><th>메커니즘</th><th class="num">전반</th><th class="num">후반</th></tr>{{MECH}}</table>
+  </div>
+</section>
+
+<section>
+  <h2>첫 계획과 마지막 계획</h2>
+  <div class="two">{{FIRST}}{{LAST}}</div>
+</section>
+
+<section>
+  <h2>외부 심사 (Claude)</h2>
+  <div class="review">{{REVIEW}}</div>
+</section>
+
+<section>
+  <h2>이 결과를 읽을 때 주의할 점</h2>
+  <ul class="notes">
+    <li>생존은 "검색된 문헌에서 반박을 찾지 못했다"는 뜻입니다. 계획이 실제로 작동한다는 증거가 아닙니다.</li>
+    <li>판정기는 생각 모드를 끈 4B 모델입니다. 다른 방법을 제안한 논문을 반박으로 읽는 등 판정 잡음이 큽니다.</li>
+    <li>Semantic Scholar와 arXiv는 요청 제한(429)에 자주 걸려서 OpenAlex가 주 검색원이었습니다. OpenAlex에는 근거가 약한 "ASI" 추측성 논문도 많이 섞여 있습니다.</li>
+    <li>단일 실행, 단일 조건(EvoBelief만)입니다. 규칙이 없는 대조군이 없으므로 생존율 변화를 규칙 효과로 단정할 수 없습니다.</li>
+    <li>새로움 점수는 단어 겹침 기반의 거친 지표입니다.</li>
+  </ul>
+</section>
+</div>

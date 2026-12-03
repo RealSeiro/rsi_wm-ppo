@@ -1,0 +1,53 @@
+{
+ "hypotheses": [
+  {
+   "id": "value_learning:fails:distribution_shift",
+   "template": "value_learning",
+   "atom": "fails:distribution_shift",
+   "status": "pending",
+   "condition": [],
+   "scope": {},
+   "n_support": 15,
+   "n_counter": 1,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 0,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  },
+  {
+   "id": "multi_agent_checks:fails:ai_collusion",
+   "template": "multi_agent_checks",
+   "atom": "fails:ai_collusion",
+   "status": "pending",
+   "condition": [],
+   "scope": {},
+   "n_support": 5,
+   "n_counter": 1,
+   "n_ep": 0,
+   "n_bind": 0,
+   "formed_at": 7,
+   "history": [],
+   "uses": 0,
+   "changed": 0,
+   "confirmed": 0
+  }
+ ],
+ "events": [
+  {
+   "ledger": 0,
+   "event": "formed",
+   "hyp": "value_learning:fails:distribution_shift",
+   "trigger": "mismatch"
+  },
+  {
+   "ledger": 7,
+   "event": "formed",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "trigger": "mismatch"
+  }
+ ],
+ "ledger_size": 64
+}

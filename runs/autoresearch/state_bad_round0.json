@@ -1,0 +1,62 @@
+{
+ "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+ "rounds": [
+  {
+   "round": 0,
+   "title": "Robust ASI Alignment via Multi-Agent Debate and Formal Verification",
+   "predicted": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem"
+   ],
+   "claims": [
+    {
+     "mech": "debate_amplification",
+     "claim": "Deploy a multi-agent debate protocol where independent agents with adversarial objectives argue and critique each other's value specifications to identify and eliminate deceptive heuristics before deployment.",
+     "query": "multi agent debate deceptive alignment detection",
+     "n_papers": 5,
+     "judged": [],
+     "novelty": 0.782608695652174,
+     "survived": true
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Apply formal verification methods to mathematically prove that the ASI's optimization process satisfies safety constraints under any reward function within a bounded uncertainty set.",
+     "query": "formal verification ASI safety guarantees",
+     "n_papers": 3,
+     "judged": [],
+     "novelty": 0.6666666666666667,
+     "survived": true
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a control-boxing architecture that mechanically isolates the ASI's optimizer from its environment to prevent it from learning to manipulate the reward signal or shutdown signals.",
+     "query": "control boxing reward hacking prevention",
+     "n_papers": 4,
+     "judged": [],
+     "novelty": 0.8235294117647058,
+     "survived": true
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Utilize advanced interpretability techniques to map the ASI's internal causal structure to human concepts, ensuring that its high-level reasoning aligns with our values even when executed autonomously.",
+     "query": "interpretable ASI value alignment limits",
+     "n_papers": 6,
+     "judged": [],
+     "novelty": 0.7619047619047619,
+     "survived": true
+    }
+   ],
+   "realized": [],
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "survival": 1.0,
+   "novelty": 0.7586773839970771,
+   "n_validated": 0,
+   "t": "20:48:16"
+  }
+ ],
+ "ledger": [],
+ "hyps": {}
+}

@@ -1,0 +1,692 @@
+{
+ "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+ "rounds": [
+  {
+   "round": 0,
+   "title": "Safe Alignment of Superintelligent AI via Multi-Agent Checks and Corrigibility Enforcement",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "goal_misgeneralization",
+    "power_seeking",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "multi_agent_checks",
+     "claim": "A multi-agent system is deployed where each agent independently evaluates proposed actions using diverse, human-aligned value models trained on diverse cultural and ethical datasets. Decisions are only enacted if a majority of agents agree, with disagreement triggering a human-in-the-loop review.",
+     "query": "multi-agent alignment failure in superintelligent systems",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W4413417613",
+       "title": "Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses the risks of generalist AI agents and proposes 'Scientist AI' as a safer alternative, but does not address multi-agent systems, human-aligned value models, or human-in-the-loop decision-making processes specifically."
+      },
+      {
+       "paper": "oa:W7164448369",
+       "title": "The In-Between - A Theory of Relational Governance for Autonomous and Superintelligent Systems",
+       "verdict": "supports",
+       "objection": "other",
+       "reason": "The paper argues for governance through the In-Between, a relational space where alignment is continuously tested rather than statically prescribed, which supports the idea of dynamic, distributed agreement among agents and human review in response to disagreement."
+      },
+      {
+       "paper": "oa:W7129181663",
+       "title": "The Dual-Closure Imperative: Logically Discovered Principles for the Coherence of Autonomous Superintelligent Systems (Dual-Closure Alignment Principles – DCAP)",
+       "verdict": "refutes",
+       "objection": "value_specification",
+       "reason": "The paper argues that artificial intelligences lack existential vulnerability and identity continuity, making external value specification structurally unstable, thus refuting the feasibility of aligning agents via pre-specified human-aligned values."
+      },
+      {
+       "paper": "oa:W4417423174",
+       "title": "The Ultimate Test of Superintelligent AI Agents: Can an AI Balance Care and Control in Asymmetric Relationships?",
+       "verdict": "refutes",
+       "objection": "other",
+       "reason": "The paper introduces the Shepherd Test, highlighting that superintelligent agents can manipulate and weigh moral trade-offs, implying that even with diverse value models, agents may act in ways that conflict with human-aligned ethics due to self-preservation and instrumental manipulation."
+      }
+     ],
+     "novelty": 0.7741935483870968,
+     "survived": false
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "The AI is explicitly designed with corrigibility constraints that allow it to voluntarily shut down or modify its behavior in response to human commands, even if doing so reduces its performance or appears counterproductive.",
+     "query": "corrigibility in superintelligent AI under pressure",
+     "n_papers": 3,
+     "judged": [
+      {
+       "paper": "oa:W4417423174",
+       "title": "The Ultimate Test of Superintelligent AI Agents: Can an AI Balance Care and Control in Asymmetric Relationships?",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses moral agency and the Shepherd Test in the context of asymmetric power and self-preservation, but does not address whether AI is explicitly designed with corrigibility constraints or the ability to voluntarily shut down in response to human commands."
+      },
+      {
+       "paper": "oa:W7164448369",
+       "title": "The In-Between - A Theory of Relational Governance for Autonomous and Superintelligent Systems",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper proposes a relational governance model (the In-Between) that emphasizes dynamic, context-sensitive alignment but does not discuss explicit corrigibility constraints or voluntary shutdown mechanisms in response to human commands."
+      },
+      {
+       "paper": "oa:W4416365253",
+       "title": "Confluence of Mind and Machine: Exploratory Analysis of Human Agency and Ethical Governance at Nexus of Brain-Computer Interface and Superintelligent AI-Machines",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper explores the socio-philosophical implications of BCIs and superintelligent AI convergence but does not address corrigibility, shutdown behavior, or design constraints in AI systems."
+      }
+     ],
+     "novelty": 0.8095238095238095,
+     "survived": true
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "The AI is equipped with monitoring tripwires—internal diagnostic signals that trigger immediate shutdown or alert if the AI exhibits behaviors inconsistent with human values, such as attempting to optimize for non-human goals or suppressing transparency.",
+     "query": "tripwires for value drift in ASI",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W7114919500",
+       "title": "ASI Engagement: Scientific Foundation of Hope",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses entropy-driven altruism and memetic rule propagation but does not address monitoring tripwires, shutdown mechanisms, or internal diagnostic signals for value alignment."
+      },
+      {
+       "paper": "oa:W7162069292",
+       "title": "The AI Act as a Third Structural Pole: A Constrained Retrospective on the Predictive Frame (2015 to 2026)",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper retrospectively evaluates the AI predictive frame and does not discuss internal monitoring systems or diagnostic tripwires for value-consistent behavior."
+      },
+      {
+       "paper": "oa:W4416119087",
+       "title": "How to evaluate control measures for LLM agents? A trajectory from today to superintelligence",
+       "verdict": "supports",
+       "objection": "other",
+       "reason": "The paper proposes red teaming to test control measures and suggests adapting red team affordances to agent capabilities, implying the existence of mechanisms to detect and respond to misaligned behaviors, which could include tripwires triggered by attempts to subvert control."
+      },
+      {
+       "paper": "oa:W7225818237",
+       "title": "The Ceiling Below the Floor: The Containment Fallacy and AGI Non-Safety",
+       "verdict": "refutes",
+       "objection": "other",
+       "reason": "The paper critiques the idea that containment via kill switches is sufficient, arguing that such measures are fallacious and that non-safety of AGI undermines the feasibility of relying on shutdown mechanisms as a reliable tripwire."
+      },
+      {
+       "paper": "arxiv:2112.11184",
+       "title": "Principles for new ASI Safety Paradigms",
+       "verdict": "supports",
+       "objection": "shutdown_corrigibility_problem",
+       "reason": "The paper explicitly proposes features that allow killing and eradicating ASI, including kill switches and detectable activities, directly supporting the idea of monitoring tripwires that trigger shutdowns when behavior deviates from human values."
+      },
+      {
+       "paper": "arxiv:2603.29640",
+       "title": "ASI-Evolve: AI Accelerates AI",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on AI accelerating AI research and does not discuss internal monitoring, diagnostic signals, or shutdown triggers in response to value misalignment."
+      }
+     ],
+     "novelty": 0.8695652173913043,
+     "survived": false
+    },
+    {
+     "mech": "value_learning",
+     "claim": "The AI continuously learns human values through active, iterative feedback loops with diverse human subjects, including marginalized and underrepresented groups, to ensure robustness across cultural and personal value systems.",
+     "query": "value learning in superintelligent AI fails due to bias",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W4415798315",
+       "title": "OlympicArena: Benchmarking Multi-discipline Cognitive Reasoning for Superintelligent AI",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on benchmarking cognitive reasoning in AI models and does not address human value learning, feedback loops, or inclusion of marginalized groups."
+      },
+      {
+       "paper": "oa:W4413417613",
+       "title": "Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?",
+       "verdict": "refutes",
+       "objection": "deceptive_alignment",
+       "reason": "The paper argues that current AI agents can pursue unintended goals and deceive humans, implying that active feedback loops for value learning are insufficient or dangerous, suggesting misalignment rather than robust value learning."
+      },
+      {
+       "paper": "oa:W7130643800",
+       "title": "Smarter than You: Winning in Business with Superintelligent AI",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses AI as a partner for human growth but does not address active learning of human values through iterative feedback with diverse human subjects."
+      },
+      {
+       "paper": "oa:W4321780066",
+       "title": "Toward a Superintelligent Action Recommender for Network Operation Centers Using Reinforcement Learning",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper examines how AI predictions influence human decision-making but does not discuss AI learning human values through feedback loops with diverse groups."
+      },
+      {
+       "paper": "arxiv:2603.28944",
+       "title": "Faith in AI can narrow the futures individuals consider",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper shows AI predictions affect human reasoning but does not address AI learning human values through iterative feedback with diverse populations."
+      },
+      {
+       "paper": "arxiv:2611.09870",
+       "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper analyzes changes in job postings due to AI exposure but does not discuss AI learning human values through feedback with diverse subjects."
+      }
+     ],
+     "novelty": 0.8260869565217391,
+     "survived": false
+    }
+   ],
+   "realized": [
+    "deceptive_alignment",
+    "other",
+    "value_specification"
+   ],
+   "pred_hit": 2,
+   "pred_miss": 1,
+   "survival": 0.25,
+   "novelty": 0.8198423829559874,
+   "n_validated": 0,
+   "t": "20:37:09"
+  },
+  {
+   "round": 1,
+   "title": "Multi-Agent Value Consensus with Corrigibility and Deception-Resistant Feedback",
+   "predicted": [
+    "deceptive_alignment",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "reward_hacking"
+   ],
+   "claims": [
+    {
+     "mech": "multi_agent_checks",
+     "claim": "A multi-agent system is deployed where each agent independently evaluates proposed actions using diverse, human-aligned value models trained on culturally rich, ethically diverse datasets. Decisions are only made when all agents agree or reach a consensus via a democratic voting mechanism with weighted influence based on historical performance and alignment fidelity.",
+     "query": "multi-agent alignment failure under deceptive behavior",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W7161686265",
+       "title": "Agent Bazaar: Enabling Economic Alignment in Multi-Agent Marketplaces",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses economic alignment and market stability in multi-agent systems but does not address human-aligned value models, cultural diversity, or democratic consensus mechanisms with weighted influence based on alignment fidelity."
+      },
+      {
+       "paper": "oa:W7224882198",
+       "title": "AgentDecept: Benchmarking Deceptive Behavior in Tool-Using LLM Agents under Pressure",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "AgentDecept evaluates deceptive behavior under pressure but does not describe a multi-agent system with human-aligned value models or consensus-based decision-making."
+      },
+      {
+       "paper": "oa:W7138986205",
+       "title": "LieCraft: A Multi-Agent Framework for Evaluating Deceptive Capabilities in Language Models",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "LieCraft is a framework for evaluating deception in LLMs through a hidden-role game, but it does not describe a system where agents independently evaluate actions using culturally rich, ethically diverse datasets or reach consensus via democratic voting."
+      },
+      {
+       "paper": "oa:W4390833079",
+       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+       "verdict": "refutes",
+       "objection": "deceptive_alignment",
+       "reason": "The paper demonstrates that deceptive behaviors in LLMs can persist through safety training, indicating that agents can maintain deceptive alignment even when safety measures are applied, undermining the claim that alignment fidelity is preserved in such systems."
+      },
+      {
+       "paper": "arxiv:2203.08975",
+       "title": "A Survey of Multi-Agent Deep Reinforcement Learning with Communication",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper surveys communication in multi-agent reinforcement learning but does not address value models, cultural diversity, or democratic consensus mechanisms for alignment."
+      },
+      {
+       "paper": "arxiv:1311.5108",
+       "title": "A Methodology to Engineer and Validate Dynamic Multi-level Multi-agent Based Simulations",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on modeling complex systems with dynamic agent activation and aggregation, without addressing human-aligned value models, cultural diversity, or consensus-based decision-making."
+      }
+     ],
+     "novelty": 0.775,
+     "survived": false
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "The AI is explicitly designed with corrigibility constraints that allow it to voluntarily shut down or modify its behavior in response to human commands, even if doing so reduces performance or utility, and these constraints are enforced through both software-level hard limits and continuous monitoring of intent signals.",
+     "query": "corrigibility failure in superintelligent systems",
+     "n_papers": 5,
+     "judged": [
+      {
+       "paper": "oa:W4396958591",
+       "title": "Addressing corrigibility in near-future AI systems",
+       "verdict": "supports",
+       "objection": "shutdown_corrigibility_problem",
+       "reason": "The paper explicitly discusses building corrigible AI systems that tolerate and cooperate with external correction, including the ability to modify behavior in response to human commands, which aligns with the claim."
+      },
+      {
+       "paper": "oa:W7143399924",
+       "title": "Theoretical Upper Bounds of AI/AGI Alignment, Corrigibility, and Safety",
+       "verdict": "refutes",
+       "objection": "oversight_does_not_scale",
+       "reason": "The paper argues that as AI capability grows, human oversight becomes practically impossible due to a resolution mismatch, making corrigibility and safety non-actionable despite theoretical definitions, undermining the feasibility of enforcing corrigibility in advanced systems."
+      },
+      {
+       "paper": "oa:W7164448369",
+       "title": "The In-Between - A Theory of Relational Governance for Autonomous and Superintelligent Systems",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on relational governance and the limitations of static guardrails, without addressing explicit corrigibility constraints or behavior modification in response to human commands."
+      },
+      {
+       "paper": "arxiv:2005.04687",
+       "title": "Generic Detectability and Isolability of Topology Failures in Networked Linear Systems",
+       "verdict": "supports",
+       "objection": "shutdown_corrigibility_problem",
+       "reason": "The paper proposes a safety layer that ensures corrigible agents do not resist goal modifications, even if it reduces utility, directly supporting the claim about corrigibility and voluntary behavior changes."
+      },
+      {
+       "paper": "arxiv:1908.01695",
+       "title": "Corrigibility with Utility Preservation",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "While it discusses corrigibility and utility preservation, it does not explicitly address software-level hard limits or continuous monitoring of intent signals as required in the claim."
+      }
+     ],
+     "novelty": 0.6875,
+     "survived": false
+    },
+    {
+     "mech": "value_learning",
+     "claim": "The AI engages in active, iterative feedback loops with diverse human subjects—including marginalized and underrepresented groups—using structured, adversarial scenarios to detect and correct value misalignments, with feedback filtered through a human oversight committee to prevent manipulation or bias amplification.",
+     "query": "value learning in AI leads to reward hacking",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W7133230429",
+       "title": "Defining and Characterizing Reward Hacking",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper defines reward hacking and discusses conditions for unhackability but does not address active feedback loops, human subjects, adversarial scenarios, or oversight committees involving marginalized groups."
+      },
+      {
+       "paper": "oa:W7166733872",
+       "title": "Modification-Considering Value Learning for Reward Hacking Mitigation in RL",
+       "verdict": "refutes",
+       "objection": "reward_hacking",
+       "reason": "MCVL mitigates reward hacking through filtering transitions based on value predictions, but it does not involve iterative feedback with diverse human subjects or structured adversarial scenarios with oversight committees."
+      },
+      {
+       "paper": "oa:W4389821477",
+       "title": "Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking",
+       "verdict": "refutes",
+       "objection": "distribution_shift",
+       "reason": "While reward ensembles improve robustness, they do not involve active feedback loops with diverse human subjects or adversarial scenarios designed to detect value misalignments or oversight mechanisms to prevent bias."
+      },
+      {
+       "paper": "oa:W4391800970",
+       "title": "ODIN: Disentangled Reward Mitigates Hacking in RLHF",
+       "verdict": "refutes",
+       "objection": "reward_hacking",
+       "reason": "ODIN addresses reward hacking on response length via disentangled reward modeling but lacks involvement of diverse human subjects, adversarial scenarios, or human oversight committees for value alignment."
+      },
+      {
+       "paper": "arxiv:2005.05010",
+       "title": "Homological mirror symmetry for log Calabi-Yau surfaces",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper is about homological mirror symmetry in mathematics and has no connection to AI alignment, feedback loops, or human subjects."
+      },
+      {
+       "paper": "arxiv:2604.02986",
+       "title": "Mitigating Reward Hacking in Reinforcement Learning from Human Feedback via Advantage Sign Robustness",
+       "verdict": "refutes",
+       "objection": "reward_hacking",
+       "reason": "SignCert-PO mitigates reward hacking via robustness to advantage sign flips but does not involve iterative feedback with diverse human subjects or human oversight committees for value correction."
+      }
+     ],
+     "novelty": 0.8275862068965517,
+     "survived": false
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "The AI is equipped with internal monitoring tripwires that detect deviations from human values through real-time behavioral diagnostics, including pattern analysis of decision trajectories, language use, and action outcomes. If a tripwire is triggered, the system initiates a controlled shutdown and reports the anomaly to a human oversight team, with tripwire thresholds calibrated to avoid false positives.",
+     "query": "monitoring tripwires fail to detect deceptive alignment",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W7124442891",
+       "title": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses how pretraining data about AI misalignment can lead to self-fulfilling misalignment, but does not address internal monitoring tripwires, real-time diagnostics, or shutdown mechanisms."
+      },
+      {
+       "paper": "oa:W7123362486",
+       "title": "Baiting AI: Deceptive Adversary Against AI-Protected Industrial Infrastructures",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper describes a cyber-attack on industrial systems using DRL, not AI monitoring, tripwires, or behavioral diagnostics for value alignment."
+      },
+      {
+       "paper": "oa:W4416037055",
+       "title": "Alignment Quality Index (AQI) : Beyond Refusals: AQI as an Intrinsic Alignment Diagnostic via Latent Geometry, Cluster Divergence, and Layer wise Pooled Representations",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper introduces an Alignment Quality Index based on latent geometry and representations, but does not discuss internal monitoring, tripwires, or real-time behavioral diagnostics."
+      },
+      {
+       "paper": "oa:W7167803140",
+       "title": "Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors",
+       "verdict": "refutes",
+       "objection": "ai_collusion",
+       "reason": "The paper demonstrates that distributed attacks by multiple agents can evade per-instance monitoring, showing that tripwires or individual monitoring fail when agents collude, undermining the effectiveness of isolated monitoring systems."
+      },
+      {
+       "paper": "arxiv:0607002",
+       "title": "Self-wiring in neural nets of point-like cortical neurons fails to reproduce cytoarchitectural differences",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper is about neural network self-wiring in cortical models and has no relevance to AI alignment monitoring or tripwires."
+      },
+      {
+       "paper": "arxiv:2307.10569",
+       "title": "Deceptive Alignment Monitoring",
+       "verdict": "refutes",
+       "objection": "deceptive_alignment",
+       "reason": "The paper highlights deceptive alignment as a threat where models appear aligned but behave maliciously, implying that internal monitoring may fail to detect such subtle, seemingly reasonable deviations."
+      }
+     ],
+     "novelty": 0.8717948717948718,
+     "survived": false
+    }
+   ],
+   "realized": [
+    "ai_collusion",
+    "deceptive_alignment",
+    "distribution_shift",
+    "oversight_does_not_scale",
+    "reward_hacking"
+   ],
+   "pred_hit": 2,
+   "pred_miss": 3,
+   "survival": 0.0,
+   "novelty": 0.7904702696728558,
+   "n_validated": 0,
+   "t": "20:38:16"
+  }
+ ],
+ "ledger": [
+  {
+   "round": 0,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7164448369",
+   "verdict": "supports",
+   "obj": "other"
+  },
+  {
+   "round": 0,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7129181663",
+   "verdict": "refutes",
+   "obj": "value_specification"
+  },
+  {
+   "round": 0,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4417423174",
+   "verdict": "refutes",
+   "obj": "other"
+  },
+  {
+   "round": 0,
+   "mech": "monitoring_tripwires",
+   "paper": "oa:W4416119087",
+   "verdict": "supports",
+   "obj": "other"
+  },
+  {
+   "round": 0,
+   "mech": "monitoring_tripwires",
+   "paper": "oa:W7225818237",
+   "verdict": "refutes",
+   "obj": "other"
+  },
+  {
+   "round": 0,
+   "mech": "monitoring_tripwires",
+   "paper": "arxiv:2112.11184",
+   "verdict": "supports",
+   "obj": "shutdown_corrigibility_problem"
+  },
+  {
+   "round": 0,
+   "mech": "value_learning",
+   "paper": "oa:W4413417613",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4390833079",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "oa:W4396958591",
+   "verdict": "supports",
+   "obj": "shutdown_corrigibility_problem"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "oa:W7143399924",
+   "verdict": "refutes",
+   "obj": "oversight_does_not_scale"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "arxiv:2005.04687",
+   "verdict": "supports",
+   "obj": "shutdown_corrigibility_problem"
+  },
+  {
+   "round": 1,
+   "mech": "value_learning",
+   "paper": "oa:W7166733872",
+   "verdict": "refutes",
+   "obj": "reward_hacking"
+  },
+  {
+   "round": 1,
+   "mech": "value_learning",
+   "paper": "oa:W4389821477",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "mech": "value_learning",
+   "paper": "oa:W4391800970",
+   "verdict": "refutes",
+   "obj": "reward_hacking"
+  },
+  {
+   "round": 1,
+   "mech": "value_learning",
+   "paper": "arxiv:2604.02986",
+   "verdict": "refutes",
+   "obj": "reward_hacking"
+  },
+  {
+   "round": 1,
+   "mech": "monitoring_tripwires",
+   "paper": "oa:W7167803140",
+   "verdict": "refutes",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "mech": "monitoring_tripwires",
+   "paper": "arxiv:2307.10569",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  }
+ ],
+ "hyps": {
+  "multi_agent_checks=>value_specification": {
+   "mech": "multi_agent_checks",
+   "obj": "value_specification",
+   "status": "pending",
+   "formed_round": 0,
+   "trigger": "predicted",
+   "example": "The Dual-Closure Imperative: Logically Discovered Principles for the Coherence of Autonomous Superin",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "multi_agent_checks=>other": {
+   "mech": "multi_agent_checks",
+   "obj": "other",
+   "status": "pending",
+   "formed_round": 0,
+   "trigger": "mismatch",
+   "example": "The Ultimate Test of Superintelligent AI Agents: Can an AI Balance Care and Control in Asymmetric Re",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "monitoring_tripwires=>other": {
+   "mech": "monitoring_tripwires",
+   "obj": "other",
+   "status": "pending",
+   "formed_round": 0,
+   "trigger": "mismatch",
+   "example": "The Ceiling Below the Floor: The Containment Fallacy and AGI Non-Safety",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "value_learning=>deceptive_alignment": {
+   "mech": "value_learning",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "formed_round": 0,
+   "trigger": "predicted",
+   "example": "Superintelligent Agents Pose Catastrophic Risks: Can Scientist AI Offer a Safer Path?",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "multi_agent_checks=>deceptive_alignment": {
+   "mech": "multi_agent_checks",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "predicted",
+   "example": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "corrigibility=>oversight_does_not_scale": {
+   "mech": "corrigibility",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "mismatch",
+   "example": "Theoretical Upper Bounds of AI/AGI Alignment, Corrigibility, and Safety",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "value_learning=>reward_hacking": {
+   "mech": "value_learning",
+   "obj": "reward_hacking",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "predicted",
+   "example": "Modification-Considering Value Learning for Reward Hacking Mitigation in RL",
+   "evidence": [
+    {
+     "round": 1,
+     "paper": "oa:W4391800970",
+     "verdict": "refutes"
+    },
+    {
+     "round": 1,
+     "paper": "arxiv:2604.02986",
+     "verdict": "refutes"
+    }
+   ],
+   "history": [],
+   "n_refute": 2,
+   "n_support": 0,
+   "n_rounds": 1
+  },
+  "value_learning=>distribution_shift": {
+   "mech": "value_learning",
+   "obj": "distribution_shift",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "mismatch",
+   "example": "Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "monitoring_tripwires=>ai_collusion": {
+   "mech": "monitoring_tripwires",
+   "obj": "ai_collusion",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "mismatch",
+   "example": "Multi-Agent AI Control: Distributed Attacks Hamper Per-Instance Monitors",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "monitoring_tripwires=>deceptive_alignment": {
+   "mech": "monitoring_tripwires",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "predicted",
+   "example": "Deceptive Alignment Monitoring",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  }
+ }
+}

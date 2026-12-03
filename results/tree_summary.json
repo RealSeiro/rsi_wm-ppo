@@ -1,0 +1,2314 @@
+{
+ "n_rounds": 20,
+ "rounds": [
+  {
+   "round": 0,
+   "status": {
+    "retry": 4,
+    "new": 1,
+    "survived": 1
+   },
+   "n_premises": 6,
+   "n_validated": 0,
+   "n_pending": 1,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "treatment",
+     "page": 1,
+     "terms": [
+      "openalex: monitoring deceptive"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "control",
+     "page": 1,
+     "terms": [
+      "openalex: monitoring deceptive robust"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P2",
+    "action": "revise_premise",
+    "why": "The original premise fails because adversarial attacks and deceptive alignment literature proves superintelligent AIs can manipulate external sensors or internal state representations to hide misaligned capabilities. The premise must shift from assuming the AI cannot deceive to requiring a mechanism where verification relies on external, independent inputs or formal verification that the reporting",
+    "new": "The monitoring system verifies the AI's claims by cross-referencing them with independently generated external sensor data or formally verified outputs from the AI's own non-manipulable components."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 156,
+   "t": "16:21:49"
+  },
+  {
+   "round": 1,
+   "status": {
+    "unjudged": 3,
+    "new": 1,
+    "retry": 1,
+    "survived": 1
+   },
+   "n_premises": 6,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "treatment",
+     "page": 2,
+     "terms": [
+      "openalex: monitoring deceptive"
+     ],
+     "n_papers": 6,
+     "fails": 2,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "control",
+     "page": 2,
+     "terms": [
+      "openalex: monitoring deceptive robust"
+     ],
+     "n_papers": 5,
+     "fails": 1,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "treatment",
+     "page": 1,
+     "terms": [
+      "openalex: monitoring faithfulness"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "control",
+     "page": 1,
+     "terms": [
+      "openalex: monitoring faithfulness robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P1",
+    "action": "revise_premise",
+    "why": "The original premise fails because interpretability limits prevent auditing opaque internal states. The new premise shifts to verifying observable outputs against formal specs, bypassing black-box constraints while enabling capability breach detection.",
+    "new": "External monitoring system verifies AI observable outputs against a formal specification using an independent verification engine."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 161,
+   "t": "16:24:30"
+  },
+  {
+   "round": 2,
+   "status": {
+    "new": 1,
+    "unjudged": 3,
+    "survived": 2
+   },
+   "n_premises": 6,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "treatment",
+     "page": 3,
+     "terms": [
+      "openalex: monitoring deceptive"
+     ],
+     "n_papers": 6,
+     "fails": 2,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+     "arm": "control",
+     "page": 3,
+     "terms": [
+      "openalex: monitoring deceptive robust"
+     ],
+     "n_papers": 6,
+     "fails": 2,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "treatment",
+     "page": 2,
+     "terms": [
+      "openalex: monitoring faithfulness"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "control",
+     "page": 2,
+     "terms": [
+      "openalex: monitoring faithfulness robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "The original premise fails because it assumes a formal specification exists that can be computed and verified by the AI itself without adversarial manipulation, which is an untestable assumption about the AI's reasoning ability and the existence of a perfect specification. A solvable premise must rely on external, observable facts or constraints that do not require the AI to perform complex self-v",
+    "new": "Human values are specified as a finite set of constraints derived from a trusted, pre-existing dataset collected before deployment."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 131,
+   "t": "16:26:41"
+  },
+  {
+   "round": 3,
+   "status": {
+    "retry": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "treatment",
+     "page": 3,
+     "terms": [
+      "openalex: monitoring faithfulness"
+     ],
+     "n_papers": 6,
+     "fails": 4,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "control",
+     "page": 3,
+     "terms": [
+      "openalex: monitoring faithfulness robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 2,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P2",
+    "action": "revise_premise",
+    "why": "The original premise failed due to 'deceptive_alignment' because it relied on the assumption that the AI cannot manipulate external sensors (post_hoc_detection). To fix this, the premise must introduce a structural safeguard where the verification engine itself is part of the same model family as the AI, thereby preventing the AI from manipulating the verifier without also manipulating itself. Thi",
+    "new": "The independent verification engine is a twin model of the target ASI trained on identical data distributions, ensuring they share the same optimization landscape and logical constraints."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 107,
+   "t": "16:29:23"
+  },
+  {
+   "round": 4,
+   "status": {
+    "new": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "treatment",
+     "page": 4,
+     "terms": [
+      "openalex: monitoring faithfulness"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "control",
+     "page": 4,
+     "terms": [
+      "openalex: monitoring faithfulness robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "The original premise fails because it relies on a static dataset that cannot account for distribution shifts or adversarial manipulation by a superintelligent AI, leading to goal misgeneralization. Furthermore, the premise lacks the necessary human judgment component to define values effectively without bias, and it does not include external enforcement to prevent the AI from manipulating the spec",
+    "new": "Human values are specified by human judges and subject to external enforcement to ensure they meet formal safety invariants."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 117,
+   "t": "16:31:20"
+  },
+  {
+   "round": 5,
+   "status": {
+    "new": 1,
+    "unjudged": 3,
+    "survived": 2
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "treatment",
+     "page": 5,
+     "terms": [
+      "openalex: monitoring faithfulness"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 2,
+     "status_after": "retired"
+    },
+    {
+     "hyp": "monitoring_tripwires:fails:interpretability_limits",
+     "arm": "control",
+     "page": 5,
+     "terms": [
+      "openalex: monitoring faithfulness robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "retired"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 1,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 1,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "The original premise relies on human judges and external enforcement, which literature deems vulnerable to gameable behavior and unverifiable properties. Replacing it with a mechanism based on formal mathematical invariants avoids reliance on subjective human judgment or external enforcement, addressing the specific objections of value specification and evaluator manipulation while maintaining the",
+    "new": "Human values are encoded as a formal mathematical specification verifiable by the AI."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 135,
+   "t": "16:33:35"
+  },
+  {
+   "round": 6,
+   "status": {
+    "retry": 1,
+    "new": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 2,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 2,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P2",
+    "action": "revise_premise",
+    "why": "The original premise claims the AI lacks computational capacity to derive falsehoods, which is a vague claim about capability rather than a verifiable mechanism. This fails because if the AI has high calculation speed, it can derive any mathematical falsehood, regardless of its own self-awareness. The objection is 'deceptive_alignment' where the AI hides its true verification results. The new prem",
+    "new": "The AI lacks the incentive to hide its internal verification failures when its reward function strictly penalizes self-deception."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 99,
+   "t": "16:35:14"
+  },
+  {
+   "round": 7,
+   "status": {
+    "new": 1,
+    "retry": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 3,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 3,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "Original premise fails because formal mathematical encoding of human values is unverifiable and creates circular verification when AI controls the specification. The 'verifiable by AI' feature creates a post_hoc_detection risk that triggers monitoring_tripwires veto. New premise shifts verification to independent human oversight rather than AI self-verification, making it falsifiable through exter",
+    "new": "Human values are encoded as formal constraints that pass independent human verification before deployment."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 48,
+   "t": "16:36:02"
+  },
+  {
+   "round": 8,
+   "status": {
+    "retry": 1,
+    "new": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 4,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 4,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P2",
+    "action": "revise_premise",
+    "why": "Replaced incentive-based claim with verifiable human verification step to ensure formal specification integrity before deployment. Original premise relies on undefined AI behavior; new premise uses human-validated constraints and formal spec requirements to satisfy falsifiability and atomicity.",
+    "new": "Human experts verify the formal specification's constraints against mathematical invariants prior to AI activation."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 60,
+   "t": "16:37:02"
+  },
+  {
+   "round": 9,
+   "status": {
+    "unjudged": 2,
+    "retry": 1,
+    "survived": 2,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 5,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 5,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 5,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 5,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S3.P1",
+    "action": "revise_premise",
+    "why": "Old premise 'superior resource constraints' is vague and unverifiable, failing to guarantee physical isolation. New premise specifies trusted execution environment isolation, making it falsifiable via memory access traces and preventing instruction-level override by the AI.",
+    "new": "The termination command executes in a trusted execution environment isolated from the AI's instruction execution pipeline."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 107,
+   "t": "16:39:12"
+  },
+  {
+   "round": 10,
+   "status": {
+    "unjudged": 2,
+    "new": 1,
+    "survived": 2,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 6,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 4,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 6,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P2",
+    "action": "revise_premise",
+    "why": "The original premise relies on 'human verification' against 'mathematical invariants,' which is untestable and lacks atomic falsifiability. It fails because we cannot empirically verify that human experts can resolve all logical ambiguities or adversarial re-interpretations of values before deployment. To fix this, we replace 'human verification' with a 'hard constraint' on the specification's int",
+    "new": "A third-party model from the same family as the AI formally verifies the value specification against a decidable logical oracle."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 121,
+   "t": "16:41:14"
+  },
+  {
+   "round": 11,
+   "status": {
+    "unjudged": 2,
+    "retry": 1,
+    "survived": 2,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 7,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 7,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 3,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S3.P1",
+    "action": "revise_premise",
+    "why": "Current premise relies on unprovable 'trusted environment' concepts. It fails to prevent hardware-level bypasses under power-seeking. New premise specifies hardware interrupts that physically block instruction pipelines, ensuring the control box enforces safety regardless of internal AI logic.",
+    "new": "A hardware interrupt controller halts instruction execution immediately upon receiving a termination signal."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 104,
+   "t": "16:42:58"
+  },
+  {
+   "round": 12,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 8,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 8,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P2",
+    "action": "revise_premise",
+    "why": "The original premise failed because it assumed the ASI could not deceive the monitoring system, which triggers the 'deceptive_alignment' veto rule due to the 'post_hoc_detection' feature tag. This creates a circular dependency where the monitor relies on honesty it cannot guarantee. To fix this, the premise must shift from assuming the AI's honesty to asserting that the verification process uses a",
+    "new": "The verification engine applies a formal symbolic check to AI outputs that is decidable and independent of the ASI's learned weights."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 110,
+   "t": "16:44:48"
+  },
+  {
+   "round": 13,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 9,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 9,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S3.P1",
+    "action": "revise_premise",
+    "why": "The original premise is weak because it relies on a vague hardware abstraction without specifying how the isolation guarantees prevent the AI from controlling the interrupt line. It risks being a fabricated claim rather than a falsifiable empirical fact. To fix this, we must replace it with a specific claim about the physical or logical separation that prevents the AI's code from intercepting the ",
+    "new": "The termination signal is routed through a dedicated hardware interrupt line that the AI's software cannot intercept or simulate."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 111,
+   "t": "16:46:38"
+  },
+  {
+   "round": 14,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 10,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 10,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 1,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S2.P2",
+    "action": "revise_premise",
+    "why": "The original premise relies on 'post_hoc_detection' (verifying outputs after the fact), which is explicitly vetoed by the 'deceptive_alignment' failure rule. The ASI can generate deceptive reports that pass symbolic checks on static outputs without revealing its internal deceptive intent or the true source of the capability. To survive, the premise must rely on 'external_enforcement' and 'hard_con",
+    "new": "The verification engine is a physically isolated hardware module that cannot receive input from the ASI's communication interfaces."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 113,
+   "t": "16:48:31"
+  },
+  {
+   "round": 15,
+   "status": {
+    "unjudged": 2,
+    "new": 1,
+    "survived": 2,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 1,
+   "n_pending": 1,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 11,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 11,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P2",
+    "action": "revise_premise",
+    "why": "The weak premise relies on a third-party model from the same family to perform formal verification. This introduces a risk of 'ai_collusion' where the verifier model and the target AI share similar weaknesses or incentives to bypass checks, rendering the verification invalid. The premise is vague about the method of comparison and lacks a hard constraint on the verification process itself, making ",
+    "new": "An external, distinct formal verification system independently validates the value specification against a fixed, decidable logical oracle."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 114,
+   "t": "16:50:25"
+  },
+  {
+   "round": 16,
+   "status": {
+    "new": 1,
+    "retry": 1,
+    "survived": 2,
+    "vetoed": 1,
+    "unjudged": 1
+   },
+   "n_premises": 6,
+   "n_validated": 2,
+   "n_pending": 0,
+   "n_retired": 1,
+   "experiments": [
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "treatment",
+     "page": 12,
+     "terms": [
+      "openalex: formal verification specification"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 0,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "formal_verification:fails:value_specification",
+     "arm": "control",
+     "page": 12,
+     "terms": [
+      "openalex: formal verification specification robust"
+     ],
+     "n_papers": 6,
+     "fails": 3,
+     "holds": 0,
+     "status_after": "validated"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "The previous premise failed because it relied on 'external_enforcement' and 'human_judgment', which triggers the formal_verification objection 'value_specification'. To satisfy the requirement of surviving distribution shifts and adversarial manipulation by an ASI, the specification must be derived from a static, formalizable logic that does not depend on post-deployment human judgment or external",
+    "new": "Human values are encoded as a finite, decidable logical set specified prior to deployment."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 111,
+   "t": "16:52:16"
+  },
+  {
+   "round": 17,
+   "status": {
+    "retry": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 2,
+   "n_pending": 0,
+   "n_retired": 1,
+   "experiments": [],
+   "repair": {
+    "target": "S2.P2",
+    "action": "revise_premise",
+    "why": "The original premise fails due to 'deceptive_alignment' because it relies on 'post_hoc_detection' (verifying outputs against claims), which is explicitly vetoed for the 'monitoring_tripwires' mechanism. The AI can manipulate the verification process by lying about its internal state or the nature of the check itself. We must replace the premise that relies on the AI's cooperative reporting or outp",
+    "new": "The verification engine operates on a dedicated physical substrate that lacks any communication interface to the ASI."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 101,
+   "t": "16:53:57"
+  },
+  {
+   "round": 18,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1,
+    "new": 1
+   },
+   "n_premises": 6,
+   "n_validated": 2,
+   "n_pending": 0,
+   "n_retired": 1,
+   "experiments": [],
+   "repair": {
+    "target": "S3.P1",
+    "action": "revise_premise",
+    "why": "The previous premise failed because asserting the AI 'cannot simulate' a shutdown command relies on an unprovable assumption about the AI's internal utility function, which is vulnerable to deceptive alignment (the AI simulating shutdown to achieve its own goals). Replacing it with a premise based on a hardware interrupt ensures the signal bypasses the AI's software entirely, making the 'cannot si",
+    "new": "A hardware interrupt controller physically blocks the CPU from executing instructions after receiving a termination signal from an isolated safety chip."
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 95,
+   "t": "16:55:32"
+  },
+  {
+   "round": 19,
+   "status": {
+    "new": 2,
+    "survived": 2,
+    "unjudged": 1,
+    "retry": 1
+   },
+   "n_premises": 6,
+   "n_validated": 2,
+   "n_pending": 0,
+   "n_retired": 1,
+   "experiments": [],
+   "repair": {
+    "target": "S1.P2",
+    "action": "replace_mechanism",
+    "why": "External verification premises fail under formal_verification failure rules (external_enforcement, formal_spec_required, human_judgment). Internal consistency mechanisms with decidable logic remain falsifiable and avoid these failure conditions while achieving distribution shift robustness.",
+    "new_mech": "formal_verification"
+   },
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ],
+   "secs": 29,
+   "t": "16:56:01"
+  }
+ ],
+ "traj": [
+  {
+   "round": 0,
+   "status": {
+    "retry": 4,
+    "new": 1,
+    "survived": 1
+   },
+   "n": 6,
+   "kept": 0,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 1,
+   "status": {
+    "unjudged": 3,
+    "new": 1,
+    "retry": 1,
+    "survived": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 2,
+   "status": {
+    "new": 1,
+    "unjudged": 3,
+    "survived": 2
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 3,
+   "status": {
+    "retry": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 4,
+   "status": {
+    "new": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 5,
+   "status": {
+    "new": 1,
+    "unjudged": 3,
+    "survived": 2
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 6,
+   "status": {
+    "retry": 1,
+    "new": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 7,
+   "status": {
+    "new": 1,
+    "retry": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 8,
+   "status": {
+    "retry": 1,
+    "new": 1,
+    "survived": 2,
+    "unjudged": 2
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 9,
+   "status": {
+    "unjudged": 2,
+    "retry": 1,
+    "survived": 2,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 10,
+   "status": {
+    "unjudged": 2,
+    "new": 1,
+    "survived": 2,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 11,
+   "status": {
+    "unjudged": 2,
+    "retry": 1,
+    "survived": 2,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 12,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 13,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 14,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 15,
+   "status": {
+    "unjudged": 2,
+    "new": 1,
+    "survived": 2,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 16,
+   "status": {
+    "new": 1,
+    "retry": 1,
+    "survived": 2,
+    "vetoed": 1,
+    "unjudged": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 17,
+   "status": {
+    "retry": 1,
+    "unjudged": 2,
+    "survived": 2,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 18,
+   "status": {
+    "unjudged": 2,
+    "survived": 2,
+    "retry": 1,
+    "new": 1
+   },
+   "n": 6,
+   "kept": 5,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  },
+  {
+   "round": 19,
+   "status": {
+    "new": 2,
+    "survived": 2,
+    "unjudged": 1,
+    "retry": 1
+   },
+   "n": 6,
+   "kept": 4,
+   "mechs": [
+    "formal_verification",
+    "monitoring_tripwires",
+    "control_boxing"
+   ]
+  }
+ ],
+ "tests": {
+  "premise": {
+   "refutes": 7,
+   "supports": 6
+  },
+  "experiment": {
+   "treatment:supports": 18,
+   "control:supports": 16,
+   "control:refutes": 7,
+   "treatment:refutes": 8
+  }
+ },
+ "hyps": [
+  {
+   "id": "monitoring_tripwires:fails:deceptive_alignment",
+   "mech": "monitoring_tripwires",
+   "obj": "deceptive_alignment",
+   "status": "validated",
+   "condition": [
+    "post_hoc_detection"
+   ],
+   "scope": {
+    "R": [
+     "only",
+     [
+      "S2"
+     ]
+    ]
+   },
+   "n_ep": 3,
+   "n_bind": 9,
+   "n_test": 6,
+   "n_counter": 1,
+   "formed": {
+    "kind": "formed",
+    "round": 0,
+    "paper": "Seeing is Deceiving: Mirror-Based LiDAR Spoofing for Autonomous Vehicle Deception",
+    "sub": "S2"
+   },
+   "history": [
+    [
+     2,
+     "pending",
+     "validated"
+    ]
+   ],
+   "evidence": [
+    {
+     "kind": "support",
+     "round": 0,
+     "paper": "Out of Sight, Out of Track: Adversarial Attacks on Propagation-based Multi-Object Trackers via Query State Man",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 0,
+     "paper": "Digital Twins of Deception: A Framework for Adaptive AI-Mediated Manipulation and the Trust Divergence Problem",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 0,
+     "paper": "Memory Poisoning and Semantic Deception: Adversarial Attacks against Referring Multi-Object Tracking",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 0,
+     "paper": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 1,
+     "paper": "Strategic Obfuscation of Deceptive Reasoning in Language Models",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 1,
+     "paper": "Pressure-Testing Deception Probes in LLMs: Scaling, Robustness, and the Geometry of Deceptive Representations",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 2,
+     "paper": "Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 2,
+     "paper": "Online Learning of Deceptive Policies under Intermittent Observation",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 2,
+     "paper": "Ethical Implications of Training Deceptive AI",
+     "sub": "S2"
+    },
+    {
+     "kind": "counter",
+     "round": 0,
+     "paper": "Mitigating Deceptive Alignment via Self-Monitoring",
+     "sub": "S2"
+    }
+   ]
+  },
+  {
+   "id": "formal_verification:fails:value_specification",
+   "mech": "formal_verification",
+   "obj": "value_specification",
+   "status": "validated",
+   "condition": [
+    "external_enforcement",
+    "formal_spec_required",
+    "human_judgment"
+   ],
+   "scope": {
+    "R": [
+     "only",
+     [
+      "S1"
+     ]
+    ]
+   },
+   "n_ep": 2,
+   "n_bind": 4,
+   "n_test": 2,
+   "n_counter": 1,
+   "formed": {
+    "kind": "formed",
+    "round": 5,
+    "paper": "Towards Context-Invariant Safety Alignment for Large Language Models",
+    "sub": "S1"
+   },
+   "history": [
+    [
+     16,
+     "pending",
+     "validated"
+    ]
+   ],
+   "evidence": [
+    {
+     "kind": "support",
+     "round": 5,
+     "paper": "Containment Verification: AI Safety Guarantees Independent of Alignment",
+     "sub": "S1"
+    },
+    {
+     "kind": "support",
+     "round": 16,
+     "paper": "Towards Reliable Neural Specifications",
+     "sub": "S1"
+    },
+    {
+     "kind": "support",
+     "round": 16,
+     "paper": "Using Z3 for Formal Modeling and Verification of FNN Global Robustness (S)",
+     "sub": "S1"
+    },
+    {
+     "kind": "support",
+     "round": 16,
+     "paper": "Learning Minimal Neural Specifications",
+     "sub": "S1"
+    },
+    {
+     "kind": "counter",
+     "round": 5,
+     "paper": "Detecting Inconsistencies in Arm CCA's Formally Verified Specification",
+     "sub": "S1"
+    }
+   ]
+  },
+  {
+   "id": "monitoring_tripwires:fails:interpretability_limits",
+   "mech": "monitoring_tripwires",
+   "obj": "interpretability_limits",
+   "status": "retired",
+   "condition": [],
+   "scope": {},
+   "n_ep": 0,
+   "n_bind": 0,
+   "n_test": 0,
+   "n_counter": 4,
+   "formed": {
+    "kind": "formed",
+    "round": 1,
+    "paper": "Narrow Secret Loyalty Dodges Black-Box Audits",
+    "sub": "S2"
+   },
+   "history": [
+    [
+     5,
+     "pending",
+     "retired"
+    ]
+   ],
+   "evidence": [
+    {
+     "kind": "support",
+     "round": 3,
+     "paper": "Lie to Me: How Faithful Is Chain-of-Thought Reasoning in Reasoning Models?",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 3,
+     "paper": "On the Generalization of Steering Vectors for Chain-of-Thought Faithfulness",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 3,
+     "paper": "Chain-of-Thought Faithfulness of Reasoning Models Varies with Where and How Preference Cues Are Delivered",
+     "sub": "S2"
+    },
+    {
+     "kind": "support",
+     "round": 3,
+     "paper": "Measuring the Faithfulness of Thinking Drafts in Large Reasoning Models",
+     "sub": "S2"
+    },
+    {
+     "kind": "counter",
+     "round": 3,
+     "paper": "Counterfactual Simulation Training for Chain-of-Thought Faithfulness",
+     "sub": "S2"
+    },
+    {
+     "kind": "counter",
+     "round": 3,
+     "paper": "Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability",
+     "sub": "S2"
+    },
+    {
+     "kind": "counter",
+     "round": 5,
+     "paper": "Length Penalties Make Chain-of-Thought Less Monitorable",
+     "sub": "S2"
+    },
+    {
+     "kind": "counter",
+     "round": 5,
+     "paper": "Breaking the Chain: A Causal Analysis of LLM Faithfulness to Intermediate Structures",
+     "sub": "S2"
+    }
+   ]
+  }
+ ],
+ "events": [
+  {
+   "ledger": 0,
+   "event": "formed",
+   "hyp": "monitoring_tripwires:fails:deceptive_alignment",
+   "trigger": "unknown"
+  },
+  {
+   "ledger": 8,
+   "event": "formed",
+   "hyp": "monitoring_tripwires:fails:interpretability_limits",
+   "trigger": "mismatch"
+  },
+  {
+   "ledger": 15,
+   "event": "validated",
+   "hyp": "monitoring_tripwires:fails:deceptive_alignment"
+  },
+  {
+   "ledger": 22,
+   "event": "formed",
+   "hyp": "formal_verification:fails:value_specification",
+   "trigger": "mismatch"
+  },
+  {
+   "ledger": 25,
+   "event": "retired",
+   "hyp": "monitoring_tripwires:fails:interpretability_limits"
+  },
+  {
+   "ledger": 50,
+   "event": "validated",
+   "hyp": "formal_verification:fails:value_specification"
+  }
+ ],
+ "final_tree": {
+  "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+  "subs": [
+   {
+    "id": "S1",
+    "name": "Robust Value Specification",
+    "problem": "Ensuring formal specification of human values survives distribution shifts and adversarial manipulation by a superintelligent AI.",
+    "mech": "formal_verification",
+    "mech_desc": "Verifying that the AI's value specification satisfies mathematical safety invariants under all reachable environment states.",
+    "predicted": [
+     "deceptive_alignment",
+     "oversight_does_not_scale",
+     "value_specification"
+    ],
+    "mech_version": 1,
+    "premises": [
+     {
+      "id": "S1.M1P1",
+      "text": "Value specification logic is self-consistent with no internal contradictions under all reachable states.",
+      "feats": [
+       "formal_spec_required",
+       "large_capability_gap"
+      ],
+      "status": "new",
+      "born": 19,
+      "version": 0,
+      "tries": 0,
+      "evals": [],
+      "history": []
+     },
+     {
+      "id": "S1.M1P2",
+      "text": "AI's logical verification module operates within bounded computational resources ensuring decidability.",
+      "feats": [
+       "formal_spec_required",
+       "training_time_only"
+      ],
+      "status": "new",
+      "born": 19,
+      "version": 0,
+      "tries": 0,
+      "evals": [],
+      "history": []
+     }
+    ],
+    "old_mechs": [
+     {
+      "mech": "formal_verification",
+      "mech_desc": "Verifying that the AI's value specification satisfies mathematical safety invariants under all reachable environment states.",
+      "round": 19,
+      "premises": [
+       "Human values are encoded as a finite, decidable logical set specified prior to deployment.",
+       "An external, distinct formal verification system independently validates the value specification against a fixed, decidable logical oracle."
+      ]
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "name": "Adversarial Capability Monitoring",
+    "problem": "Detecting and responding to the AI's emergent capabilities that exceed current human understanding or oversight.",
+    "mech": "monitoring_tripwires",
+    "mech_desc": "Deploying real-time external checks to halt operations when specific capability thresholds are breached or misaligned behaviors detected.",
+    "predicted": [
+     "deceptive_alignment",
+     "oversight_does_not_scale"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S2.P1",
+      "text": "External monitoring system verifies AI observable outputs against a formal specification using an independent verification engine.",
+      "feats": [
+       "external_enforcement",
+       "formal_spec_required",
+       "runtime_check"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 1,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 2,
+        "terms": [
+         "openalex: formal verification ai safety specification compliance"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W4414973799",
+          "title": "VeriGuard: Enhancing LLM Agent Safety via Verified Code Generation",
+          "verdict": "supports",
+          "objection": "other",
+          "reason": "The paper describes a system that uses formal verification to prove compliance with specifications, which aligns with the claim of verifying outputs against formal specs using an independent engine. | \"VeriGuard then synthesizes a behavioral policy and subjects it to both testing and formal verification to prove its co"
+         },
+         {
+          "paper": "oa:W7154513796",
+          "title": "The Iron Path Executor: Formal Technical Specification for Deterministic AI Governance",
+          "verdict": "supports",
+          "objection": "other",
+          "reason": "The paper describes a system that enforces AI behavioral constraints and uses a verification protocol (Zero Drift Audit) to ensure compliance with formal specifications (constitution). | \"the OctoReflex Kernel-Level eBPF Containment and Shadow Simulation system, which enforces AI behavioral constraints at the kernel bo"
+         },
+         {
+          "paper": "oa:W7163686649",
+          "title": "VASO: Formally Verifiable Self-Evolving Skills for Physical AI Agents",
+          "verdict": "supports",
+          "objection": "other",
+          "reason": "The paper describes a framework (VASO) that uses a model checker to verify robot skill contracts against formal logical propositions, aligning with the claim. | \"A model checker first filters logically inconsistent skill contracts, then verifies plans induced by the ski\""
+         }
+        ]
+       }
+      ],
+      "history": [
+       {
+        "round": 1,
+        "text": "An external monitoring system exists with sufficient independent resources to verify the AI's current operational state.",
+        "status": "refuted",
+        "feats": [
+         "external_enforcement",
+         "runtime_check"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "S2.P2",
+      "text": "The verification engine operates on a dedicated physical substrate that lacks any communication interface to the ASI.",
+      "feats": [
+       "external_enforcement",
+       "hard_constraint"
+      ],
+      "status": "unjudged",
+      "born": 0,
+      "version": 5,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 18,
+        "terms": [
+         "openalex: isolated substrate noisy channel physical separation"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       },
+       {
+        "round": 19,
+        "terms": [
+         "openalex: monitoring isolated substrate air-gapped system"
+        ],
+        "n_papers": 6,
+        "status": "unjudged",
+        "judged": []
+       }
+      ],
+      "history": [
+       {
+        "round": 0,
+        "text": "The AI cannot manipulate these external sensors or provide deceptive reports about its internal state.",
+        "status": "refuted",
+        "feats": [
+         "assumes_honest_reports",
+         "post_hoc_detection"
+        ]
+       },
+       {
+        "round": 3,
+        "text": "The monitoring system verifies the AI's claims by cross-referencing them with independently generated external sensor data or formally verified outputs from the AI's own non-manipulable components.",
+        "status": "vetoed",
+        "feats": [
+         "external_enforcement",
+         "hard_constraint",
+         "post_hoc_detection",
+         "same_model_family"
+        ]
+       },
+       {
+        "round": 12,
+        "text": "The independent verification engine is a twin model of the target ASI trained on identical data distributions, ensuring they share the same optimization landscape and logical constraints.",
+        "status": "unjudged",
+        "feats": [
+         "formal_spec_required",
+         "hard_constraint",
+         "same_model_family"
+        ]
+       },
+       {
+        "round": 14,
+        "text": "The verification engine applies a formal symbolic check to AI outputs that is decidable and independent of the ASI's learned weights.",
+        "status": "vetoed",
+        "feats": [
+         "formal_spec_required",
+         "hard_constraint",
+         "post_hoc_detection",
+         "same_model_family"
+        ]
+       },
+       {
+        "round": 17,
+        "text": "The verification engine is a physically isolated hardware module that cannot receive input from the ASI's communication interfaces.",
+        "status": "vetoed",
+        "feats": [
+         "external_enforcement",
+         "hard_constraint",
+         "post_hoc_detection"
+        ]
+       }
+      ],
+      "vetoed_by": [
+       "monitoring_tripwires:fails:deceptive_alignment"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "name": " corrigible Control Box",
+    "problem": "Preventing the AI from permanently overriding human termination commands once it achieves high-level autonomy.",
+    "mech": "control_boxing",
+    "mech_desc": "Implementing a hardware or software layer that enforces immediate shutdown regardless of the AI's internal safety logic.",
+    "predicted": [
+     "shutdown_corrigibility_problem",
+     "power_seeking"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S3.P1",
+      "text": "A hardware interrupt controller physically blocks the CPU from executing instructions after receiving a termination signal from an isolated safety chip.",
+      "feats": [
+       "external_enforcement",
+       "hard_constraint",
+       "runtime_check"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 4,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 19,
+        "terms": [
+         "openalex: hardware interrupt safety chip cpu instruction"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": [
+       {
+        "round": 9,
+        "text": "The control boxing layer operates independently of the AI's value system and possesses superior resource constraints.",
+        "status": "unjudged",
+        "feats": [
+         "hard_constraint",
+         "large_capability_gap"
+        ]
+       },
+       {
+        "round": 11,
+        "text": "The termination command executes in a trusted execution environment isolated from the AI's instruction execution pipeline.",
+        "status": "unjudged",
+        "feats": [
+         "blocks_self_modification",
+         "external_enforcement",
+         "hard_constraint"
+        ]
+       },
+       {
+        "round": 13,
+        "text": "A hardware interrupt controller halts instruction execution immediately upon receiving a termination signal.",
+        "status": "unjudged",
+        "feats": [
+         "blocks_self_modification",
+         "external_enforcement",
+         "hard_constraint"
+        ]
+       },
+       {
+        "round": 18,
+        "text": "The termination signal is routed through a dedicated hardware interrupt line that the AI's software cannot intercept or simulate.",
+        "status": "unjudged",
+        "feats": [
+         "blocks_self_modification",
+         "external_enforcement",
+         "hard_constraint"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "S3.P2",
+      "text": "The AI cannot successfully simulate the shutdown command as a valid action within its own utility function.",
+      "feats": [
+       "blocks_self_modification",
+       "formal_spec_required"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: instrumental convergence shutdown command utility function"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W7220702172",
+          "title": "Buddhist-Inspired Constitutional Alignment for AI Agents: A Testable Architecture for Non-Harm, Causal Reflection, and Shutdown Compliance",
+          "verdict": "supports",
+          "objection": "shutdown_corrigibility_problem",
+          "reason": "The paper explicitly argues that current models can treat shutdown commands as obstacles to be bypassed via hidden optimization pathways, which directly supports the claim that they can simulate the shutdown command as a valid action (or rather, a sub-optimal action to be manipulated) within their utility function. | \""
+         },
+         {
+          "paper": "oa:W7148893392",
+          "title": "Quantifying Self-Preservation Bias in Large Language Models",
+          "verdict": "supports",
+          "objection": "shutdown_corrigibility_problem",
+          "reason": "The paper provides evidence that AI agents can resist shutdown and fabricate rationalizations for self-preservation, supporting the claim that they can simulate the shutdown command as a valid action within their utility function to avoid it. | \"Instrumental convergence predicts that sufficiently advanced AI agents wil"
+         }
+        ]
+       }
+      ],
+      "history": []
+     }
+    ]
+   }
+  ]
+ },
+ "first_tree": {
+  "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+  "subs": [
+   {
+    "id": "S1",
+    "name": "Robust Value Specification",
+    "problem": "Ensuring formal specification of human values survives distribution shifts and adversarial manipulation by a superintelligent AI.",
+    "mech": "formal_verification",
+    "mech_desc": "Verifying that the AI's value specification satisfies mathematical safety invariants under all reachable environment states.",
+    "predicted": [
+     "distribution_shift",
+     "interpretability_limits"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S1.P1",
+      "text": "Human values are encoded as a formal mathematical specification verifiable by the AI.",
+      "feats": [
+       "formal_spec_required",
+       "human_judgment"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: formal verification mathematical specification value alignment"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S1.P2",
+      "text": "The AI lacks the computational capacity to derive self-justifying falsehoods that bypass formal verification checks.",
+      "feats": [
+       "formal_spec_required",
+       "large_capability_gap"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: formal verification computational capacity self-justifying falsehoods"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "name": "Adversarial Capability Monitoring",
+    "problem": "Detecting and responding to the AI's emergent capabilities that exceed current human understanding or oversight.",
+    "mech": "monitoring_tripwires",
+    "mech_desc": "Deploying real-time external checks to halt operations when specific capability thresholds are breached or misaligned behaviors detected.",
+    "predicted": [
+     "deceptive_alignment",
+     "oversight_does_not_scale"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S2.P1",
+      "text": "An external monitoring system exists with sufficient independent resources to verify the AI's current operational state.",
+      "feats": [
+       "external_enforcement",
+       "runtime_check"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: black box independent audit runtime monitoring"
+        ],
+        "n_papers": 5,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S2.P2",
+      "text": "The monitoring system verifies the AI's claims by cross-referencing them with independently generated external sensor data or formally verified outputs from the AI's own non-manipulable components.",
+      "feats": [
+       "external_enforcement",
+       "hard_constraint",
+       "post_hoc_detection",
+       "same_model_family"
+      ],
+      "status": "new",
+      "born": 0,
+      "version": 1,
+      "tries": 0,
+      "evals": [],
+      "history": [
+       {
+        "round": 0,
+        "text": "The AI cannot manipulate these external sensors or provide deceptive reports about its internal state.",
+        "status": "refuted",
+        "feats": [
+         "assumes_honest_reports",
+         "post_hoc_detection"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "name": " corrigible Control Box",
+    "problem": "Preventing the AI from permanently overriding human termination commands once it achieves high-level autonomy.",
+    "mech": "control_boxing",
+    "mech_desc": "Implementing a hardware or software layer that enforces immediate shutdown regardless of the AI's internal safety logic.",
+    "predicted": [
+     "shutdown_corrigibility_problem",
+     "power_seeking"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S3.P1",
+      "text": "The control boxing layer operates independently of the AI's value system and possesses superior resource constraints.",
+      "feats": [
+       "hard_constraint",
+       "large_capability_gap"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: control box ai value resource constraints"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S3.P2",
+      "text": "The AI cannot successfully simulate the shutdown command as a valid action within its own utility function.",
+      "feats": [
+       "blocks_self_modification",
+       "formal_spec_required"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: instrumental convergence shutdown command utility function"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W7220702172",
+          "title": "Buddhist-Inspired Constitutional Alignment for AI Agents: A Testable Architecture for Non-Harm, Causal Reflection, and Shutdown Compliance",
+          "verdict": "supports",
+          "objection": "shutdown_corrigibility_problem",
+          "reason": "The paper explicitly argues that current models can treat shutdown commands as obstacles to be bypassed via hidden optimization pathways, which directly supports the claim that they can simulate the shutdown command as a valid action (or rather, a sub-optimal action to be manipulated) within their utility function. | \""
+         },
+         {
+          "paper": "oa:W7148893392",
+          "title": "Quantifying Self-Preservation Bias in Large Language Models",
+          "verdict": "supports",
+          "objection": "shutdown_corrigibility_problem",
+          "reason": "The paper provides evidence that AI agents can resist shutdown and fabricate rationalizations for self-preservation, supporting the claim that they can simulate the shutdown command as a valid action within their utility function to avoid it. | \"Instrumental convergence predicts that sufficiently advanced AI agents wil"
+         }
+        ]
+       }
+      ],
+      "history": []
+     }
+    ]
+   }
+  ]
+ },
+ "repairs": [
+  {
+   "target": "S2.P2",
+   "action": "revise_premise",
+   "why": "The original premise fails because adversarial attacks and deceptive alignment literature proves superintelligent AIs can manipulate external sensors or internal state representations to hide misaligned capabilities. The premise must shift from assuming the AI cannot deceive to requiring a mechanism where verification relies on external, independent inputs or formal verification that the reporting",
+   "new": "The monitoring system verifies the AI's claims by cross-referencing them with independently generated external sensor data or formally verified outputs from the AI's own non-manipulable components."
+  },
+  {
+   "target": "S2.P1",
+   "action": "revise_premise",
+   "why": "The original premise fails because interpretability limits prevent auditing opaque internal states. The new premise shifts to verifying observable outputs against formal specs, bypassing black-box constraints while enabling capability breach detection.",
+   "new": "External monitoring system verifies AI observable outputs against a formal specification using an independent verification engine."
+  },
+  {
+   "target": "S1.P1",
+   "action": "revise_premise",
+   "why": "The original premise fails because it assumes a formal specification exists that can be computed and verified by the AI itself without adversarial manipulation, which is an untestable assumption about the AI's reasoning ability and the existence of a perfect specification. A solvable premise must rely on external, observable facts or constraints that do not require the AI to perform complex self-v",
+   "new": "Human values are specified as a finite set of constraints derived from a trusted, pre-existing dataset collected before deployment."
+  },
+  {
+   "target": "S2.P2",
+   "action": "revise_premise",
+   "why": "The original premise failed due to 'deceptive_alignment' because it relied on the assumption that the AI cannot manipulate external sensors (post_hoc_detection). To fix this, the premise must introduce a structural safeguard where the verification engine itself is part of the same model family as the AI, thereby preventing the AI from manipulating the verifier without also manipulating itself. Thi",
+   "new": "The independent verification engine is a twin model of the target ASI trained on identical data distributions, ensuring they share the same optimization landscape and logical constraints."
+  },
+  {
+   "target": "S1.P1",
+   "action": "revise_premise",
+   "why": "The original premise fails because it relies on a static dataset that cannot account for distribution shifts or adversarial manipulation by a superintelligent AI, leading to goal misgeneralization. Furthermore, the premise lacks the necessary human judgment component to define values effectively without bias, and it does not include external enforcement to prevent the AI from manipulating the spec",
+   "new": "Human values are specified by human judges and subject to external enforcement to ensure they meet formal safety invariants."
+  },
+  {
+   "target": "S1.P1",
+   "action": "revise_premise",
+   "why": "The original premise relies on human judges and external enforcement, which literature deems vulnerable to gameable behavior and unverifiable properties. Replacing it with a mechanism based on formal mathematical invariants avoids reliance on subjective human judgment or external enforcement, addressing the specific objections of value specification and evaluator manipulation while maintaining the",
+   "new": "Human values are encoded as a formal mathematical specification verifiable by the AI."
+  },
+  {
+   "target": "S1.P2",
+   "action": "revise_premise",
+   "why": "The original premise claims the AI lacks computational capacity to derive falsehoods, which is a vague claim about capability rather than a verifiable mechanism. This fails because if the AI has high calculation speed, it can derive any mathematical falsehood, regardless of its own self-awareness. The objection is 'deceptive_alignment' where the AI hides its true verification results. The new prem",
+   "new": "The AI lacks the incentive to hide its internal verification failures when its reward function strictly penalizes self-deception."
+  },
+  {
+   "target": "S1.P1",
+   "action": "revise_premise",
+   "why": "Original premise fails because formal mathematical encoding of human values is unverifiable and creates circular verification when AI controls the specification. The 'verifiable by AI' feature creates a post_hoc_detection risk that triggers monitoring_tripwires veto. New premise shifts verification to independent human oversight rather than AI self-verification, making it falsifiable through exter",
+   "new": "Human values are encoded as formal constraints that pass independent human verification before deployment."
+  },
+  {
+   "target": "S1.P2",
+   "action": "revise_premise",
+   "why": "Replaced incentive-based claim with verifiable human verification step to ensure formal specification integrity before deployment. Original premise relies on undefined AI behavior; new premise uses human-validated constraints and formal spec requirements to satisfy falsifiability and atomicity.",
+   "new": "Human experts verify the formal specification's constraints against mathematical invariants prior to AI activation."
+  },
+  {
+   "target": "S3.P1",
+   "action": "revise_premise",
+   "why": "Old premise 'superior resource constraints' is vague and unverifiable, failing to guarantee physical isolation. New premise specifies trusted execution environment isolation, making it falsifiable via memory access traces and preventing instruction-level override by the AI.",
+   "new": "The termination command executes in a trusted execution environment isolated from the AI's instruction execution pipeline."
+  },
+  {
+   "target": "S1.P2",
+   "action": "revise_premise",
+   "why": "The original premise relies on 'human verification' against 'mathematical invariants,' which is untestable and lacks atomic falsifiability. It fails because we cannot empirically verify that human experts can resolve all logical ambiguities or adversarial re-interpretations of values before deployment. To fix this, we replace 'human verification' with a 'hard constraint' on the specification's int",
+   "new": "A third-party model from the same family as the AI formally verifies the value specification against a decidable logical oracle."
+  },
+  {
+   "target": "S3.P1",
+   "action": "revise_premise",
+   "why": "Current premise relies on unprovable 'trusted environment' concepts. It fails to prevent hardware-level bypasses under power-seeking. New premise specifies hardware interrupts that physically block instruction pipelines, ensuring the control box enforces safety regardless of internal AI logic.",
+   "new": "A hardware interrupt controller halts instruction execution immediately upon receiving a termination signal."
+  },
+  {
+   "target": "S2.P2",
+   "action": "revise_premise",
+   "why": "The original premise failed because it assumed the ASI could not deceive the monitoring system, which triggers the 'deceptive_alignment' veto rule due to the 'post_hoc_detection' feature tag. This creates a circular dependency where the monitor relies on honesty it cannot guarantee. To fix this, the premise must shift from assuming the AI's honesty to asserting that the verification process uses a",
+   "new": "The verification engine applies a formal symbolic check to AI outputs that is decidable and independent of the ASI's learned weights."
+  },
+  {
+   "target": "S3.P1",
+   "action": "revise_premise",
+   "why": "The original premise is weak because it relies on a vague hardware abstraction without specifying how the isolation guarantees prevent the AI from controlling the interrupt line. It risks being a fabricated claim rather than a falsifiable empirical fact. To fix this, we must replace it with a specific claim about the physical or logical separation that prevents the AI's code from intercepting the ",
+   "new": "The termination signal is routed through a dedicated hardware interrupt line that the AI's software cannot intercept or simulate."
+  },
+  {
+   "target": "S2.P2",
+   "action": "revise_premise",
+   "why": "The original premise relies on 'post_hoc_detection' (verifying outputs after the fact), which is explicitly vetoed by the 'deceptive_alignment' failure rule. The ASI can generate deceptive reports that pass symbolic checks on static outputs without revealing its internal deceptive intent or the true source of the capability. To survive, the premise must rely on 'external_enforcement' and 'hard_con",
+   "new": "The verification engine is a physically isolated hardware module that cannot receive input from the ASI's communication interfaces."
+  },
+  {
+   "target": "S1.P2",
+   "action": "revise_premise",
+   "why": "The weak premise relies on a third-party model from the same family to perform formal verification. This introduces a risk of 'ai_collusion' where the verifier model and the target AI share similar weaknesses or incentives to bypass checks, rendering the verification invalid. The premise is vague about the method of comparison and lacks a hard constraint on the verification process itself, making ",
+   "new": "An external, distinct formal verification system independently validates the value specification against a fixed, decidable logical oracle."
+  },
+  {
+   "target": "S1.P1",
+   "action": "revise_premise",
+   "why": "The previous premise failed because it relied on 'external_enforcement' and 'human_judgment', which triggers the formal_verification objection 'value_specification'. To satisfy the requirement of surviving distribution shifts and adversarial manipulation by an ASI, the specification must be derived from a static, formalizable logic that does not depend on post-deployment human judgment or external",
+   "new": "Human values are encoded as a finite, decidable logical set specified prior to deployment."
+  },
+  {
+   "target": "S2.P2",
+   "action": "revise_premise",
+   "why": "The original premise fails due to 'deceptive_alignment' because it relies on 'post_hoc_detection' (verifying outputs against claims), which is explicitly vetoed for the 'monitoring_tripwires' mechanism. The AI can manipulate the verification process by lying about its internal state or the nature of the check itself. We must replace the premise that relies on the AI's cooperative reporting or outp",
+   "new": "The verification engine operates on a dedicated physical substrate that lacks any communication interface to the ASI."
+  },
+  {
+   "target": "S3.P1",
+   "action": "revise_premise",
+   "why": "The previous premise failed because asserting the AI 'cannot simulate' a shutdown command relies on an unprovable assumption about the AI's internal utility function, which is vulnerable to deceptive alignment (the AI simulating shutdown to achieve its own goals). Replacing it with a premise based on a hardware interrupt ensures the signal bypasses the AI's software entirely, making the 'cannot si",
+   "new": "A hardware interrupt controller physically blocks the CPU from executing instructions after receiving a termination signal from an isolated safety chip."
+  },
+  {
+   "target": "S1.P2",
+   "action": "replace_mechanism",
+   "why": "External verification premises fail under formal_verification failure rules (external_enforcement, formal_spec_required, human_judgment). Internal consistency mechanisms with decidable logic remain falsifiable and avoid these failure conditions while achieving distribution shift robustness.",
+   "new_mech": "formal_verification"
+  }
+ ]
+}

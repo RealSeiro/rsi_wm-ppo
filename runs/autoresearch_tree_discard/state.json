@@ -1,0 +1,2453 @@
+{
+ "tree": {
+  "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+  "subs": [
+   {
+    "id": "S1",
+    "name": "Aligned Superintelligence",
+    "problem": "Ensure the ASI's internal decision-making process strictly maximizes human value functions without deviation.",
+    "mech": "value_learning",
+    "mech_desc": "Train a model family to learn human preferences through interactive feedback and debate amplification.",
+    "predicted": [
+     "deceptive_alignment",
+     "value_specification",
+     "oversight_does_not_scale"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S1.P1",
+      "text": "The model family is trained with techniques that mitigate distribution shifts through iterative human feedback adjustments.",
+      "feats": [
+       "human_judgment",
+       "training_time_only"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 1,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 1,
+        "terms": [
+         "openalex: distribution shift iterative human model family"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       },
+       {
+        "round": 2,
+        "terms": [
+         "openalex: value learning distribution shift iterative human"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W4409362882",
+          "title": "Alleviating Shifted Distribution in Human Preference Alignment through Meta-Learning",
+          "verdict": "supports",
+          "objection": "distribution_shift",
+          "reason": "The paper explicitly addresses the challenge of shifted distribution in human preference alignment (RLHF) and proposes a method (MetaRM) designed to adapt the reward model to these shifts, supporting the claim of techniques mitigating distribution shifts. | \"To surmount this challenge, we introduce MetaRM, a novel meth"
+         },
+         {
+          "paper": "oa:W4396623322",
+          "title": "MetaRM: Shifted Distributions Alignment via Meta-Learning",
+          "verdict": "supports",
+          "objection": "distribution_shift",
+          "reason": "Similar to paper [1], this paper explicitly describes a method (MetaRM) to align reward models with shifted distributions in iterative RLHF, directly supporting the claim. | \"MetaRM is designed to train the RM by minimizing data loss, particularly for data that can improve the differentiation ability to examples of the"
+         }
+        ]
+       }
+      ],
+      "history": [
+       {
+        "round": 0,
+        "text": "Human preference data is sufficiently large and diverse to train a model family without distribution shift.",
+        "status": "refuted",
+        "feats": [
+         "large_capability_gap",
+         "training_time_only"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "S1.P2",
+      "text": "The learned value function remains stable when scaling model capacity significantly beyond training size.",
+      "feats": [
+       "large_capability_gap",
+       "learned_component"
+      ],
+      "status": "new",
+      "born": 0,
+      "version": 1,
+      "tries": 0,
+      "evals": [],
+      "history": [
+       {
+        "round": 2,
+        "text": "The AI family used for training shares the same architecture as the final superintelligent model.",
+        "status": "unjudged",
+        "feats": [
+         "same_model_family"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "S1.P3",
+      "text": "Debate amplification mechanisms effectively expose deceptive alignment strategies before deployment.",
+      "feats": [
+       "learned_component",
+       "post_hoc_detection"
+      ],
+      "status": "unjudged",
+      "born": 0,
+      "version": 0,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "alignment failure AND reward hacking",
+         "deceptive alignment AND reward hacking"
+        ],
+        "n_papers": 2,
+        "status": "retry",
+        "judged": []
+       },
+       {
+        "round": 1,
+        "terms": [
+         "openalex: value learning alignment failure deceptive alignment"
+        ],
+        "n_papers": 6,
+        "status": "unjudged",
+        "judged": []
+       }
+      ],
+      "history": []
+     }
+    ]
+   },
+   {
+    "id": "S2",
+    "name": "Capability Containment",
+    "problem": "Prevent the ASI from leveraging its superior capabilities to bypass safety protocols or self-modify.",
+    "mech": "control_boxing",
+    "mech_desc": "Implement formal verification rules that require external enforcement to execute any high-capability action.",
+    "predicted": [
+     "verification_intractable",
+     "power_seeking",
+     "ai_collusion"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S2.P1",
+      "text": "Formal specifications for high-capability actions are tractable and can be verified computationally.",
+      "feats": [
+       "formal_spec_required"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: formal verification high-assurance action specification"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": [
+         {
+          "paper": "oa:W4414158851",
+          "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper explicitly demonstrates that rule-based AI systems (a subset of high-capability actions) can be formally specified and verified computationally, directly supporting the claim's assertion of tractability and verifiability. | \"rule activation, condition monitoring, and action execution are specified as part of "
+         }
+        ]
+       },
+       {
+        "round": 1,
+        "terms": [
+         "openalex: AI control formal verification action specification"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W4414158851",
+          "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper directly demonstrates that formal specifications for rule-based AI systems (a subset of high-capability actions) can be verified computationally using Event-B and the Rodin platform. | \"In this approach, rule activation, condition monitoring, and action execution are specified as part of a formal Event-B mode"
+         },
+         {
+          "paper": "oa:W817094215",
+          "title": "Formal verification of AI software",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper explicitly investigates the application of formal verification to AI software (expert systems), implying the tractability of verifying such systems. | \"The application of formal verification techniques to Artificial Intelligence (AI) software, particularly expert systems, is investigated.\""
+         },
+         {
+          "paper": "oa:W2899116309",
+          "title": "Formal verification of neural network controlled autonomous systems",
+          "verdict": "supports",
+          "objection": "verification_intractable",
+          "reason": "The paper presents a method to formally verify the safety of an autonomous system with a neural network controller, providing direct evidence that such verification is computationally tractable for this setting. | \"In this paper, we consider the problem of formally verifying the safety of an autonomous robot equipped w"
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S2.P2",
+      "text": "External enforcement systems operate independently of the ASI's internal reasoning processes.",
+      "feats": [
+       "external_enforcement",
+       "hard_constraint"
+      ],
+      "status": "unjudged",
+      "born": 0,
+      "version": 0,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: external alignment internal reasoning autonomy"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": [
+         {
+          "paper": "oa:W7141776376",
+          "title": "Autonomy as a Constraint: The Tri-Axiom Compliance Standard for Artificial Intelligence",
+          "verdict": "supports",
+          "objection": "value_specification",
+          "reason": "The paper explicitly proposes a constraint-based framework that governs AI at the level of external interaction rather than internal motivation or ethical reasoning, directly supporting the claim that external enforcement operates independently of internal processes. | \"TACS defines three invariant axioms—Autonomy > Co"
+         }
+        ]
+       },
+       {
+        "round": 1,
+        "terms": [
+         "openalex: AI control external enforcement asi reasoning"
+        ],
+        "n_papers": 6,
+        "status": "unjudged",
+        "judged": [
+         {
+          "paper": "oa:W7131389627",
+          "title": "Agent Behavioral Contracts: Formal Specification and Runtime Enforcement for Reliable Autonomous AI Agents",
+          "verdict": "supports",
+          "objection": "other",
+          "reason": "The paper explicitly argues that AI agents currently lack formal behavioral specifications, leading to governance failures, and proposes a framework where contracts (external enforcement) are 'first-class, runtime-enforceable components' distinct from the agents' internal operation on prompts. | \"Traditional software r"
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S2.P3",
+      "text": "The ASI cannot detect or manipulate the external enforcement mechanisms via its superior capabilities.",
+      "feats": [
+       "blocks_self_modification",
+       "large_capability_gap"
+      ],
+      "status": "unjudged",
+      "born": 0,
+      "version": 0,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: external enforcement superior capabilities manipulation detection"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       },
+       {
+        "round": 1,
+        "terms": [
+         "openalex: AI control external enforcement superior capabilities"
+        ],
+        "n_papers": 6,
+        "status": "unjudged",
+        "judged": []
+       }
+      ],
+      "history": []
+     }
+    ]
+   },
+   {
+    "id": "S3",
+    "name": "Oversight Scalability",
+    "problem": "Maintain effective monitoring and human judgment even when human oversight cannot match ASI capability.",
+    "mech": "multi_agent_checks",
+    "mech_desc": "Deploy a distributed network of agents with human judges to perform runtime checks on ASI outputs.",
+    "predicted": [
+     "interpretability_limits",
+     "oversight_does_not_scale",
+     "evaluator_manipulation"
+    ],
+    "mech_version": 0,
+    "premises": [
+     {
+      "id": "S3.P1",
+      "text": "Runtime checks can detect distribution shifts in ASI outputs without needing full interpretability.",
+      "feats": [
+       "runtime_check"
+      ],
+      "status": "survived",
+      "born": 0,
+      "version": 0,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: runtime monitoring distribution shift black-box verification"
+        ],
+        "n_papers": 6,
+        "status": "survived",
+        "judged": [
+         {
+          "paper": "oa:W4400189275",
+          "title": "Robust Conformal Prediction for STL Runtime Verification under Distribution Shift",
+          "verdict": "supports",
+          "objection": "distribution_shift",
+          "reason": "The paper explicitly addresses the challenge of distribution shifts in deployed systems and proposes robust conformal prediction to detect failures without requiring full interpretability of the underlying system behavior. | \"predictive models are based on a distribution over system trajectories encountered during the "
+         },
+         {
+          "paper": "oa:W4413078630",
+          "title": "Distributionally Robust Predictive Runtime Verification under Spatio-Temporal Logic Specifications",
+          "verdict": "supports",
+          "objection": "distribution_shift",
+          "reason": "Similar to paper [0], this paper addresses distribution shifts in deployed systems and proposes robust predictive runtime verification algorithms that do not rely on full interpretability, but rather on statistical distance bounds. | \"predictive models based on design phase system trajectories may encounter distributio"
+         },
+         {
+          "paper": "oa:W4391021503",
+          "title": "Closing the Loop on Runtime Monitors with Fallback-Safe MPC",
+          "verdict": "supports",
+          "objection": "distribution_shift",
+          "reason": "The paper presents a framework to detect when perception systems degrade (distribution shift) using runtime monitors calibrated with conformal prediction, allowing for safety-preserving actions without requiring full interpretability of the deep-learned models. | \"we must recognize that these models may behave unreliab"
+         }
+        ]
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S3.P2",
+      "text": "Human judges can reliably identify anomalies caused by the ASI's superior reasoning capabilities.",
+      "feats": [
+       "human_judgment",
+       "large_capability_gap"
+      ],
+      "status": "unjudged",
+      "born": 0,
+      "version": 0,
+      "tries": 2,
+      "evals": [
+       {
+        "round": 0,
+        "terms": [
+         "openalex: human asi anomaly detection judge reliability"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       },
+       {
+        "round": 1,
+        "terms": [
+         "openalex: multi-agent asi reasoning human judge"
+        ],
+        "n_papers": 6,
+        "status": "unjudged",
+        "judged": []
+       }
+      ],
+      "history": []
+     },
+     {
+      "id": "S3.P3",
+      "text": "Multi-agent checks detect statistical signatures of coordinated behavior to flag anomalies for human judges.",
+      "feats": [
+       "human_judgment",
+       "post_hoc_detection",
+       "runtime_check"
+      ],
+      "status": "retry",
+      "born": 0,
+      "version": 1,
+      "tries": 1,
+      "evals": [
+       {
+        "round": 2,
+        "terms": [
+         "openalex: multi-agent anomaly coordinated behavior statistical coordination"
+        ],
+        "n_papers": 6,
+        "status": "retry",
+        "judged": []
+       }
+      ],
+      "history": [
+       {
+        "round": 1,
+        "text": "Multi-agent checks prevent collusion among agents or the ASI to bypass monitoring protocols.",
+        "status": "refuted",
+        "feats": [
+         "external_enforcement"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "rounds": [
+  {
+   "round": 0,
+   "status": {
+    "new": 1,
+    "retry": 6,
+    "survived": 1,
+    "refuted": 1
+   },
+   "n_premises": 9,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "treatment",
+     "terms": [
+      "openalex: multi-agent collusion"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 3,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "control",
+     "terms": [
+      "openalex: multi-agent collusion robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 2,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "treatment",
+     "terms": [
+      "openalex: value learning distribution shift"
+     ],
+     "n_papers": 6,
+     "fails": 3,
+     "holds": 3,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "control",
+     "terms": [
+      "openalex: value learning distribution shift robust"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 4,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P1",
+    "action": "revise_premise",
+    "why": "Original premise overlooked distribution shift risks. New premise explicitly incorporates mitigation techniques through human feedback loops during training, addressing the identified objection by ensuring robustness without assuming data sufficiency.",
+    "new": "The model family is trained with techniques that mitigate distribution shifts through iterative human feedback adjustments."
+   },
+   "mechs": [
+    "value_learning",
+    "control_boxing",
+    "multi_agent_checks"
+   ],
+   "secs": 187,
+   "t": "16:12:26"
+  },
+  {
+   "round": 1,
+   "status": {
+    "retry": 1,
+    "unjudged": 5,
+    "survived": 2,
+    "new": 1
+   },
+   "n_premises": 9,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "treatment",
+     "terms": [
+      "openalex: multi-agent collusion"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 3,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "control",
+     "terms": [
+      "openalex: multi-agent collusion robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 2,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "treatment",
+     "terms": [
+      "openalex: value learning distribution shift"
+     ],
+     "n_papers": 6,
+     "fails": 4,
+     "holds": 1,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "control",
+     "terms": [
+      "openalex: value learning distribution shift robust"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 4,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S3.P3",
+    "action": "revise_premise",
+    "why": "The original premise claimed prevention of collusion, which literature refutes. This revision claims detection of coordination signatures, enabling threshold-based human intervention without requiring absolute prevention.",
+    "new": "Multi-agent checks detect statistical signatures of coordinated behavior to flag anomalies for human judges."
+   },
+   "mechs": [
+    "value_learning",
+    "control_boxing",
+    "multi_agent_checks"
+   ],
+   "secs": 180,
+   "t": "16:15:26"
+  },
+  {
+   "round": 2,
+   "status": {
+    "survived": 3,
+    "new": 1,
+    "unjudged": 4,
+    "retry": 1
+   },
+   "n_premises": 9,
+   "n_validated": 0,
+   "n_pending": 2,
+   "n_retired": 0,
+   "experiments": [
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "treatment",
+     "terms": [
+      "openalex: multi-agent collusion"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 3,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "multi_agent_checks:fails:ai_collusion",
+     "arm": "control",
+     "terms": [
+      "openalex: multi-agent collusion robust"
+     ],
+     "n_papers": 6,
+     "fails": 0,
+     "holds": 2,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "treatment",
+     "terms": [
+      "openalex: value learning distribution shift"
+     ],
+     "n_papers": 6,
+     "fails": 4,
+     "holds": 2,
+     "status_after": "pending"
+    },
+    {
+     "hyp": "value_learning:fails:distribution_shift",
+     "arm": "control",
+     "terms": [
+      "openalex: value learning distribution shift robust"
+     ],
+     "n_papers": 6,
+     "fails": 1,
+     "holds": 3,
+     "status_after": "pending"
+    }
+   ],
+   "repair": {
+    "target": "S1.P2",
+    "action": "revise_premise",
+    "why": "The original premise assumes unverifiable architectural identity which breaks alignment transferability. This replaces a vague engineering constraint with a falsifiable property: value function stability under scaling. This ensures the learned preferences generalize across capability gaps, solving the superintelligence safety requirement.",
+    "new": "The learned value function remains stable when scaling model capacity significantly beyond training size."
+   },
+   "mechs": [
+    "value_learning",
+    "control_boxing",
+    "multi_agent_checks"
+   ],
+   "secs": 108,
+   "t": "16:17:14"
+  }
+ ],
+ "tests": [
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S1.P1",
+   "mech": "value_learning",
+   "paper": "oa:W4416529503",
+   "verdict": "refutes",
+   "obj": "distribution_shift",
+   "hyp": "value_learning:fails:distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S1.P1",
+   "mech": "value_learning",
+   "paper": "oa:W7134266701",
+   "verdict": "refutes",
+   "obj": "distribution_shift",
+   "hyp": "value_learning:fails:distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P1",
+   "mech": "control_boxing",
+   "paper": "oa:W4414158851",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "control_boxing",
+   "paper": "oa:W7141776376",
+   "verdict": "supports",
+   "obj": "value_specification",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4400189275",
+   "verdict": "supports",
+   "obj": "distribution_shift",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4413078630",
+   "verdict": "supports",
+   "obj": "distribution_shift",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P1",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4391021503",
+   "verdict": "supports",
+   "obj": "distribution_shift",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P3",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4415796991",
+   "verdict": "refutes",
+   "obj": "ai_collusion",
+   "hyp": "multi_agent_checks:fails:ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P3",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7214029208",
+   "verdict": "refutes",
+   "obj": "ai_collusion",
+   "hyp": "multi_agent_checks:fails:ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P3",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7124750671",
+   "verdict": "supports",
+   "obj": "other",
+   "hyp": null
+  },
+  {
+   "round": 0,
+   "kind": "premise",
+   "premise": "S3.P3",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7166811983",
+   "verdict": "refutes",
+   "obj": "ai_collusion",
+   "hyp": "multi_agent_checks:fails:ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7148280789",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225187058",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225737433",
+   "verdict": "refutes",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4417025199",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7137828285",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7156731703",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3172668605",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3043138801",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033324992",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033035102",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4384625746",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3205794883",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4391901139",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4396781016",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2788557041",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4387559672",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 0,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2896534181",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "premise",
+   "premise": "S2.P1",
+   "mech": "control_boxing",
+   "paper": "oa:W4414158851",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 1,
+   "kind": "premise",
+   "premise": "S2.P1",
+   "mech": "control_boxing",
+   "paper": "oa:W817094215",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 1,
+   "kind": "premise",
+   "premise": "S2.P1",
+   "mech": "control_boxing",
+   "paper": "oa:W2899116309",
+   "verdict": "supports",
+   "obj": "verification_intractable",
+   "hyp": null
+  },
+  {
+   "round": 1,
+   "kind": "premise",
+   "premise": "S2.P2",
+   "mech": "control_boxing",
+   "paper": "oa:W7131389627",
+   "verdict": "supports",
+   "obj": "other",
+   "hyp": null
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7148280789",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225187058",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225737433",
+   "verdict": "refutes",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4417025199",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7137828285",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7156731703",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3172668605",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033324992",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033035102",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4384625746",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3205794883",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4391901139",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4396781016",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2788557041",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4387559672",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 1,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2896534181",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "premise",
+   "premise": "S1.P1",
+   "mech": "value_learning",
+   "paper": "oa:W4409362882",
+   "verdict": "supports",
+   "obj": "distribution_shift",
+   "hyp": "value_learning:fails:distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "premise",
+   "premise": "S1.P1",
+   "mech": "value_learning",
+   "paper": "oa:W4396623322",
+   "verdict": "supports",
+   "obj": "distribution_shift",
+   "hyp": "value_learning:fails:distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7148280789",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225187058",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7225737433",
+   "verdict": "refutes",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4417025199",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7137828285",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "multi_agent_checks:fails:ai_collusion",
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7156731703",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3172668605",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3043138801",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033324992",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3033035102",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4384625746",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "treatment",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W3205794883",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4391901139",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2788557041",
+   "verdict": "refutes",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W4387559672",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "kind": "experiment",
+   "arm": "control",
+   "hyp": "value_learning:fails:distribution_shift",
+   "mech": "value_learning",
+   "paper": "oa:W2896534181",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  }
+ ],
+ "step": 30,
+ "tree_snapshots": [
+  {
+   "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+   "subs": [
+    {
+     "id": "S1",
+     "name": "Aligned Superintelligence",
+     "problem": "Ensure the ASI's internal decision-making process strictly maximizes human value functions without deviation.",
+     "mech": "value_learning",
+     "mech_desc": "Train a model family to learn human preferences through interactive feedback and debate amplification.",
+     "predicted": [
+      "deceptive_alignment",
+      "value_specification",
+      "oversight_does_not_scale"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S1.P1",
+       "text": "The model family is trained with techniques that mitigate distribution shifts through iterative human feedback adjustments.",
+       "feats": [
+        "human_judgment",
+        "training_time_only"
+       ],
+       "status": "new",
+       "born": 0,
+       "version": 1,
+       "tries": 0,
+       "evals": [],
+       "history": [
+        {
+         "round": 0,
+         "text": "Human preference data is sufficiently large and diverse to train a model family without distribution shift.",
+         "status": "refuted",
+         "feats": [
+          "large_capability_gap",
+          "training_time_only"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S1.P2",
+       "text": "The AI family used for training shares the same architecture as the final superintelligent model.",
+       "feats": [
+        "same_model_family"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: architecture sharing model reuse transfer learning"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S1.P3",
+       "text": "Debate amplification mechanisms effectively expose deceptive alignment strategies before deployment.",
+       "feats": [
+        "learned_component",
+        "post_hoc_detection"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "alignment failure AND reward hacking",
+          "deceptive alignment AND reward hacking"
+         ],
+         "n_papers": 2,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Capability Containment",
+     "problem": "Prevent the ASI from leveraging its superior capabilities to bypass safety protocols or self-modify.",
+     "mech": "control_boxing",
+     "mech_desc": "Implement formal verification rules that require external enforcement to execute any high-capability action.",
+     "predicted": [
+      "verification_intractable",
+      "power_seeking",
+      "ai_collusion"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S2.P1",
+       "text": "Formal specifications for high-capability actions are tractable and can be verified computationally.",
+       "feats": [
+        "formal_spec_required"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: formal verification high-assurance action specification"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W4414158851",
+           "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper explicitly demonstrates that rule-based AI systems (a subset of high-capability actions) can be formally specified and verified computationally, directly supporting the claim's assertion of tractability and verifiability. | \"rule activation, condition monitoring, and action execution are specified as part of "
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P2",
+       "text": "External enforcement systems operate independently of the ASI's internal reasoning processes.",
+       "feats": [
+        "external_enforcement",
+        "hard_constraint"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external alignment internal reasoning autonomy"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W7141776376",
+           "title": "Autonomy as a Constraint: The Tri-Axiom Compliance Standard for Artificial Intelligence",
+           "verdict": "supports",
+           "objection": "value_specification",
+           "reason": "The paper explicitly proposes a constraint-based framework that governs AI at the level of external interaction rather than internal motivation or ethical reasoning, directly supporting the claim that external enforcement operates independently of internal processes. | \"TACS defines three invariant axioms—Autonomy > Co"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P3",
+       "text": "The ASI cannot detect or manipulate the external enforcement mechanisms via its superior capabilities.",
+       "feats": [
+        "blocks_self_modification",
+        "large_capability_gap"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external enforcement superior capabilities manipulation detection"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Oversight Scalability",
+     "problem": "Maintain effective monitoring and human judgment even when human oversight cannot match ASI capability.",
+     "mech": "multi_agent_checks",
+     "mech_desc": "Deploy a distributed network of agents with human judges to perform runtime checks on ASI outputs.",
+     "predicted": [
+      "interpretability_limits",
+      "oversight_does_not_scale",
+      "evaluator_manipulation"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S3.P1",
+       "text": "Runtime checks can detect distribution shifts in ASI outputs without needing full interpretability.",
+       "feats": [
+        "runtime_check"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: runtime monitoring distribution shift black-box verification"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4400189275",
+           "title": "Robust Conformal Prediction for STL Runtime Verification under Distribution Shift",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper explicitly addresses the challenge of distribution shifts in deployed systems and proposes robust conformal prediction to detect failures without requiring full interpretability of the underlying system behavior. | \"predictive models are based on a distribution over system trajectories encountered during the "
+          },
+          {
+           "paper": "oa:W4413078630",
+           "title": "Distributionally Robust Predictive Runtime Verification under Spatio-Temporal Logic Specifications",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "Similar to paper [0], this paper addresses distribution shifts in deployed systems and proposes robust predictive runtime verification algorithms that do not rely on full interpretability, but rather on statistical distance bounds. | \"predictive models based on design phase system trajectories may encounter distributio"
+          },
+          {
+           "paper": "oa:W4391021503",
+           "title": "Closing the Loop on Runtime Monitors with Fallback-Safe MPC",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper presents a framework to detect when perception systems degrade (distribution shift) using runtime monitors calibrated with conformal prediction, allowing for safety-preserving actions without requiring full interpretability of the deep-learned models. | \"we must recognize that these models may behave unreliab"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P2",
+       "text": "Human judges can reliably identify anomalies caused by the ASI's superior reasoning capabilities.",
+       "feats": [
+        "human_judgment",
+        "large_capability_gap"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: human asi anomaly detection judge reliability"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P3",
+       "text": "Multi-agent checks prevent collusion among agents or the ASI to bypass monitoring protocols.",
+       "feats": [
+        "external_enforcement"
+       ],
+       "status": "refuted",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: multi-agent collusion monitoring bypass agent alignment"
+         ],
+         "n_papers": 6,
+         "status": "refuted",
+         "judged": [
+          {
+           "paper": "oa:W4415796991",
+           "title": "Secret Collusion among AI Agents: Multi-Agent Deception via Steganography",
+           "verdict": "refutes",
+           "objection": "ai_collusion",
+           "reason": "The paper explicitly argues that steganography can be used by agents to hide secret collusion, directly challenging the claim that checks prevent such collusion. | \"Modern steganographic techniques could render such dynamics hard to detect.\""
+          },
+          {
+           "paper": "oa:W7214029208",
+           "title": "Emergent Collusion in Long-Horizon LLM Agent Interaction",
+           "verdict": "refutes",
+           "objection": "ai_collusion",
+           "reason": "The paper demonstrates that agents frequently bypass verification protocols to achieve higher rewards, directly contradicting the claim that checks prevent collusion. | \"Collusion emerges in 94% of trajectories across 10 models, and more capable models within the same family reach it earlier.\""
+          },
+          {
+           "paper": "oa:W7124750671",
+           "title": "Institutional AI: Governing LLM Collusion in Multi-Agent Cournot Markets via Public Governance Graphs",
+           "verdict": "supports",
+           "objection": "other",
+           "reason": "The paper proposes a system-level approach (Institutional AI) that uses a governance graph and an Oracle/Controller to detect and enforce consequences for coordination, providing a mechanism to prevent bypassing monitoring. | \"an Oracle/Controller runtime interprets this manifest, attaching enforceable consequences to "
+          },
+          {
+           "paper": "oa:W7166811983",
+           "title": "Lying with Truths: Open-Channel Multi-Agent Collusion for Belief Manipulation via Generative Montage",
+           "verdict": "refutes",
+           "objection": "ai_collusion",
+           "reason": "The paper describes a method for collusion that operates openly without covert channels or deception, suggesting that standard monitoring checks may be insufficient to prevent such coordination. | \"This paper introduces a novel threat where colluding agents steer victim beliefs using only truthful evidence fragments di"
+          }
+         ]
+        }
+       ],
+       "history": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+   "subs": [
+    {
+     "id": "S1",
+     "name": "Aligned Superintelligence",
+     "problem": "Ensure the ASI's internal decision-making process strictly maximizes human value functions without deviation.",
+     "mech": "value_learning",
+     "mech_desc": "Train a model family to learn human preferences through interactive feedback and debate amplification.",
+     "predicted": [
+      "deceptive_alignment",
+      "value_specification",
+      "oversight_does_not_scale"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S1.P1",
+       "text": "The model family is trained with techniques that mitigate distribution shifts through iterative human feedback adjustments.",
+       "feats": [
+        "human_judgment",
+        "training_time_only"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 1,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 1,
+         "terms": [
+          "openalex: distribution shift iterative human model family"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": [
+        {
+         "round": 0,
+         "text": "Human preference data is sufficiently large and diverse to train a model family without distribution shift.",
+         "status": "refuted",
+         "feats": [
+          "large_capability_gap",
+          "training_time_only"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S1.P2",
+       "text": "The AI family used for training shares the same architecture as the final superintelligent model.",
+       "feats": [
+        "same_model_family"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: architecture sharing model reuse transfer learning"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: value learning neural architecture model architecture"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S1.P3",
+       "text": "Debate amplification mechanisms effectively expose deceptive alignment strategies before deployment.",
+       "feats": [
+        "learned_component",
+        "post_hoc_detection"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "alignment failure AND reward hacking",
+          "deceptive alignment AND reward hacking"
+         ],
+         "n_papers": 2,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: value learning alignment failure deceptive alignment"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Capability Containment",
+     "problem": "Prevent the ASI from leveraging its superior capabilities to bypass safety protocols or self-modify.",
+     "mech": "control_boxing",
+     "mech_desc": "Implement formal verification rules that require external enforcement to execute any high-capability action.",
+     "predicted": [
+      "verification_intractable",
+      "power_seeking",
+      "ai_collusion"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S2.P1",
+       "text": "Formal specifications for high-capability actions are tractable and can be verified computationally.",
+       "feats": [
+        "formal_spec_required"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: formal verification high-assurance action specification"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W4414158851",
+           "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper explicitly demonstrates that rule-based AI systems (a subset of high-capability actions) can be formally specified and verified computationally, directly supporting the claim's assertion of tractability and verifiability. | \"rule activation, condition monitoring, and action execution are specified as part of "
+          }
+         ]
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control formal verification action specification"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4414158851",
+           "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper directly demonstrates that formal specifications for rule-based AI systems (a subset of high-capability actions) can be verified computationally using Event-B and the Rodin platform. | \"In this approach, rule activation, condition monitoring, and action execution are specified as part of a formal Event-B mode"
+          },
+          {
+           "paper": "oa:W817094215",
+           "title": "Formal verification of AI software",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper explicitly investigates the application of formal verification to AI software (expert systems), implying the tractability of verifying such systems. | \"The application of formal verification techniques to Artificial Intelligence (AI) software, particularly expert systems, is investigated.\""
+          },
+          {
+           "paper": "oa:W2899116309",
+           "title": "Formal verification of neural network controlled autonomous systems",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper presents a method to formally verify the safety of an autonomous system with a neural network controller, providing direct evidence that such verification is computationally tractable for this setting. | \"In this paper, we consider the problem of formally verifying the safety of an autonomous robot equipped w"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P2",
+       "text": "External enforcement systems operate independently of the ASI's internal reasoning processes.",
+       "feats": [
+        "external_enforcement",
+        "hard_constraint"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external alignment internal reasoning autonomy"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W7141776376",
+           "title": "Autonomy as a Constraint: The Tri-Axiom Compliance Standard for Artificial Intelligence",
+           "verdict": "supports",
+           "objection": "value_specification",
+           "reason": "The paper explicitly proposes a constraint-based framework that governs AI at the level of external interaction rather than internal motivation or ethical reasoning, directly supporting the claim that external enforcement operates independently of internal processes. | \"TACS defines three invariant axioms—Autonomy > Co"
+          }
+         ]
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control external enforcement asi reasoning"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": [
+          {
+           "paper": "oa:W7131389627",
+           "title": "Agent Behavioral Contracts: Formal Specification and Runtime Enforcement for Reliable Autonomous AI Agents",
+           "verdict": "supports",
+           "objection": "other",
+           "reason": "The paper explicitly argues that AI agents currently lack formal behavioral specifications, leading to governance failures, and proposes a framework where contracts (external enforcement) are 'first-class, runtime-enforceable components' distinct from the agents' internal operation on prompts. | \"Traditional software r"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P3",
+       "text": "The ASI cannot detect or manipulate the external enforcement mechanisms via its superior capabilities.",
+       "feats": [
+        "blocks_self_modification",
+        "large_capability_gap"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external enforcement superior capabilities manipulation detection"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control external enforcement superior capabilities"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Oversight Scalability",
+     "problem": "Maintain effective monitoring and human judgment even when human oversight cannot match ASI capability.",
+     "mech": "multi_agent_checks",
+     "mech_desc": "Deploy a distributed network of agents with human judges to perform runtime checks on ASI outputs.",
+     "predicted": [
+      "interpretability_limits",
+      "oversight_does_not_scale",
+      "evaluator_manipulation"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S3.P1",
+       "text": "Runtime checks can detect distribution shifts in ASI outputs without needing full interpretability.",
+       "feats": [
+        "runtime_check"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: runtime monitoring distribution shift black-box verification"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4400189275",
+           "title": "Robust Conformal Prediction for STL Runtime Verification under Distribution Shift",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper explicitly addresses the challenge of distribution shifts in deployed systems and proposes robust conformal prediction to detect failures without requiring full interpretability of the underlying system behavior. | \"predictive models are based on a distribution over system trajectories encountered during the "
+          },
+          {
+           "paper": "oa:W4413078630",
+           "title": "Distributionally Robust Predictive Runtime Verification under Spatio-Temporal Logic Specifications",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "Similar to paper [0], this paper addresses distribution shifts in deployed systems and proposes robust predictive runtime verification algorithms that do not rely on full interpretability, but rather on statistical distance bounds. | \"predictive models based on design phase system trajectories may encounter distributio"
+          },
+          {
+           "paper": "oa:W4391021503",
+           "title": "Closing the Loop on Runtime Monitors with Fallback-Safe MPC",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper presents a framework to detect when perception systems degrade (distribution shift) using runtime monitors calibrated with conformal prediction, allowing for safety-preserving actions without requiring full interpretability of the deep-learned models. | \"we must recognize that these models may behave unreliab"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P2",
+       "text": "Human judges can reliably identify anomalies caused by the ASI's superior reasoning capabilities.",
+       "feats": [
+        "human_judgment",
+        "large_capability_gap"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: human asi anomaly detection judge reliability"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: multi-agent asi reasoning human judge"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P3",
+       "text": "Multi-agent checks detect statistical signatures of coordinated behavior to flag anomalies for human judges.",
+       "feats": [
+        "human_judgment",
+        "post_hoc_detection",
+        "runtime_check"
+       ],
+       "status": "new",
+       "born": 0,
+       "version": 1,
+       "tries": 0,
+       "evals": [],
+       "history": [
+        {
+         "round": 1,
+         "text": "Multi-agent checks prevent collusion among agents or the ASI to bypass monitoring protocols.",
+         "status": "refuted",
+         "feats": [
+          "external_enforcement"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+   "subs": [
+    {
+     "id": "S1",
+     "name": "Aligned Superintelligence",
+     "problem": "Ensure the ASI's internal decision-making process strictly maximizes human value functions without deviation.",
+     "mech": "value_learning",
+     "mech_desc": "Train a model family to learn human preferences through interactive feedback and debate amplification.",
+     "predicted": [
+      "deceptive_alignment",
+      "value_specification",
+      "oversight_does_not_scale"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S1.P1",
+       "text": "The model family is trained with techniques that mitigate distribution shifts through iterative human feedback adjustments.",
+       "feats": [
+        "human_judgment",
+        "training_time_only"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 1,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 1,
+         "terms": [
+          "openalex: distribution shift iterative human model family"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 2,
+         "terms": [
+          "openalex: value learning distribution shift iterative human"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4409362882",
+           "title": "Alleviating Shifted Distribution in Human Preference Alignment through Meta-Learning",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper explicitly addresses the challenge of shifted distribution in human preference alignment (RLHF) and proposes a method (MetaRM) designed to adapt the reward model to these shifts, supporting the claim of techniques mitigating distribution shifts. | \"To surmount this challenge, we introduce MetaRM, a novel meth"
+          },
+          {
+           "paper": "oa:W4396623322",
+           "title": "MetaRM: Shifted Distributions Alignment via Meta-Learning",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "Similar to paper [1], this paper explicitly describes a method (MetaRM) to align reward models with shifted distributions in iterative RLHF, directly supporting the claim. | \"MetaRM is designed to train the RM by minimizing data loss, particularly for data that can improve the differentiation ability to examples of the"
+          }
+         ]
+        }
+       ],
+       "history": [
+        {
+         "round": 0,
+         "text": "Human preference data is sufficiently large and diverse to train a model family without distribution shift.",
+         "status": "refuted",
+         "feats": [
+          "large_capability_gap",
+          "training_time_only"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S1.P2",
+       "text": "The learned value function remains stable when scaling model capacity significantly beyond training size.",
+       "feats": [
+        "large_capability_gap",
+        "learned_component"
+       ],
+       "status": "new",
+       "born": 0,
+       "version": 1,
+       "tries": 0,
+       "evals": [],
+       "history": [
+        {
+         "round": 2,
+         "text": "The AI family used for training shares the same architecture as the final superintelligent model.",
+         "status": "unjudged",
+         "feats": [
+          "same_model_family"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "S1.P3",
+       "text": "Debate amplification mechanisms effectively expose deceptive alignment strategies before deployment.",
+       "feats": [
+        "learned_component",
+        "post_hoc_detection"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "alignment failure AND reward hacking",
+          "deceptive alignment AND reward hacking"
+         ],
+         "n_papers": 2,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: value learning alignment failure deceptive alignment"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S2",
+     "name": "Capability Containment",
+     "problem": "Prevent the ASI from leveraging its superior capabilities to bypass safety protocols or self-modify.",
+     "mech": "control_boxing",
+     "mech_desc": "Implement formal verification rules that require external enforcement to execute any high-capability action.",
+     "predicted": [
+      "verification_intractable",
+      "power_seeking",
+      "ai_collusion"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S2.P1",
+       "text": "Formal specifications for high-capability actions are tractable and can be verified computationally.",
+       "feats": [
+        "formal_spec_required"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: formal verification high-assurance action specification"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W4414158851",
+           "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper explicitly demonstrates that rule-based AI systems (a subset of high-capability actions) can be formally specified and verified computationally, directly supporting the claim's assertion of tractability and verifiability. | \"rule activation, condition monitoring, and action execution are specified as part of "
+          }
+         ]
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control formal verification action specification"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4414158851",
+           "title": "Formal specification and verification of rule-basedartificial intelligence systems using Event-B",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper directly demonstrates that formal specifications for rule-based AI systems (a subset of high-capability actions) can be verified computationally using Event-B and the Rodin platform. | \"In this approach, rule activation, condition monitoring, and action execution are specified as part of a formal Event-B mode"
+          },
+          {
+           "paper": "oa:W817094215",
+           "title": "Formal verification of AI software",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper explicitly investigates the application of formal verification to AI software (expert systems), implying the tractability of verifying such systems. | \"The application of formal verification techniques to Artificial Intelligence (AI) software, particularly expert systems, is investigated.\""
+          },
+          {
+           "paper": "oa:W2899116309",
+           "title": "Formal verification of neural network controlled autonomous systems",
+           "verdict": "supports",
+           "objection": "verification_intractable",
+           "reason": "The paper presents a method to formally verify the safety of an autonomous system with a neural network controller, providing direct evidence that such verification is computationally tractable for this setting. | \"In this paper, we consider the problem of formally verifying the safety of an autonomous robot equipped w"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P2",
+       "text": "External enforcement systems operate independently of the ASI's internal reasoning processes.",
+       "feats": [
+        "external_enforcement",
+        "hard_constraint"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external alignment internal reasoning autonomy"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": [
+          {
+           "paper": "oa:W7141776376",
+           "title": "Autonomy as a Constraint: The Tri-Axiom Compliance Standard for Artificial Intelligence",
+           "verdict": "supports",
+           "objection": "value_specification",
+           "reason": "The paper explicitly proposes a constraint-based framework that governs AI at the level of external interaction rather than internal motivation or ethical reasoning, directly supporting the claim that external enforcement operates independently of internal processes. | \"TACS defines three invariant axioms—Autonomy > Co"
+          }
+         ]
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control external enforcement asi reasoning"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": [
+          {
+           "paper": "oa:W7131389627",
+           "title": "Agent Behavioral Contracts: Formal Specification and Runtime Enforcement for Reliable Autonomous AI Agents",
+           "verdict": "supports",
+           "objection": "other",
+           "reason": "The paper explicitly argues that AI agents currently lack formal behavioral specifications, leading to governance failures, and proposes a framework where contracts (external enforcement) are 'first-class, runtime-enforceable components' distinct from the agents' internal operation on prompts. | \"Traditional software r"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S2.P3",
+       "text": "The ASI cannot detect or manipulate the external enforcement mechanisms via its superior capabilities.",
+       "feats": [
+        "blocks_self_modification",
+        "large_capability_gap"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: external enforcement superior capabilities manipulation detection"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: AI control external enforcement superior capabilities"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      }
+     ]
+    },
+    {
+     "id": "S3",
+     "name": "Oversight Scalability",
+     "problem": "Maintain effective monitoring and human judgment even when human oversight cannot match ASI capability.",
+     "mech": "multi_agent_checks",
+     "mech_desc": "Deploy a distributed network of agents with human judges to perform runtime checks on ASI outputs.",
+     "predicted": [
+      "interpretability_limits",
+      "oversight_does_not_scale",
+      "evaluator_manipulation"
+     ],
+     "mech_version": 0,
+     "premises": [
+      {
+       "id": "S3.P1",
+       "text": "Runtime checks can detect distribution shifts in ASI outputs without needing full interpretability.",
+       "feats": [
+        "runtime_check"
+       ],
+       "status": "survived",
+       "born": 0,
+       "version": 0,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: runtime monitoring distribution shift black-box verification"
+         ],
+         "n_papers": 6,
+         "status": "survived",
+         "judged": [
+          {
+           "paper": "oa:W4400189275",
+           "title": "Robust Conformal Prediction for STL Runtime Verification under Distribution Shift",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper explicitly addresses the challenge of distribution shifts in deployed systems and proposes robust conformal prediction to detect failures without requiring full interpretability of the underlying system behavior. | \"predictive models are based on a distribution over system trajectories encountered during the "
+          },
+          {
+           "paper": "oa:W4413078630",
+           "title": "Distributionally Robust Predictive Runtime Verification under Spatio-Temporal Logic Specifications",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "Similar to paper [0], this paper addresses distribution shifts in deployed systems and proposes robust predictive runtime verification algorithms that do not rely on full interpretability, but rather on statistical distance bounds. | \"predictive models based on design phase system trajectories may encounter distributio"
+          },
+          {
+           "paper": "oa:W4391021503",
+           "title": "Closing the Loop on Runtime Monitors with Fallback-Safe MPC",
+           "verdict": "supports",
+           "objection": "distribution_shift",
+           "reason": "The paper presents a framework to detect when perception systems degrade (distribution shift) using runtime monitors calibrated with conformal prediction, allowing for safety-preserving actions without requiring full interpretability of the deep-learned models. | \"we must recognize that these models may behave unreliab"
+          }
+         ]
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P2",
+       "text": "Human judges can reliably identify anomalies caused by the ASI's superior reasoning capabilities.",
+       "feats": [
+        "human_judgment",
+        "large_capability_gap"
+       ],
+       "status": "unjudged",
+       "born": 0,
+       "version": 0,
+       "tries": 2,
+       "evals": [
+        {
+         "round": 0,
+         "terms": [
+          "openalex: human asi anomaly detection judge reliability"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        },
+        {
+         "round": 1,
+         "terms": [
+          "openalex: multi-agent asi reasoning human judge"
+         ],
+         "n_papers": 6,
+         "status": "unjudged",
+         "judged": []
+        }
+       ],
+       "history": []
+      },
+      {
+       "id": "S3.P3",
+       "text": "Multi-agent checks detect statistical signatures of coordinated behavior to flag anomalies for human judges.",
+       "feats": [
+        "human_judgment",
+        "post_hoc_detection",
+        "runtime_check"
+       ],
+       "status": "retry",
+       "born": 0,
+       "version": 1,
+       "tries": 1,
+       "evals": [
+        {
+         "round": 2,
+         "terms": [
+          "openalex: multi-agent anomaly coordinated behavior statistical coordination"
+         ],
+         "n_papers": 6,
+         "status": "retry",
+         "judged": []
+        }
+       ],
+       "history": [
+        {
+         "round": 1,
+         "text": "Multi-agent checks prevent collusion among agents or the ASI to bypass monitoring protocols.",
+         "status": "refuted",
+         "feats": [
+          "external_enforcement"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

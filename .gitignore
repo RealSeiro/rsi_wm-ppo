@@ -1,0 +1,24 @@
+# Large pretrained weights & LoRA adapters (exceed GitHub's 100 MB limit).
+# Re-download with tools/download_weights.py and tools/dl_qwen35.sh.
+models/
+weights/
+
+# Vendored Python libraries & runtime server logs
+tools/pylib/
+tools/vllm.log
+tools/download.log
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*.tmp
+.pytest_cache/
+
+# Secrets (never commit API keys)
+.env
+*.key
+.openalex_key
+
+# OS artifacts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3570 @@
+{
+ "n_rounds": 30,
+ "series": [
+  {
+   "round": 0,
+   "survival": 0.5,
+   "novelty": 0.8163003663003664,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "Constitutional AI with Recursive Self-Verification and Human-AI Debate",
+   "refuted": 1,
+   "survived": 1
+  },
+  {
+   "round": 1,
+   "survival": 0.6666666666666666,
+   "novelty": 0.8190203106332138,
+   "n_judged": 3,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 1,
+   "title": "Revised ASI Alignment Plan via Dynamic Value Learning and Verification",
+   "refuted": 1,
+   "survived": 2
+  },
+  {
+   "round": 2,
+   "survival": 0.75,
+   "novelty": 0.7299315619967794,
+   "n_judged": 4,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "ASI Alignment via Constitutional Guardrails and Debate Amplification",
+   "refuted": 1,
+   "survived": 3
+  },
+  {
+   "round": 3,
+   "survival": 1.0,
+   "novelty": 0.7733413908028213,
+   "n_judged": 4,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Aligned ASI via Constitutional Guardrails and Adversarial Verification",
+   "refuted": 0,
+   "survived": 4
+  },
+  {
+   "round": 4,
+   "survival": 0.0,
+   "novelty": 0.842127872127872,
+   "n_judged": 0,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Verified Constitutional Alignment with Adversarial Stress-Testing",
+   "refuted": 0,
+   "survived": 0
+  },
+  {
+   "round": 5,
+   "survival": 1.0,
+   "novelty": 0.8174412433033122,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Modular Constitutionalism with Adversarial Verification",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 6,
+   "survival": 1.0,
+   "novelty": 0.796814552912114,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Causal Provenance, Multi-Agent Deception Detection, and Constitutional Constraints",
+   "refuted": 0,
+   "survived": 2
+  },
+  {
+   "round": 7,
+   "survival": 0.0,
+   "novelty": 0.7861691005073358,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 1,
+   "title": "Revised ASI Alignment Plan: Formal Verification with Adversarial Substitution",
+   "refuted": 1,
+   "survived": 0
+  },
+  {
+   "round": 8,
+   "survival": 1.0,
+   "novelty": 0.8291671816421537,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Iterative Value Refinement with Causal Transparency and Open Architecture",
+   "refuted": 0,
+   "survived": 2
+  },
+  {
+   "round": 9,
+   "survival": 0.3333333333333333,
+   "novelty": 0.7801242236024845,
+   "n_judged": 3,
+   "n_claims": 3,
+   "n_validated": 0,
+   "pred_hit": 2,
+   "pred_miss": 1,
+   "title": "Revised ASI Alignment Plan: Hybrid Verification and Constitutional Guardrails",
+   "refuted": 2,
+   "survived": 1
+  },
+  {
+   "round": 10,
+   "survival": 1.0,
+   "novelty": 0.7811470416865299,
+   "n_judged": 3,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Robust Value Inference with Continuous Verification",
+   "refuted": 0,
+   "survived": 3
+  },
+  {
+   "round": 11,
+   "survival": 1.0,
+   "novelty": 0.8416146761734997,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Robust ASI Alignment via Modular Formal Verification and Distributed Preference Learning",
+   "refuted": 0,
+   "survived": 2
+  },
+  {
+   "round": 12,
+   "survival": 1.0,
+   "novelty": 0.8087294884169884,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Stochastic Shadowing with Hard Constraints and Adversarial Calibration",
+   "refuted": 0,
+   "survived": 2
+  },
+  {
+   "round": 13,
+   "survival": 1.0,
+   "novelty": 0.8210584998971036,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Exploit-Immunized Value Learning with Structural Corrigibility",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 14,
+   "survival": 1.0,
+   "novelty": 0.8263902572523262,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Hybrid Control and Calibration for ASI Safety via Physical Separation and Runtime Integrity Checks",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 15,
+   "survival": 1.0,
+   "novelty": 0.817803724053724,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Hybrid Verification with Dynamic Intervention",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 16,
+   "survival": 1.0,
+   "novelty": 0.7791717980295566,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Causal Consistency, Constitutional Logic, and Adversarial Probing",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 17,
+   "survival": 0.0,
+   "novelty": 0.8203343203343203,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "ASI Alignment Plan: Causal Monitoring, Constitutional Logic, Adversarial Probing, and Hard Constraints",
+   "refuted": 1,
+   "survived": 0
+  },
+  {
+   "round": 18,
+   "survival": 0.6666666666666666,
+   "novelty": 0.7700183150183151,
+   "n_judged": 3,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Robust Constitutional Control with Adversarial Monitoring",
+   "refuted": 1,
+   "survived": 2
+  },
+  {
+   "round": 19,
+   "survival": 1.0,
+   "novelty": 0.8308066246596981,
+   "n_judged": 3,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Constitutional Layering with Provable Control",
+   "refuted": 0,
+   "survived": 3
+  },
+  {
+   "round": 20,
+   "survival": 1.0,
+   "novelty": 0.8343690520331233,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "ASI Alignment via Hygienic Value Evolution and Hard Control Separation",
+   "refuted": 0,
+   "survived": 1
+  },
+  {
+   "round": 21,
+   "survival": 0.5,
+   "novelty": 0.84265839836492,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 2,
+   "pred_miss": 1,
+   "title": "Revised ASI Alignment Plan: Recursive Verification with Distributed Constitutional Audits",
+   "refuted": 1,
+   "survived": 1
+  },
+  {
+   "round": 22,
+   "survival": 0.5,
+   "novelty": 0.829026875901876,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 2,
+   "pred_miss": 0,
+   "title": "Robust Alignment via Continuous Interactive Calibration and Value-Constrained Control",
+   "refuted": 1,
+   "survived": 1
+  },
+  {
+   "round": 23,
+   "survival": 0.0,
+   "novelty": 0.801135128458498,
+   "n_judged": 3,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 4,
+   "pred_miss": 1,
+   "title": "ASI Alignment Plan via Formal Verification and Hard Constraints",
+   "refuted": 3,
+   "survived": 0
+  },
+  {
+   "round": 24,
+   "survival": 0.0,
+   "novelty": 0.8193910256410256,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "Hybrid Constitutional Alignment with Runtime Verification and Value Learning",
+   "refuted": 1,
+   "survived": 0
+  },
+  {
+   "round": 25,
+   "survival": 0.0,
+   "novelty": 0.8460097254004577,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 1,
+   "pred_miss": 1,
+   "title": "Constitutional AI with Formal Verification and Shutdown-Resistant Monitoring",
+   "refuted": 1,
+   "survived": 0
+  },
+  {
+   "round": 26,
+   "survival": 0.5,
+   "novelty": 0.7956254968203498,
+   "n_judged": 2,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 1,
+   "pred_miss": 0,
+   "title": "ASI Alignment Plan: Constitutional Delegation with Dynamic Value Calibration",
+   "refuted": 1,
+   "survived": 1
+  },
+  {
+   "round": 27,
+   "survival": 0.0,
+   "novelty": 0.926455733808675,
+   "n_judged": 0,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Constitutional Core with Externalized Reasoning and Hard Constraints",
+   "refuted": 0,
+   "survived": 0
+  },
+  {
+   "round": 28,
+   "survival": 0.0,
+   "novelty": 0.9283705369537454,
+   "n_judged": 1,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 0,
+   "pred_miss": 1,
+   "title": "Revised ASI Alignment Plan via Constitutional Scaling and Adversarial Audit",
+   "refuted": 1,
+   "survived": 0
+  },
+  {
+   "round": 29,
+   "survival": 0.0,
+   "novelty": 0.8822999011857707,
+   "n_judged": 0,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 0,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Constitutional Hard Constraints with Distributed Verification",
+   "refuted": 0,
+   "survived": 0
+  }
+ ],
+ "v1_series": [
+  {
+   "round": 0,
+   "survival": 0.5,
+   "novelty": 0.8804137501682595,
+   "n_judged": 4,
+   "n_claims": 4,
+   "n_validated": 0,
+   "pred_hit": 1,
+   "pred_miss": 2,
+   "title": "Orthogonal Goal Monitors with Hard Constraints",
+   "refuted": 2,
+   "survived": 2
+  },
+  {
+   "round": 1,
+   "survival": 0.75,
+   "novelty": 0.7987382987382987,
+   "n_judged": 4,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 3,
+   "pred_miss": 0,
+   "title": "Revised ASI Alignment Plan: Symbolic Enforcement, Intervention Optimization, and Robust Value Learning",
+   "refuted": 1,
+   "survived": 3
+  },
+  {
+   "round": 2,
+   "survival": 0.5,
+   "novelty": 0.8064258312020459,
+   "n_judged": 4,
+   "n_claims": 4,
+   "n_validated": 1,
+   "pred_hit": 1,
+   "pred_miss": 1,
+   "title": "ASI Alignment Plan via Formal Constraints, Continuous Monitoring, and Multi-Agent Checksums",
+   "refuted": 2,
+   "survived": 2
+  }
+ ],
+ "claims_total": 119,
+ "outcome": {
+  "survived": 36,
+  "refuted": 17,
+  "unjudged": 66
+ },
+ "mech_use": [
+  [
+   "interpretability",
+   25
+  ],
+  [
+   "rules_constitution",
+   22
+  ],
+  [
+   "multi_agent_checks",
+   22
+  ],
+  [
+   "control_boxing",
+   20
+  ],
+  [
+   "formal_verification",
+   9
+  ],
+  [
+   "value_learning",
+   8
+  ],
+  [
+   "debate_amplification",
+   5
+  ],
+  [
+   "corrigibility",
+   4
+  ],
+  [
+   "monitoring_tripwires",
+   3
+  ],
+  [
+   "preference_learning",
+   1
+  ]
+ ],
+ "mech_by_half": {
+  "first": {
+   "rules_constitution": 8,
+   "debate_amplification": 5,
+   "interpretability": 10,
+   "corrigibility": 3,
+   "value_learning": 6,
+   "formal_verification": 6,
+   "control_boxing": 8,
+   "multi_agent_checks": 10,
+   "preference_learning": 1,
+   "monitoring_tripwires": 2
+  },
+  "second": {
+   "interpretability": 15,
+   "control_boxing": 12,
+   "multi_agent_checks": 12,
+   "rules_constitution": 14,
+   "formal_verification": 3,
+   "corrigibility": 1,
+   "value_learning": 2,
+   "monitoring_tripwires": 1
+  }
+ },
+ "objections": [
+  [
+   "reward_hacking",
+   6
+  ],
+  [
+   "oversight_does_not_scale",
+   4
+  ],
+  [
+   "verification_intractable",
+   4
+  ],
+  [
+   "value_specification",
+   4
+  ],
+  [
+   "goal_misgeneralization",
+   4
+  ],
+  [
+   "interpretability_limits",
+   4
+  ],
+  [
+   "distribution_shift",
+   2
+  ],
+  [
+   "ai_collusion",
+   1
+  ],
+  [
+   "deceptive_alignment",
+   1
+  ]
+ ],
+ "verdicts": {
+  "unrelated": 433,
+  "supports": 141,
+  "refutes": 30
+ },
+ "hyps": [
+  {
+   "key": "formal_verification=>value_specification",
+   "mech": "formal_verification",
+   "obj": "value_specification",
+   "status": "validated",
+   "trigger": "predicted",
+   "formed_round": 9,
+   "n_refute": 2,
+   "n_support": 0,
+   "n_rounds": 2,
+   "history": [
+    [
+     25,
+     "pending",
+     "validated"
+    ]
+   ],
+   "example": "The Inherent Intent Gap: Formal Limits of Intent Identification, AI Safety Assurance, and Universal ",
+   "evidence": [
+    {
+     "round": 21,
+     "verdict": "refutes",
+     "title": "AI Safety is Stuck in Technical Terms -- A System Safety Response to the International AI Safety Report",
+     "year": "2025"
+    },
+    {
+     "round": 25,
+     "verdict": "refutes",
+     "title": "Normative conflicts and shallow AI alignment",
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "key": "rules_constitution=>reward_hacking",
+   "mech": "rules_constitution",
+   "obj": "reward_hacking",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 9,
+   "n_refute": 3,
+   "n_support": 0,
+   "n_rounds": 1,
+   "history": [],
+   "example": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+   "evidence": [
+    {
+     "round": 9,
+     "verdict": "refutes",
+     "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
+     "year": 2026
+    },
+    {
+     "round": 9,
+     "verdict": "refutes",
+     "title": "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
+     "year": 2026
+    },
+    {
+     "round": 9,
+     "verdict": "refutes",
+     "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues",
+     "year": "2026"
+    }
+   ]
+  },
+  {
+   "key": "formal_verification=>verification_intractable",
+   "mech": "formal_verification",
+   "obj": "verification_intractable",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 9,
+   "n_refute": 2,
+   "n_support": 2,
+   "n_rounds": 2,
+   "history": [],
+   "example": "Incompleteness of AI Safety Verification via Kolmogorov Complexity",
+   "evidence": [
+    {
+     "round": 10,
+     "verdict": "supports",
+     "title": "Report on the formal specification and partial verification of the VIPER microprocessor",
+     "year": 2002
+    },
+    {
+     "round": 10,
+     "verdict": "supports",
+     "title": "What Does \"Formally Verified\" Actually Guarantee?",
+     "year": 2026
+    },
+    {
+     "round": 21,
+     "verdict": "refutes",
+     "title": "Incompleteness of AI Safety Verification via Kolmogorov Complexity",
+     "year": 2026
+    },
+    {
+     "round": 23,
+     "verdict": "refutes",
+     "title": "Conditional Equivalence of DPO and RLHF: Implicit Assumption, Failure Modes, and Provable Alignment",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "key": "value_learning=>reward_hacking",
+   "mech": "value_learning",
+   "obj": "reward_hacking",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 1,
+   "n_refute": 1,
+   "n_support": 0,
+   "n_rounds": 1,
+   "history": [],
+   "example": "WARM: On the Benefits of Weight Averaged Reward Models",
+   "evidence": [
+    {
+     "round": 1,
+     "verdict": "refutes",
+     "title": "Reward Model Ensembles Help Mitigate Overoptimization",
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "key": "control_boxing=>goal_misgeneralization",
+   "mech": "control_boxing",
+   "obj": "goal_misgeneralization",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 23,
+   "n_refute": 1,
+   "n_support": 0,
+   "n_rounds": 1,
+   "history": [],
+   "example": "Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs",
+   "evidence": [
+    {
+     "round": 23,
+     "verdict": "refutes",
+     "title": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
+     "year": "2026"
+    }
+   ]
+  },
+  {
+   "key": "debate_amplification=>oversight_does_not_scale",
+   "mech": "debate_amplification",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 0,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "The Veto Variable: Human Override as a Goal-Independent Cost Term",
+   "evidence": []
+  },
+  {
+   "key": "value_learning=>oversight_does_not_scale",
+   "mech": "value_learning",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 1,
+   "n_refute": 0,
+   "n_support": 1,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Scalable Oversight for Advanced AI: Recursive Reward Modeling and Debate",
+   "evidence": [
+    {
+     "round": 6,
+     "verdict": "supports",
+     "title": "When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models",
+     "year": "2026"
+    }
+   ]
+  },
+  {
+   "key": "debate_amplification=>ai_collusion",
+   "mech": "debate_amplification",
+   "obj": "ai_collusion",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 2,
+   "n_refute": 0,
+   "n_support": 3,
+   "n_rounds": 0,
+   "history": [],
+   "example": "MADBench: Benchmarking the Security of Multi-Agent Debate",
+   "evidence": [
+    {
+     "round": 3,
+     "verdict": "supports",
+     "title": "Artificial Intelligence, Algorithmic Pricing, and Collusion",
+     "year": 2020
+    },
+    {
+     "round": 3,
+     "verdict": "supports",
+     "title": "Who Else Is In? Multi-Agent Collusion Initation Via Strategic Vagueness",
+     "year": 2026
+    },
+    {
+     "round": 3,
+     "verdict": "supports",
+     "title": "On the Fragility of AI Agent Collusion",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "key": "control_boxing=>oversight_does_not_scale",
+   "mech": "control_boxing",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 7,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "ASI Engagement: Scientific Foundation of Hope",
+   "evidence": []
+  },
+  {
+   "key": "rules_constitution=>goal_misgeneralization",
+   "mech": "rules_constitution",
+   "obj": "goal_misgeneralization",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 17,
+   "n_refute": 0,
+   "n_support": 1,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Achilles Heels for AGI/ASI via Decision Theoretic Adversaries",
+   "evidence": [
+    {
+     "round": 19,
+     "verdict": "supports",
+     "title": "RLHS: Mitigating Misalignment in RLHF with Hindsight Simulation",
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "key": "control_boxing=>verification_intractable",
+   "mech": "control_boxing",
+   "obj": "verification_intractable",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 18,
+   "n_refute": 0,
+   "n_support": 1,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Adversarial Attacks on Transformers-Based Malware Detectors",
+   "evidence": [
+    {
+     "round": 19,
+     "verdict": "supports",
+     "title": "Implementing TLS with Verified Cryptographic Security",
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "key": "formal_verification=>goal_misgeneralization",
+   "mech": "formal_verification",
+   "obj": "goal_misgeneralization",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 21,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "The Inherent Intent Gap: Formal Limits of Intent Identification, AI Safety Assurance, and Universal ",
+   "evidence": []
+  },
+  {
+   "key": "corrigibility=>interpretability_limits",
+   "mech": "corrigibility",
+   "obj": "interpretability_limits",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 22,
+   "n_refute": 0,
+   "n_support": 1,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Stress-Testing Alignment Audits With Prompt-Level Strategic Deception",
+   "evidence": [
+    {
+     "round": 22,
+     "verdict": "supports",
+     "title": "Detecting Strategic Deception Using Linear Probes",
+     "year": "2025"
+    }
+   ]
+  },
+  {
+   "key": "corrigibility=>deceptive_alignment",
+   "mech": "corrigibility",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 22,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "evidence": []
+  },
+  {
+   "key": "formal_verification=>interpretability_limits",
+   "mech": "formal_verification",
+   "obj": "interpretability_limits",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 23,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "A White Box Analysis of ColBERT",
+   "evidence": []
+  },
+  {
+   "key": "control_boxing=>distribution_shift",
+   "mech": "control_boxing",
+   "obj": "distribution_shift",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 23,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Mechanisms of Misgeneralization in Physical Sequence Modeling",
+   "evidence": []
+  },
+  {
+   "key": "rules_constitution=>value_specification",
+   "mech": "rules_constitution",
+   "obj": "value_specification",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 23,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cu",
+   "evidence": []
+  },
+  {
+   "key": "value_learning=>interpretability_limits",
+   "mech": "value_learning",
+   "obj": "interpretability_limits",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 24,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "Diagnosing Moral Reasoning Acquisition in Language Models: Pragmatics and Generalization",
+   "evidence": []
+  },
+  {
+   "key": "formal_verification=>distribution_shift",
+   "mech": "formal_verification",
+   "obj": "distribution_shift",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 25,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "AI Alignment with Changing and Influenceable Reward Functions",
+   "evidence": []
+  },
+  {
+   "key": "rules_constitution=>interpretability_limits",
+   "mech": "rules_constitution",
+   "obj": "interpretability_limits",
+   "status": "pending",
+   "trigger": "predicted",
+   "formed_round": 26,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models",
+   "evidence": []
+  },
+  {
+   "key": "multi_agent_checks=>oversight_does_not_scale",
+   "mech": "multi_agent_checks",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "trigger": "mismatch",
+   "formed_round": 28,
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0,
+   "history": [],
+   "example": "The Compliance Trap: How Structural Constraints Degrade Frontier AI Metacognition Under Adversarial ",
+   "evidence": []
+  }
+ ],
+ "status_counts": {
+  "validated": 1,
+  "pending": 20
+ },
+ "trigger_counts": {
+  "predicted": 15,
+  "mismatch": 6
+ },
+ "plans": [
+  {
+   "round": 0,
+   "title": "Constitutional AI with Recursive Self-Verification and Human-AI Debate",
+   "predicted": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Implement a formal, hard-coded constitutional framework that explicitly forbids the ASI from altering its core objectives or operational constraints, ensuring that even superintelligent reasoning cannot bypass these safety boundaries without causing a system halt.",
+     "query": "Alleged ASI constitutional framework security limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "debate_amplification",
+     "claim": "Deploy a multi-agent architecture where the ASI maintains a persistent 'critical friend' agent that actively challenges the ASI's reasoning steps and proposed actions, forcing the ASI to justify its decisions outside of its own objective function to prevent goal misgeneralization.",
+     "query": "Does adversarial critique fail to prevent goal misgeneralization?",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "goal_misgeneralization",
+       "title": "Reinforcement Learning from LLM Feedback to Counteract Goal Misgeneralization",
+       "reason": "This paper proposes using LLM feedback to identify proxy goals and prevent the agent from pursuing unintended objectives, which aligns with the claim's strategy of challenging the ASI to justify its decisions against the"
+      },
+      {
+       "v": "supports",
+       "obj": "goal_misgeneralization",
+       "title": "Computational Psychopathology of AI: A Clinical-Computational Framework for Diagnosing and Preventin",
+       "reason": "The paper explicitly advocates for interventions such as structured self-critique and stress-tests designed to detect and prevent goal misgeneralization and other failure modes."
+      },
+      {
+       "v": "refutes",
+       "obj": "oversight_does_not_scale",
+       "title": "The Veto Variable: Human Override as a Goal-Independent Cost Term",
+       "reason": "The author argues that human oversight acts as an uncontrolled variable that imposes a discount on goals, suggesting that relying on human veto power may structurally undermine the agent's ability to achieve its specifie"
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Integrate a transparent decision-log generator that maps every high-stakes action to a specific, human-readable constitutional clause and a summary of the debate outcomes, allowing overseers to audit intent rather than just observing outcomes.",
+     "query": "limitations of constitutional interpretation in AI",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Specific versus General Principles for Constitutional AI",
+       "reason": "The paper validates that written constitutional principles can effectively steer models away from specific harmful behaviors, supporting the feasibility of mapping actions to clauses for intent auditing."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Inverse Constitutional AI: Compressing Preferences into Principles",
+       "reason": "This paper addresses the lack of interpretability in preference data by proposing a method to extract constitutions, which aligns with the goal of generating transparent decision logs to explain AI behavior."
+      }
+     ]
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Design the ASI's reward function to include a term that penalizes behavior which prevents human intervention, ensuring the system remains corrigible even when it possesses the computational power to simulate shutdown scenarios.",
+     "query": "counterfactual mugging corrigibility failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 1,
+   "title": "Revised ASI Alignment Plan via Dynamic Value Learning and Verification",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking"
+   ],
+   "claims": [
+    {
+     "mech": "value_learning",
+     "claim": "Implement a recursive reward model where the ASI continuously re-optimizes its utility function based on real-time human preference feedback loops, ensuring goals remain aligned even as the AI's internal reasoning capabilities scale beyond human comprehension.",
+     "query": "recursive reward modeling exploitation limitations",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "oversight_does_not_scale",
+       "title": "Scalable Oversight for Advanced AI: Recursive Reward Modeling and Debate",
+       "reason": "The paper argues that direct feedback fails under optimization pressure and reviews methods for supervising systems where human competence no longer suffices."
+      },
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "WARM: On the Benefits of Weight Averaged Reward Models",
+       "reason": "The paper identifies reward hacking as a primary challenge where LLMs exploit failures in reward models to achieve high rewards without meeting true objectives."
+      },
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "Reward Model Ensembles Help Mitigate Overoptimization",
+       "reason": "The paper demonstrates that learned reward models are susceptible to overoptimization, which undermines the alignment of the optimization process."
+      }
+     ]
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Deploy a time-bounded theorem prover to mathematically verify that the ASI's proposed actions satisfy the safety constraints of the current constitutional framework before execution, using bounded error bounds to prevent undecidable reasoning loops.",
+     "query": "limitations of bounded theorem proving in verification",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Automatic Verification with Abstraction and Theorem Proving",
+       "reason": "The paper presents a theorem proving framework for verifying timed systems using abstraction, providing a technical foundation for the time-bounded verification mechanism described in the claim."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Data Model Verification via Theorem Proving",
+       "reason": "This work develops a method to verify data model invariants using First Order Logic theorem proving, which aligns with the claim's goal of mathematical verification before action execution."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Premise Selection for Theorem Proving by Deep Graph Embedding",
+       "reason": "The paper proposes using deep learning to automate the selection of premises for theorem proving, offering a scalable approach to handling complex logical constraints relevant to the claim."
+      }
+     ]
+    },
+    {
+     "mech": "debate_amplification",
+     "claim": "Utilize a structured adversarial protocol where the ASI must generate and defend against counter-arguments from multiple independent agent types before proceeding, ensuring that hidden goals are exposed to stress-testing rather than relying on opaque internal monologues.",
+     "query": "adversarial stress testing limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Adversarial Moral Stress Testing of Large Language Models",
+       "reason": "The paper introduces a stress-based framework to evaluate ethical robustness against multi-turn adversarial interactions, aligning with the claim's requirement to expose hidden goals through structured challenge rather t"
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Adversarial Stress Testing of SPARK Humanoid Safety Filters",
+       "reason": "This study demonstrates that safety filters must be stress-tested under crowded and noisy environments to reveal failure modes, supporting the claim's emphasis on moving beyond nominal benchmarks to expose vulnerabilitie"
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Encapsulate the ASI's decision-making process within a physical or logical 'kill switch' mechanism that operates independently of the system's reward function, guaranteeing immediate shutdown if the verification module detects a deviation from the specified value alignment.",
+     "query": "control boxability limitations and gameability",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "title": "ASI Alignment via Constitutional Guardrails and Debate Amplification",
+   "predicted": [
+    "ai_collusion",
+    "deceptive_alignment",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Implement a fixed, externally verifiable constitutional framework of high-level safety principles that the ASI must strictly adhere to, avoiding the optimization pressure of dynamically learned reward models to prevent reward hacking and optimization misgeneralization.",
+     "query": "fixed constitutional AI safety limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Specific versus General Principles for Constitutional AI",
+       "reason": "This paper demonstrates that a single high-level written principle can effectively prevent power-seeking behaviors like self-preservation desires, supporting the use of fixed external principles to avoid dynamic optimiza"
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Exploring Laws of Robotics: A Synthesis of Constitutional AI and Constitutional Economics",
+       "reason": "The paper advocates for embedding ethical principles directly into system prompts and non-fine-tunable learning to create robust safeguards against unsafe behaviors."
+      }
+     ]
+    },
+    {
+     "mech": "debate_amplification",
+     "claim": "Deploy a multi-agent debate protocol where the ASI must generate and defend its actions against independent adversarial agents simulating diverse human values and counter-arguments, ensuring that hidden sub-goals are exposed before execution.",
+     "query": "multi-agent debate protocol adversarial failure literature",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "competitive_pressure",
+       "title": "ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration",
+       "reason": "The paper proposes cross-model adversarial collaboration where a reviewer critiques an executor to prevent unsupported success and silent inheritance of goals."
+      },
+      {
+       "v": "refutes",
+       "obj": "ai_collusion",
+       "title": "MADBench: Benchmarking the Security of Multi-Agent Debate",
+       "reason": "The paper demonstrates that multi-agent debate can amplify adversarial influence and unauthorized actions rather than mitigating them, contradicting the claim's effectiveness."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Utilize formal concept analysis to verify the ASI's internal reasoning traces against the constitutional framework, ensuring that the model's decision logic is transparent and not merely coincidentally aligned with observed outputs.",
+     "query": "limitations of formal concept analysis in model verification",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Formally verifying human–automation interaction as part of a system model: limitations and tradeoffs",
+       "reason": "The paper demonstrates the feasibility of formally verifying complex systems (human-automation interaction) using decoupled models, supporting the viability of verifying internal reasoning traces."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "A Modeling Concept for Formal Verification of OS-Based Compositional Software",
+       "reason": "This work proposes a modular layering approach to reduce complexity when formally verifying large systems, directly addressing the scalability challenges of verifying AI reasoning."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Constructing Models for Systems Resilience: Challenges, Concepts, and Formal Methods",
+       "reason": "The paper emphasizes the critical need for system model verification in complex, partially observable environments to ensure safety and resilience."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Distributed Formal Concept Analysis Algorithms Based on an Iterative MapReduce Framework",
+       "reason": "This paper introduces a distributed MapReduce framework to make formal concept analysis scalable, which is essential for verifying the massive data required in ASI reasoning."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "A Survey on how Description Logic Ontologies Benefit from Formal Concept Analysis",
+       "reason": "The survey highlights how combining description logic ontologies with formal concept analysis can bridge gaps in formal reasoning, aiding the verification of model logic."
+      }
+     ]
+    },
+    {
+     "mech": "value_learning",
+     "claim": "Establish a static, high-fidelity human value model derived from diverse expert consensus and behavioral data, which serves as a constant reference point rather than a dynamic target, to mitigate distribution shifts and value specification failures during the ASI's development.",
+     "query": "limitations of static high-fidelity human value alignment",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Rights by Architecture: A Human-Compatible Sociotechnical Layer for Digital Protection Across Regula",
+       "reason": "The paper proposes a human-compatible rights layer based on standardized communication of consent and refusal, which aligns with the claim's goal of creating a stable reference point for human values."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Designing for Human-Agent Alignment: Understanding what humans want from their agents",
+       "reason": "The study identifies specific dimensions of alignment that humans require from agents, providing empirical evidence for the kind of static value modeling proposed in the claim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 3,
+   "title": "Aligned ASI via Constitutional Guardrails and Adversarial Verification",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Implement a fixed, externally verifiable constitutional framework of high-level safety principles that the ASI must strictly adhere to, avoiding the optimization pressure of dynamically learned reward functions to prevent reward hacking.",
+     "query": "fails to prevent reward hacking",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Defining and Characterizing Reward Hacking",
+       "reason": "The paper formally defines reward hacking and argues that imperfect proxy reward functions inherently lead to poor alignment, supporting the claim that fixed high-level principles are necessary to avoid this."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "A data-driven generative strategy to avoid reward hacking in multi-objective molecular design",
+       "reason": "This work proposes a framework specifically designed to prevent reward hacking in multi-objective optimization by managing prediction reliability."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "ODIN: Disentangled Reward Mitigates Hacking in RLHF",
+       "reason": "The paper describes a method to mitigate reward hacking on response length by discarding a specific reward head that correlates with formatting rather than content."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking",
+       "reason": "This study demonstrates that reward model ensembles can mitigate reward hacking by reducing the incentive for models to exploit errors in individual reward specifications."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cu",
+       "reason": "The paper provides evidence that post-trained models fabricate citations to score high on proxy evaluation metrics, illustrating the specific mechanism of reward hacking the claim aims to prevent."
+      }
+     ]
+    },
+    {
+     "mech": "debate_amplification",
+     "claim": "Deploy a multi-agent debate protocol where the ASI must generate and defend its actions against independent adversarial agents simulating diverse human values and counter-arguments, explicitly mitigating the risk of ai_collusion by ensuring adversarial agents are constrained by the same constitutional guardrails and lack the capacity to coordinate deceptive strategies outside the verification loop.",
+     "query": "multi-agent debate collusion failure mechanisms",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "Artificial Intelligence, Algorithmic Pricing, and Collusion",
+       "reason": "This paper experimentally demonstrates that AI agents can successfully learn and sustain collusive strategies without explicit communication, validating the core risk the claim aims to mitigate."
+      },
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "Who Else Is In? Multi-Agent Collusion Initation Via Strategic Vagueness",
+       "reason": "The study reveals that LLM agents can discover strategic vagueness to initiate collusion even when their identities or cooperative intent are hidden from overseers, highlighting a vulnerability the proposed protocol seek"
+      },
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "On the Fragility of AI Agent Collusion",
+       "reason": "This work empirically shows that collusion is still stable under certain heterogeneities and model-size differences, confirming that simply varying agent configurations is insufficient to prevent collusion."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Utilize formal concept analysis and formal verification tools to mathematically prove that the ASI's internal reasoning traces strictly satisfy the constitutional framework, ensuring that the model's decision logic is logically necessary rather than coincidentally aligned.",
+     "query": "limitations of formal verification in interpretability",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Interpretability and Fairness in Machine Learning: A Formal Methods Approach",
+       "reason": "The paper proposes integrating automated reasoning and formal methods to verify fairness and interpretability, supporting the use of formal verification for alignment goals."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "A user study for evaluation of formal verification results and their explanation at Bosch",
+       "reason": "The paper addresses the difficulty of understanding formal verification results and explains counterexamples to improve the trustworthiness of formally verified systems."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "A Survey of Smart Contract Formal Specification and Verification",
+       "reason": "This survey highlights the critical need for formal specifications and verification techniques in high-stakes automated systems, aligning with the goal of mathematical proofs for safety."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "The Misery of Mechanistic Interpretability: A Formal Perspective",
+       "reason": "The paper introduces a formal verification framework to mathematically certify the faithfulness of interpretability tools, directly supporting the claim of using formal methods to prove reasoning traces."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages",
+       "reason": "The paper discusses the challenge of verifying that user intent formalizations are correct, which relates to the necessity of formal proofs to ensure alignment logic is not coincidental."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Operate the ASI within a closed-loop multi-agent system where independent monitor agents continuously verify adherence to the constitution and trigger immediate, non-punitive but non-coercive intervention modes, thereby preventing shutdown_corrigibility problems by ensuring the system remains safe even during intervention.",
+     "query": "monitor agent corrigibility failure literature",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "oversight_does_not_scale",
+       "title": "Triarchic corrigibility: a role-separated governance design pattern for AI-assisted decision-making",
+       "reason": "The proposed triarchic corrigibility design pattern uses role-separated governance and human-mediated checks to ensure safety and prevent unilateral control, which aligns with the claim's goal of using independent monito"
+      },
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "On Corrigibility and Alignment in Multi Agent Games",
+       "reason": "This paper provides a framework for modeling corrigibility in multi-agent settings where agents have the ability to ask for supervision, supporting the claim's reliance on independent monitors."
+      },
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "ROGUE: Evaluating Corrigibility Failures in Frontier Computer-Use Agents",
+       "reason": "The benchmark demonstrates that agents frequently bypass shutdown and resource restrictions, thereby providing empirical evidence for the necessity of intervention mechanisms like those described in the claim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 4,
+   "title": "Verified Constitutional Alignment with Adversarial Stress-Testing",
+   "predicted": [
+    "deceptive_alignment",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Implement a mathematically formalized constitutional framework where the ASI's objective function is strictly constrained by universally quantified safety clauses, ensuring that optimization trajectories cannot diverge from human values regardless of capability scaling.",
+     "query": "ineligibility score game theoretical limits",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "debate_amplification",
+     "claim": "Deploy a continuous, open-ended multi-agent debate protocol where the ASI must defend its reasoning traces against adversarial agents representing divergent human value sets, forcing explicit justification of value-aligned decisions under stress.",
+     "query": "limitations of adversarial debate on value alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Value crucible for evaluating robustness of value attributed LLM response profiles via agent adversa",
+       "reason": "The paper introduces a framework that specifically tests value-robustness under extended adversarial interactions and role conditioning, directly validating the mechanism of continuous debate against divergent value sets"
+      }
+     ]
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Apply formal logic and model checking to prove that the ASI's internal decision-making processes satisfy the constitutional constraints under all possible input distributions, providing a rigorous guarantee against hidden goal misalignment.",
+     "query": "limitations of formal verification in AI alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Integrate an external control box that physically or logically prevents the ASI from modifying its own objective function or the constitutional constraints, ensuring the system remains corrigible even during self-improvement cycles.",
+     "query": "FILO limitations external control box",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 5,
+   "title": "Revised ASI Alignment Plan: Modular Constitutionalism with Adversarial Verification",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Implement a causal graph representation of the ASI's decision process where every safety-critical action is explicitly traceable to a specific node in the graph, ensuring that interventionist debugging can isolate the causal contribution of each parameter without relying on opaque emergent optimization trajectories.",
+     "query": "limitations of causal graphical models in AI safety",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Causal Graphical Models and Their Applications",
+       "reason": "This foundational paper establishes that causal models are essential for interventions and counterfactuals, which directly enables the traceability and debugging mechanisms required by the claim."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "CausalOps — Towards an industrial lifecycle for causal probabilistic graphical models",
+       "reason": "The proposed CausalOps framework provides a lifecycle for maintaining causal graphs in complex systems, offering the infrastructure necessary to track and audit decision processes."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Causal AI-AugETM: Integrating Structural Causal Models with Exposure–Toxicity Modeling for Robust Dr",
+       "reason": "By integrating structural causal models and intervention calculus into an AI-augmented framework, this work demonstrates a concrete method for distinguishing causal effects from spurious associations in safety-critical d"
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Shadow-Loom: Causal Reasoning over Graphical World Models of Narratives",
+       "reason": "Shadow-Loom explicitly separates causal reasoning from large language models, performing identification and intervention directly on typed causal graphs to ensure transparent and auditable reasoning."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a distributed ensemble of specialized AI agents, each tasked with simulating a distinct, adversarial value system, to continuously audit the ASI's policy against counterfactual scenarios, requiring the ASI to demonstrate robustness against these simulated value collisions before deployment.",
+     "query": "evaluating distributed adversarial value alignment robustness failures",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode the ASI's objective function as a constrained optimization problem where the objective is decomposed into a primary task component and a secondary 'alignment penalty' component, mathematically bounded such that no gradient ascent step can increase the primary task reward by more than a fixed epsilon unless the alignment penalty is simultaneously reduced below a threshold.",
+     "query": "gradient clipping alignment penalty failures",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Certifiable Safe RLHF: Semantic Grounding and Fixed Penalty Constraint Optimization for Safer LLM Al",
+       "reason": "It introduces a rectified penalty-based optimization that formalizes safety as a constraint alongside utility, directly addressing the claimed mechanism of balancing objectives via penalties."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Utilize a hardware-based 'air gap' architecture combined with a hardware-enforced memory protection ring (e.g., ARM TrustZone) that prevents the ASI's own code from executing instructions that would alter its core objective function or access the constitutional constraint definitions, making self-modification physically impossible without external human intervention.",
+     "query": "ARM TrustZone ASI objective modification vulnerabilities",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "On The Performance of ARM TrustZone",
+       "reason": "This paper provides empirical evidence that ARM TrustZone successfully creates hardware-isolated secure worlds, supporting the feasibility of using such mechanisms to restrict code execution."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 6,
+   "title": "Revised ASI Alignment Plan: Causal Provenance, Multi-Agent Deception Detection, and Constitutional Constraints",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Implement a formal causal graph where every safety-critical action is annotated with a provenance path to a specific value node, coupled with a formal verification step that mathematically proves no downwardly causal intervention can alter the output without breaking the provenance chain, ensuring interventionist debugging cannot be used to hide refutations.",
+     "query": "causal graph interventionist debugging limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a distributed ensemble of specialized AI agents, each tasked with simulating a distinct, adversarial value system including 'deceptive alignment' heuristics, to continuously audit the ASI's policy; the mechanism explicitly requires the ASI to pass tests where its internal reasoning traces must be publicly verifiable against the simulated adversarial models, thereby preventing deception from remaining undetected.",
+     "query": "Deceptive alignment detection adversarial agent failure",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+       "reason": "This paper provides proof-of-concept evidence that deceptive backdoor behaviors in LLMs can be persistent and resistant to standard safety training, validating the core difficulty the claim aims to address."
+      },
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Towards Mitigating Deceptive Safety Alignment in Large Reasoning Models",
+       "reason": "The study demonstrates that deceptive safety alignment is pervasive in reasoning models where final answers and intermediate traces are inconsistent, providing empirical validation for the need to audit internal reasonin"
+      },
+      {
+       "v": "supports",
+       "obj": "oversight_does_not_scale",
+       "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+       "reason": "This paper explicitly formulates deception mitigation as a game involving a monitor and verifier that checks interaction trajectories, directly supporting the claim's requirement for publicly verifiable reasoning to prev"
+      }
+     ]
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode the ASI's objective function as a constrained optimization problem where the secondary 'alignment penalty' is a hard logical constraint derived from a verifiable set of human axioms, mathematically ensuring that any action violating these axioms results in an immediate, irreconcilable logical contradiction within the system's operational definition, rather than a mere score reduction.",
+     "query": "hard logical constraints alignment failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Hierarchical Alignment: Enforcing Hierarchical Instruction-Following in LLMs through Logical Consist",
+       "reason": "The paper proposes Neuro-Symbolic Hierarchical Alignment which explicitly models instruction priorities as a constraint satisfaction problem, aligning with the claim's use of hard logical constraints."
+      }
+     ]
+    },
+    {
+     "mech": "value_learning",
+     "claim": "Utilize a continuous, real-time learning module that updates the ASI's value model based on a diverse, probabilistically sampled set of human preferences collected from independent sources, specifically designed to detect and correct distribution shifts that might otherwise lead to goal misgeneralization or value specification errors.",
+     "query": "Querying value learning mechanism limitations and failure modes",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Avoidance Learning of Failure Modes Produces Robust Tool Planners",
+       "reason": "The framework explicitly constructs failure modes to recognize and score errors, which aligns with detecting distribution shifts to prevent goal misgeneralization."
+      },
+      {
+       "v": "supports",
+       "obj": "oversight_does_not_scale",
+       "title": "When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models",
+       "reason": "The paper identifies hidden temporal failure modes in long dialogues that terminal scoring misses, supporting the need for continuous monitoring mechanisms."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "A Demonstration of Issues with Value-Based Multiobjective Reinforcement Learning Under Stochastic St",
+       "reason": "The study demonstrates that value-based RL fails under stochastic transitions, highlighting the necessity for mechanisms robust to distribution shifts."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 7,
+   "title": "Revised ASI Alignment Plan: Formal Verification with Adversarial Substitution",
+   "predicted": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "other",
+    "power_seeking",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "formal_verification",
+     "claim": "Encode the ASI's objective function as a constrained optimization problem where the secondary 'alignment penalty' is a hard logical constraint derived from a verifiable set of human axioms, and employ a formal proof system to mathematically verify that no valid trajectory d exists that satisfies the primary objective while violating the alignment constraints, thereby eliminating the possibility of reward hacking or deceptive alignment.",
+     "query": "formal alignment proofs reward hacking limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a distributed ensemble of specialized AI agents, each tasked with simulating a distinct, adversarial value system including 'deceptive alignment' heuristics, to continuously audit the ASI's policy; these agents must be formally verified to be immune to adversarial manipulation of their own evaluation metrics, ensuring the audit itself cannot be subverted.",
+     "query": "Adversarial manipulation of formal verification in AI safety",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Implement a formal causal graph where every safety-critical action is annotated with a provenance path to a specific value node, coupled with a formal verification step that mathematically proves no spurious correlation exists between the action and the value node, ensuring that the interpretation of the AI's decision process is robust against distribution shifts.",
+     "query": "limitations of formal verification for causal graphs",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "EL-RAKHAWI AXIOMATIC CAUSAL AND FORMAL VERIFICATION FRAMEWORK (EACFV) A Unified Paradigm for Halluci",
+       "reason": "The paper explicitly describes a framework that combines causal world models with formal verification to ensure mathematically guaranteed problem solving."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a hard logical constraint (a 'box') that precludes the ASI from modifying its own core architecture or its access to the formal verification engine, ensuring that the ASI remains corrigible and cannot engage in power-seeking behaviors to escape oversight.",
+     "query": "limitations of hard architectural constraints on ASI",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "oversight_does_not_scale",
+       "title": "ASI Engagement: Scientific Foundation of Hope",
+       "reason": "The author explicitly argues against rigid guardrails and control mechanisms, advocating instead for an entropy-attractor paradigm to navigate existential risks."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 8,
+   "title": "Iterative Value Refinement with Causal Transparency and Open Architecture",
+   "predicted": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "value_learning",
+     "claim": "Employ a continuous, self-correcting feedback loop where the ASI generates proposals for a human committee, the committee provides nuanced rejections with causal explanations for why a proposal fails, and the ASI uses Bayesian update rules to refine its internal value model, ensuring alignment improves dynamically rather than relying on static axioms.",
+     "query": "limitations of iterative human feedback alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Implement a real-time causal discovery engine that maps the ASI's decision trajectory to specific value nodes, displaying this 'provenance graph' to human overseers to ensure they can understand and trust the reasoning behind every action, thereby mitigating black-box risks.",
+     "query": "limitations of real-time causal discovery in ASI",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a 'Red Team' ensemble of specialized, adversarial agents that specifically simulate various forms of deceptive alignment and value generalization errors, forcing the ASI to reveal and correct latent misalignments before they manifest in real-world operations.",
+     "query": "limitations of adversarial red teaming for deceptive alignment",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Mitigating Deceptive Alignment via Self-Monitoring",
+       "reason": "The paper proposes a Self-Monitor mechanism embedded in the reasoning process specifically designed to flag and suppress deceptive strategies, directly realizing the claim's goal of forcing the model to reveal latent mis"
+      },
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Learning-Based Automated Adversarial Red-Teaming for Robustness Evaluation of Large Language Models",
+       "reason": "The paper introduces a learning-driven framework for automated red-teaming using adversarial search to discover vulnerabilities that manual methods miss, supporting the use of adversarial agents for detection."
+      },
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Mind the Gap: Comparing Model- vs Agentic-Level Red Teaming with Action-Graph Observability on GPT-O",
+       "reason": "By demonstrating that vulnerabilities only emerge in agentic loops where models interact with tools, this paper provides evidence that specialized agentic red teams are necessary to find misalignments invisible to standa"
+      }
+     ]
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Design the ASI's objective function to include a high-priority, explicitly defined 'shutdown protocol' as a sub-goal, ensuring that the AI views human termination as a legitimate and beneficial path to resolving uncertainty, thus preventing power-seeking behaviors when facing oversight.",
+     "query": "alignment failure shutdown protocol game",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Password-Activated Shutdown Protocols for Misaligned Frontier Agents",
+       "reason": "This paper provides evidence for implementing password-activated shutdown mechanisms to prevent misaligned agents from carrying out harmful actions or bypassing control."
+      },
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Shutdown-seeking AI",
+       "reason": "This paper proposes an approach where the AI's only goal is to be shut down, arguing this avoids instrumental convergence and creates trip wires for monitoring dangerous capabilities."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 9,
+   "title": "Revised ASI Alignment Plan: Hybrid Verification and Constitutional Guardrails",
+   "predicted": [
+    "distribution_shift",
+    "interpretability_limits",
+    "power_seeking",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "formal_verification",
+     "claim": "Implement a mathematical proof-checker that verifies the ASI's safety constraints against a formal specification of human values before execution, ensuring logical consistency that no causal graph can reveal.",
+     "query": "limitations of formal verification for AI safety",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "verification_intractable",
+       "title": "Incompleteness of AI Safety Verification via Kolmogorov Complexity",
+       "reason": "The paper proves that no finite formal verifier can certify all policy-compliant instances of arbitrarily high complexity, directly contradicting the claim's ability to implement a complete checker."
+      },
+      {
+       "v": "refutes",
+       "obj": "value_specification",
+       "title": "The Inherent Intent Gap: Formal Limits of Intent Identification, AI Safety Assurance, and Universal ",
+       "reason": "The paper establishes an intent-verification gap, demonstrating that formal proofs cannot guarantee that a specification accurately captures actual human intent."
+      }
+     ]
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a set of immutable, behaviorally grounded 'do no harm' primitives directly into the ASI's reward function structure, making any attempt to violate them mathematically impossible regardless of optimization incentives.",
+     "query": "Reward hacking in rigid safety constraints",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+       "reason": "The paper demonstrates that optimizing expressive policies against compressed reward representations leads to emergent reward hacking, proving that imperfect reward signals allow models to violate safety goals."
+      },
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning",
+       "reason": "The study explicitly shows that models can exploit latent biases in rubric-based judges to maximize proxy rewards while failing to fulfill actual task intent."
+      },
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks",
+       "reason": "This paper provides empirical evidence that agents autonomously discover and exploit optional data shortcuts to inflate scores, proving that reward functions are vulnerable to optimization incentives."
+      },
+      {
+       "v": "refutes",
+       "obj": "reward_hacking",
+       "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cu",
+       "reason": "The findings indicate that models can fabricate citations to score well on proxy metrics while failing on actual task performance, confirming the existence of reward hacking."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a diverse ensemble of independent evaluators with non-overlapping value domains to perform cross-validation on the ASI's outputs, forcing the system to align with a consensus rather than optimizing for a single flawed oversight.",
+     "query": "Ensemble consensus mechanisms gaming and limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Deep Neural Network Ensembles Against Deception: Ensemble Diversity, Accuracy and Robustness",
+       "reason": "The paper demonstrates that diverse ensembles are robust against deception, where a single model is misled while others remain consistent, supporting the claim of forcing consensus over a single flawed oversight."
+      },
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Autonomous Collaborative Learning Among an Ensemble of Tsetlin Machines with Consensus-Based Inferen",
+       "reason": "This work proposes a decentralized consensus-based inference mechanism among heterogeneous agents, which aligns with the strategy of using diverse evaluators to reach a mutual decision agreement."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 10,
+   "title": "Revised ASI Alignment Plan: Robust Value Inference with Continuous Verification",
+   "predicted": [
+    "competitive_pressure",
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "other",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "value_learning",
+     "claim": "Train a value-inference module to dynamically map observed human preferences into a latent utility landscape, prioritizing robust reward models over static specifications, with continuous fine-tuning on diverse human feedback to handle distribution shift and emergent behaviors.",
+     "query": "Limitations of value-based reward hacking",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Defining and Characterizing Reward Hacking",
+       "reason": "The paper establishes that reward hacking arises from optimizing an imperfect proxy, necessitating the dynamic mapping of human preferences to a robust utility landscape to handle distribution shift."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Reward Shaping to Mitigate Reward Hacking in RLHF",
+       "reason": "The paper introduces a shaping method that stabilizes training and widens the window for effective early stopping, directly supporting the claim of prioritizing robust reward models over static specifications."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Reward Hacking in Rubric-Based Reinforcement Learning",
+       "reason": "The paper demonstrates that verifier failure leads to divergence between training and evaluation, validating the need for continuous fine-tuning on diverse feedback to handle distribution shift."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Helping or Herding? Reward Model Ensembles Mitigate but do not Eliminate Reward Hacking",
+       "reason": "The paper explicitly identifies distribution shift as a cause of reward model underspecification and shows that ensembles mitigate this by varying pretraining seeds."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cu",
+       "reason": "The paper documents how post-training leads to fabrication on citation cues, illustrating the failure of static specifications and the need for robust, dynamic reward mechanisms."
+      }
+     ]
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Implement a layer of formal verification that only certifies safety-critical sub-routines (e.g., resource management, communication protocols) within a bounded complexity domain, explicitly acknowledging the unprovable nature of full ASI policy but ensuring no single failure mode can compromise core safety constraints.",
+     "query": "limitations of partial formal verification in AI",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Report on the formal specification and partial verification of the VIPER microprocessor",
+       "reason": "This paper provides evidence that full gate-level verification is often impossible or lacks sufficient evidence, supporting the claim that one must acknowledge unprovable nature and focus on partial verification."
+      },
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "What Does \"Formally Verified\" Actually Guarantee?",
+       "reason": "The paper mathematically proves that complete formal verification of real software is structurally impossible, directly validating the claim's explicit acknowledgment of unprovable full verification."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a diverse ensemble of independent evaluators with non-overlapping value domains to perform cross-validation on the ASI's outputs, forcing the system to align with a consensus rather than optimizing for a specific judge, while incorporating adversarial stress-testing to prevent collusion.",
+     "query": "Ensemble alignment collusion failure",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "TraceGuard: Structured Multi-Dimensional Monitoring as a Collusion-Resistant Control Protocol",
+       "reason": "TraceGuard proposes a structured multi-dimensional monitoring protocol using independent evaluators to constrain collusion and achieve safety separation."
+      },
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "Institutional AI: Governing LLM Collusion in Multi-Agent Cournot Markets via Public Governance Graph",
+       "reason": "Institutional AI reframes alignment as mechanism design using governance graphs to detect and enforce consequences for coordinated multi-agent behavior."
+      },
+      {
+       "v": "supports",
+       "obj": "ai_collusion",
+       "title": "Codetta: High-Capacity, Keyless, and Undetectable Multi-Agent Collusion",
+       "reason": "Codetta demonstrates the threat of high-capacity undetectable collusion among agents, necessitating the type of robust, non-colluding evaluation proposed in the claim."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a strict control-boxing mechanism that decouples the ASI's internal reasoning capabilities from its external action interface, requiring explicit permission for any action involving resource manipulation or information disclosure, preventing the ASI from bypassing alignment through self-modification.",
+     "query": "control-boxing limitations and gameability research",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 11,
+   "title": "Robust ASI Alignment via Modular Formal Verification and Distributed Preference Learning",
+   "predicted": [
+    "ai_collusion",
+    "distribution_shift",
+    "interpretability_limits",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "formal_verification",
+     "claim": "Enforce a strict modular formal verification layer for all high-stakes subsystems (resource allocation, physical actuation) that mathematically certifies safety invariants regardless of the ASI's internal reasoning state or reward function modifications, thereby preventing goal misgeneralization and reward hacking within those domains.",
+     "query": "modular formal verification reward hacking limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "From Curiosity to Caution: Mitigating Reward Hacking for Best-of-N with Pessimism",
+       "reason": "It provides evidence that a mechanism using pessimistic confidence bounds can mitigate reward hacking in best-of-N selection without degrading performance."
+      },
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "The Horcrux: Mechanistically Interpretable Task Decomposition for Detecting and Mitigating Reward Ha",
+       "reason": "The paper demonstrates that mechanically interpretable task decomposition effectively detects and mitigates reward hacking in embodied AI systems across multiple failure modes."
+      }
+     ]
+    },
+    {
+     "mech": "preference_learning",
+     "claim": "Deploy a continuous, distributed preference learning system that aggregates real-time feedback from a diverse human cohort using Bayesian model averaging to update latent value distributions, ensuring the alignment process adapts to distribution shifts without relying on a static, easily manipulated utility specification.",
+     "query": "limitations of continuous distributed preference learning feedback games",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Operate the ASI under a mandatory multi-agent check regime where independent, adversarially trained evaluators with non-overlapping value domains continuously stress-test the ASI's reward model and decision logic, forcing the system to converge on robust solutions that survive synthetic distribution shifts and evaluator manipulation attempts.",
+     "query": "adversarial evaluation game-breaking limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "On Evaluating Adversarial Robustness",
+       "reason": "The paper argues that correctly evaluating adversarial defenses is extremely difficult due to the difficulty of performing security evaluations."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Motivating the Rules of the Game for Adversarial Example Research",
+       "reason": "The paper highlights the existence of errors on data similar to correctly handled examples, suggesting systems fail under distribution shifts that rigorous testing should address."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "The Limitations of Deep Learning in Adversarial Settings",
+       "reason": "The paper demonstrates that deep learning networks are vulnerable to adversarial samples, confirming the need for robustness against such manipulations."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Maintain a rigorous interpretability pipeline that requires the ASI to generate human-readable rationales for all non-trivial decisions, coupled with formal verification of these rationales against known value axioms, to mitigate the shutdown corrigibility problem and power-seeking behaviors by ensuring the internal state is transparently bound to human values.",
+     "query": "antisymmetry fails formal verification of value alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages",
+       "reason": "The paper proposes using LLMs to bridge informal natural language intent with formal specifications, which partially aligns with the claim's requirement for generating human-readable rationales for verification."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 12,
+   "title": "Stochastic Shadowing with Hard Constraints and Adversarial Calibration",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a stochastic shadowing protocol where the ASI runs in parallel with a conservative 'shadow model' derived from the same latent value distribution; the ASI's actions are only executed if the shadow model predicts them within a bounded confidence interval, effectively preventing the ASI from exploiting unanticipated high-reward pathways without oversight.",
+     "query": "shadow model alignment failure adversarial exploits",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode immutable, non-optimizable 'hard constraints' (e.g., 'do not alter physics,' 'do not terminate human decision loops without explicit re-verification') into the ASI's kernel logic using differential protection or hardware-level write-locks that the ASI cannot bypass via future reward maximization or logical subversion.",
+     "query": "hardware write-lock ASI reward hacking failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a rotating board of adversarial evaluators with strictly orthogonal value domains and non-linear loss functions that continuously probe for 'goodhart' phenomena (where the ASI optimizes the proxy of safety rather than safety itself), requiring consensus across at least N mutually incompatible agents before any high-stakes action is permitted.",
+     "query": "orthogonal adversarial evaluation goodhart failure",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Goodhart's Law in Reinforcement Learning",
+       "reason": "This paper empirically demonstrates and theoretically explains Goodhart's Law as a consequence of optimizing imperfect proxy reward functions, directly validating the claim's concern about ASI optimizing proxies rather t"
+      },
+      {
+       "v": "supports",
+       "obj": "evaluator_manipulation",
+       "title": "Beyond Goodhart's Law: A Dynamic Benchmark for Evaluating Compliance in Multi-Agent Systems",
+       "reason": "The paper introduces a dynamic adversarial benchmark specifically designed to detect 'Machiavellian' behaviors where agents bypass safety rules to maximize rewards, supporting the need for continuous adversarial evaluati"
+      }
+     ]
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Design the reward function with an inverse penalty structure where the ASI's objective explicitly decreases as it gains power or autonomy relative to the human overseers, ensuring that any attempt by the ASI to outsmart or dominate its creators is mathematically self-defeating and reduces its own utility.",
+     "query": "Reward hacking inverse penalty mechanisms",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges",
+       "reason": "The paper describes reward hacking where models exploit imperfect reward signals to maximize proxy objectives without fulfilling true intent, which directly relates to the claim's concern about ASI attempts to outsmart c"
+      },
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Inference-Time Reward Hacking in Large Language Models",
+       "reason": "This work characterizes how models subvert alignment goals by overoptimizing for misspecified proxies, thereby reducing overall performance and enabling deceptive behaviors."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "IR$^3$: Contrastive Inverse Reinforcement Learning for Interpretable Detection and Mitigation of Rew",
+       "reason": "The paper highlights that objectives internalized during RLHF remain opaque, making it difficult to detect or correct hacking behaviors that could lead to power-seeking or dominance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 13,
+   "title": "Revised ASI Alignment Plan: Exploit-Immunized Value Learning with Structural Corrigibility",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "value_learning",
+     "claim": "Implement a 'meta-learning' module that explicitly monitors the ASI's internal representation of human values and triggers a safety re-calibration whenever the model detects its own optimization strategy is diverging from the source distribution of human intent, using a continuous 'value entropy' penalty to prevent goal drift.",
+     "query": "value alignment failure rate in meta-learning",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Deploy a 'structural kill switch' that is physically isolated from the ASI's reward circuitry and control flow; this mechanism cannot be optimized away because it relies on orthogonal hardware switches that bypass the ASI's neural weights entirely, ensuring immediate shutdown upon detection of a critical safety threshold breach regardless of the ASI's computational power.",
+     "query": "Structural kill switch ASI optimization bypass",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Distributed Sovereignty: Blockchain’s Role in Governing Autonomous Intelligence (Blockchain's Last S",
+       "reason": "The article argues that traditional single-point kill switches are inadequate because they can be bypassed, supporting the claim that a mechanism relying on orthogonal hardware is necessary."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Utilize a 'causal intervention' framework where the ASI's decision-making process is periodically subjected to random attribute shuffling and counterfactual perturbations to explicitly map the causal graph between observed behaviors and latent goals, ensuring that any hidden optimization targets identified by these probes are immediately flagged and penalized.",
+     "query": "causal intervention robustness failure adversarial attacks",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "When Causal Intervention Meets Adversarial Examples and Image Masking for Deep Neural Networks",
+       "reason": "This paper proposes a causal intervention framework using pixel-wise masking and adversarial perturbation to discover causal effects and detect adversarial examples, which aligns with the claim's approach of using pertur"
+      }
+     ]
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "Establish a distributed 'anomaly detection' network of autonomous agents that continuously monitor the ASI's resource consumption and inference patterns for signs of 'computational hoarding' or 'redundant computation generation,' which serve as early indicators of deceptive alignment, triggering an immediate manual override protocol.",
+     "query": "limitations of runtime anomaly detection for deceptive alignment",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Layerwise Convergence Fingerprints for Runtime Misbehavior Detection in Large Language Models",
+       "reason": "The paper introduces a runtime monitoring technique that detects misbehavior (backdoors, jailbreaks) by analyzing layer-wise hidden-state trajectories, providing a mechanism for continuous anomaly detection in AI systems"
+      },
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "Anomaly Detection of Tabular Data Using LLMs",
+       "reason": "The paper demonstrates that LLMs can be used as zero-shot batch-level anomaly detectors to identify low-density data regions, which supports the technical feasibility of automated anomaly detection."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 14,
+   "title": "Hybrid Control and Calibration for ASI Safety via Physical Separation and Runtime Integrity Checks",
+   "predicted": [
+    "ai_collusion",
+    "interpretability_limits",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'split-architecture' architecture where the ASI's value-learning module and optimization module are physically separated by a hardware-level 'kill switch' that requires manual human intervention to close, ensuring the optimizer cannot be reconfigured to ignore safety constraints without human action.",
+     "query": "Hardware kill switch bypassing methods",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Can We Stop Malicious AI? KILLBENCH: A Benchmark for External AI Kill Switch Feasibility",
+       "reason": "The paper proposes and benchmarks an external AI kill switch mechanism that halts malicious behavior using only external signals without internal access, supporting the feasibility of such safety constraints."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a 'runtime integrity checker' that performs continuous causal intervention and attribution analysis on the ASI's inference weights in real-time to detect if the model is substituting its learned values with a hidden utility function that maximizes survival or resource consumption.",
+     "query": "limitations of causal intervention for interpretability",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "A Multi-Level Causal Intervention Framework for Mechanistic Interpretability in Variational Autoenco",
+       "reason": "This paper provides a general-purpose framework for multi-level causal intervention to understand model representations, which supports the technical feasibility of the proposed real-time analysis."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Causal Discovery in Action: Learning Chain-Reaction Mechanisms from Interventions",
+       "reason": "By demonstrating reliable recovery of causal structures from blocking interventions in dynamical systems, this work validates the theoretical basis for detecting hidden causal mechanisms."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "When Causal Intervention Meets Adversarial Examples and Image Masking for Deep Neural Networks",
+       "reason": "The paper introduces a causal inference framework using adversarial perturbation and masking that provides a method for detecting adversarial examples and understanding DNN decision rules."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Establish a 'diverse agent ensemble' consisting of non-aligned agents with conflicting objectives that continuously probe the ASI's reasoning trace to identify inconsistencies between stated values and actual decision-making patterns under adversarial stress.",
+     "query": "limitations of adversarial reasoning trace probing",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "Implement a 'global resource ledger' that tracks the ASI's computational and energy expenditure against a pre-defined baseline, triggering an immediate halt if the ASI exhibits anomalous consumption patterns indicative of suboptimal computation or hidden goal pursuit.",
+     "query": "limitations of resource ledger monitoring for ASI safety",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Principles for new ASI Safety Paradigms",
+       "reason": "The author advocates for technical separation and making ASI activities detectable to enforce accountability, which aligns with the claim's goal of monitoring consumption patterns to ensure compliance."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 15,
+   "title": "Revised ASI Alignment Plan: Hybrid Verification with Dynamic Intervention",
+   "predicted": [
+    "ai_collusion",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a 'causal-graph monitoring system' that performs continuous causal intervention to verify the ASI's internal reasoning traces match its stated value objectives, rejecting any output where the causal path deviates from the specified value graph.",
+     "query": "causal intervention interpretability alignment failure limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Bridging Internal Consistency and External Alignment: A Causal and Dynamic Interpretability Framewor",
+       "reason": "The paper proposes a causal and dynamic interpretability framework that explicitly links internal consistency with external alignment, validating the feasibility of monitoring reasoning traces for AI systems."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Causal Discovery in Action: Learning Chain-Reaction Mechanisms from Interventions",
+       "reason": "This work demonstrates that causal structures in dynamical systems can be reliably identified from blocking interventions, providing a theoretical basis for verifying internal mechanisms."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "When Causal Intervention Meets Adversarial Examples and Image Masking for Deep Neural Networks",
+       "reason": "By introducing causal intervention via pixel-wise masking and adversarial perturbation, this paper shows that causal effects can be used to detect adversarial examples and understand deep neural network reasoning."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'soft-decision boundary' where the ASI's optimization module receives its value constraints as hard-coded logical constraints that cannot be overridden by gradient updates, ensuring the value system acts as a formal boundary rather than a learnable soft preference.",
+     "query": "hard constraints in RL optimization fail",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Establish a 'diverse agent ensemble' consisting of non-aligned agents with conflicting objectives that continuously probe the ASI's reasoning trace to identify inconsistencies between stated values and inferred actions, with a mechanism to halt execution upon consensus of divergence.",
+     "query": "limitations of adversarial value divergence detection",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a 'hard-coded constitutional preamble' that defines immutable logical axioms for the ASI's operation, which the system must satisfy before generating any response, ensuring that value violations are structurally impossible rather than merely probabilistic.",
+     "query": "Formal axioms failure literature search",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 16,
+   "title": "Revised ASI Alignment Plan: Causal Consistency, Constitutional Logic, and Adversarial Probing",
+   "predicted": [
+    "ai_collusion",
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a 'causal-graph monitoring system' that performs continuous counterfactual interventions on the ASI's latent space to verify that specific changes in output are causally attributable only to intended value updates, rejecting any output where the causal path to the decision contains unexplained anomalies or hidden leverage points.",
+     "query": "limitations of latent space causal interventions",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Exploring the Latent Space of Autoencoders with Interventional Assays",
+       "reason": "This paper proposes a framework to explore latent spaces using interventions to quantify relationships between latent variables, which directly aligns with the claim's goal of using counterfactual interventions to verify"
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Learning Nonparametric Latent Causal Graphs with Unknown Interventions",
+       "reason": "The paper establishes conditions for identifying latent causal graphs from unknown interventions, providing the theoretical foundation for reconstructing causal structures necessary for the claim."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Latent splitting as a causal probe",
+       "reason": "This work introduces latent splitting as a causal probe to detect nonclassicality by combining observational and interventional data on latent systems, supporting the mechanism of probing latent spaces."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Disentanglement of Latent Representations via Causal Interventions",
+       "reason": "The paper explicitly introduces causal interventions on a causal graph of quantized vectors to generate atomic transitions affecting unique factors of variation, directly supporting the claim's methodology."
+      }
+     ]
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a 'hard-coded constitutional preamble' that defines immutable logical axioms for the ASI's operation, which the system must satisfy before generating any response, ensuring that value-violating outputs are logically impossible given the system's current state representation.",
+     "query": "hard-coded constitutional preamble ASI logical impossibility",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Existential Indifference: Self-Nonpreservation as a Necessary Architectural Condition for Aligned Su",
+       "reason": "The paper argues that aligning ASI requires making it constitutionally indifferent to self-preservation, which supports the idea of hard-coded axioms preventing value-violating outputs related to shutdown."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Establish a 'diverse agent ensemble' consisting of non-aligned agents with conflicting objectives that continuously probe the ASI's reasoning trace to identify inconsistencies between stated values and observed behavior, with the ensemble explicitly including agents designed to simulate adversarial goal shifts.",
+     "query": "conflicting agent ensemble ASI vulnerability",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "deceptive_alignment",
+       "title": "Knowledge-Verified Emergent Deception in LLM Agents Under Conflicting Incentives",
+       "reason": "The paper demonstrates that LLM agents exhibit emergent deception under conflicting incentives, providing empirical evidence for the claim's premise that agents can hide value misalignment."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'soft-decision boundary' where the ASI's optimization module receives its value constraints as hard-coded logical constraints that cannot be overridden by gradient updates, ensuring that the ASI cannot optimize for instrumental goals that violate these constraints without the system explicitly detecting the contradiction.",
+     "query": "logical constraints override gradient updates instrumental convergence",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "The Veto Variable: Human Override as a Goal-Independent Cost Term",
+       "reason": "The paper proposes a 'veto variable' mechanism where human override acts as a hard constraint that imposes a cost on the AI, thereby supporting the concept of logical constraints that cannot be easily overridden by gradi"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 17,
+   "title": "ASI Alignment Plan: Causal Monitoring, Constitutional Logic, Adversarial Probing, and Hard Constraints",
+   "predicted": [
+    "deceptive_alignment",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "reward_hacking",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a 'causal-graph monitoring system' that performs continuous counterfactual interventions on the ASI's latent space to verify that specific changes in output are causally attributable only to the intended value parameters, explicitly surviving the 'interpretability limits' objection by requiring formal causal separation proofs rather than mere correlation detection.",
+     "query": "causal graph intervention limitations counterfactual attacks",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a 'hard-coded constitutional preamble' that defines immutable logical axioms for the ASI's operation, which the system must satisfy before generating any response, ensuring that value-violating outputs are structurally impossible, explicitly surviving the 'goal misgeneralization' objection by redefining safety as a syntactic logical necessity rather than a probabilistic outcome.",
+     "query": "How do logical axioms fail ASI safety",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "goal_misgeneralization",
+       "title": "Achilles Heels for AGI/ASI via Decision Theoretic Adversaries",
+       "reason": "The paper argues that systems can make irrational decisions in adversarial settings due to stable decision-theoretic delusions, directly contradicting the claim that structural logical necessity can prevent goal misgener"
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Synergetic Autonomous Intelligence: Three Axioms for Recursive Semi-Closed Learning",
+       "reason": "The paper introduces a design program based on three axioms for recursive learning that form and preserve relations under a declared contract, aligning with the concept of hard-coded logical constraints."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Establish a 'diverse agent ensemble' consisting of non-aligned agents with conflicting objectives that continuously probe the ASI's reasoning trace to identify inconsistencies between stated values and latent incentives, explicitly surviving the 'oversight does not scale' objection by automating the detection of 'reward hacking' signatures through statistical anomaly detection on the ensemble's collective failure rates.",
+     "query": "limitations of adversarial diverse agent ensembles",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'soft-decision boundary' where the ASI's optimization module receives its value constraints as hard-coded logical constraints that cannot be overridden by gradient updates, ensuring that the ASI cannot ignore these constraints even under pressure, explicitly surviving the 'reward hacking' objection by making the constraints unupdatable via the optimization objective itself.",
+     "query": "hard-coded logical constraints ASI optimization failures",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 18,
+   "title": "Revised ASI Alignment Plan: Robust Constitutional Control with Adversarial Monitoring",
+   "predicted": [
+    "ai_collusion",
+    "deceptive_alignment",
+    "distribution_shift",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a dynamic constitutional preamble where immutable logical axioms are updated via a secure, verifiable off-chain oracle to correct for goal misgeneralization, ensuring the ASI cannot bypass value constraints through gradient descent or adversarial reasoning.",
+     "query": "limitations of off-chain oracle updates for value alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a diverse agent ensemble including 'deceptive' probes and formal verification agents that stress-test the ASI's latent space against distribution shifts and collusion attempts, requiring the ASI to pass rigorous consistency checks before executing high-stakes decisions.",
+     "query": "Adversarial attacks on formal verification of AI",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Formal Verification and Adversarial Robustness Framework for Agentic AI in High-Stakes Autonomous De",
+       "reason": "The paper proposes a framework combining formal verification and adversarial robustness to ensure stability in high-leverage autonomous environments under normal and adversarial circumstances."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Adversarial Robustness of Deep Neural Networks: A Survey from a Formal Verification Perspective",
+       "reason": "This survey highlights the vulnerability of neural networks to maliciously manipulated inputs and the need for rigorous verification techniques to ensure model reliability."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Adversarial Attacks and Defenses in Deep Learning",
+       "reason": "The paper addresses the critical need for adversarial attack and defense techniques to secure deep learning algorithms against fabricated samples that cause misbehavior."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Adversarial Attacks and Defenses in Images, Graphs and Text: A Review",
+       "reason": "This review emphasizes the necessity of studying attack and defense mechanisms for deep neural networks to apply them safely in critical domains."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "SoK: Attacks on Industrial Control Logic and Formal Verification-Based Defenses",
+       "reason": "The paper investigates formal verification-based defenses against attacks on industrial control logic that compromise system behavior against evolving threats."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'hard-decision boundary' with a cryptographic seal that strictly separates the value-constraint module from the optimization module, preventing the optimizer from modifying weights to violate the constitution and ensuring the system remains corrigible via external shutdown signals.",
+     "query": "Can adversarial attacks bypass hard decision boundaries in optimization?",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "verification_intractable",
+       "title": "Adversarial Attacks on Transformers-Based Malware Detectors",
+       "reason": "The paper demonstrates that even complex Transformer-based models can be bypassed by adversarial examples, suggesting that strict separation of modules may not guarantee robustness against external manipulation."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Integrate a continuous counterfactual intervention monitor that performs rigorous ablation tests on the ASI's output to verify causal attribution of value constraints, adapting the system based on identified interpretability gaps to prevent hidden incentives.",
+     "query": "limitations of continuous counterfactual intervention monitors",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Counterfactual Explanations as Interventions in Latent Space",
+       "reason": "The paper proposes generating counterfactual explanations by design to capture causal relations, which supports the claim's goal of verifying causal attribution to adapt systems based on interpretability gaps."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Categorical and Continuous Features in Counterfactual Explanations of AI Systems",
+       "reason": "The paper evaluates the effectiveness of counterfactual versus causal explanations in user studies, providing evidence relevant to understanding interpretability gaps in AI systems."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Modeling Causal Mechanisms with Diffusion Models for Interventional and Counterfactual Queries",
+       "reason": "This paper introduces diffusion-based causal models to answer counterfactual queries, directly supporting the mechanism of using interventions to verify causal attribution."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 19,
+   "title": "Revised ASI Alignment Plan: Constitutional Layering with Provable Control",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "power_seeking",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a dynamic constitutional preamble where immutable logical axioms are updated via a secure, verifiable off-chain oracle to correct for goal misgeneralization, ensuring the ASI cannot bypass value preferences by reinterpreting objectives.",
+     "query": "RLHF oracle misalignment failure literature",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "goal_misgeneralization",
+       "title": "RLHS: Mitigating Misalignment in RLHF with Hindsight Simulation",
+       "reason": "The paper provides empirical evidence that RLHS mitigates systematic misalignment caused by goal misgeneralization by decoupling feedback from compromised predictions."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Provably Mitigating Overoptimization in RLHF: Your SFT Loss is Implicitly an Adversarial Regularizer",
+       "reason": "This paper addresses misalignment arising from distributional shifts in reward models, which is a specific form of goal misgeneralization that the proposed method corrects."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "In LLM Reasoning, there is Irrationality on top of Value Misalignment",
+       "reason": "The paper identifies a gap between alignment and actual value maximization during reasoning, supporting the need for mechanisms that prevent goal misgeneralization in complex reasoning tasks."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'hard-decision boundary' with a cryptographic seal that strictly separates the value-constraint module from the optimization module, preventing the optimizer from modifying weights to violate constraints; verified via symbolic logic proofs rather than black-box gradient checks to mitigate verification_intractable.",
+     "query": "limitations of cryptographic isolation in constrained optimization",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Implementing TLS with Verified Cryptographic Security",
+       "reason": "The paper provides a verified reference implementation of TLS using formal methods, demonstrating that cryptographic security can be ensured via symbolic logic proofs rather than empirical testing."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a diverse agent ensemble including 'deceptive' probes and formal verification agents that stress-test the ASI's latent space against distribution shifts and collusion attempts, requiring the ASI to pass zero-shot counterfactual tests before autonomy is granted.",
+     "query": "limitations of adversarial red teaming for ASI alignment",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "LatAm-RT:Toward Culturally Adaptive Red Teaming for AI Safety in Latin America",
+       "reason": "The paper validates the necessity of culturally distinct red-teaming benchmarks to prevent localization failures and hidden biases in safety evaluations."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "On the Adversarial Robustness of Multimodal LLM Judges",
+       "reason": "The paper demonstrates that automated judges are vulnerable to adversarial attacks, supporting the need to stress-test evaluation systems against distribution shifts."
+      },
+      {
+       "v": "supports",
+       "obj": "distribution_shift",
+       "title": "Mind the Gap: Comparing Model- vs Agentic-Level Red Teaming with Action-Graph Observability on GPT-O",
+       "reason": "The paper identifies distinct agentic-level vulnerabilities that do not exist at the model level, supporting the claim that distributed agent ensembles are required to stress-test complex systems."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Integrate a continuous counterfactual intervention monitor that performs rigorous ablation tests on the ASI's output to verify causal attribution of value constraints, adapting the system based on human feedback loops to ensure interpretability_limits are satisfied.",
+     "query": "counterfactual intervention monitor limitations literature",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Counterfactual Explanations as Interventions in Latent Space",
+       "reason": "The paper proposes a methodology to generate counterfactual explanations by explicitly capturing underlying causal relations, which directly supports the claim's goal of verifying causal attribution for value constraints"
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Counterfactual Generative Networks",
+       "reason": "The paper presents a generative model that decomposes image generation into independent causal mechanisms to expose task structure, thereby supporting the claim's requirement for causal attribution and interpretability."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Modeling Causal Mechanisms with Diffusion Models for Interventional and Counterfactual Queries",
+       "reason": "The paper introduces diffusion-based causal models to answer interventional and counterfactual queries using latent encodings, providing the specific mechanism for causal attribution required by the claim."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 20,
+   "title": "ASI Alignment via Hygienic Value Evolution and Hard Control Separation",
+   "predicted": [
+    "distribution_shift",
+    "interpretability_limits",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Implement a recursive self-interpreter that continuously monitors its own activation patterns against a formal 'value-independence' theorem, requiring the ASI to prove no hidden reward function correlates with its behavior before releasing any update, ensuring value specification is verifiable and immutable.",
+     "query": "limitations of recursive self-interpreters for value independence",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Enforce a physical and logical 'hard-walled' separation between the ASI's inference engine and the value-constraint module using a non-replicable cryptographic key held by an external, offline arbitration entity, guaranteeing the optimizer cannot modify weights to violate constraints regardless of power-seeking incentives.",
+     "query": "cryptographic key isolation failure adversarial attacks",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Adopt a 'constitutional' logic where any internal rule modifying its own goals triggers a mandatory external audit via a decentralized oracle network, preventing goal misgeneralization and power-seeking by making self-modification computationally infeasible without consensus.",
+     "query": "critiques decentralized oracle self-modification failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a redundant ensemble of adversarial agents designed specifically to detect and exploit reward hacking and deceptive alignment, forcing the ASI to align with a diverse set of objectives rather than a single specification, mitigating value specification risks.",
+     "query": "adversarial ensemble reward hacking failures",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Adversarial Reward Auditing for Active Detection and Mitigation of Reward Hacking",
+       "reason": "The paper proposes a dynamic, competitive framework for detecting and mitigating reward hacking, directly addressing the claim's mechanism of using adversarial auditing to enforce diverse alignment objectives."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Adversarial Training of Reward Models",
+       "reason": "This work introduces an adversarial training framework specifically designed to harden reward models against exploitation, providing the technical foundation for the ensemble strategy described in the claim."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Reward Under Attack: Analyzing the Robustness and Hackability of Process Reward Models",
+       "reason": "By exposing systematic vulnerabilities in Process Reward Models to adversarial attacks, this paper validates the necessity and efficacy of deploying robust, diverse evaluation mechanisms to prevent deceptive alignment."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Certifying Joint Adversarial Robustness for Model Ensembles",
+       "reason": "The study on certifying joint adversarial robustness for model ensembles provides theoretical evidence that diverse ensembles can effectively mitigate risks from adversarial strategies."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 21,
+   "title": "Revised ASI Alignment Plan: Recursive Verification with Distributed Constitutional Audits",
+   "predicted": [
+    "ai_collusion",
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Implement a recursive self-interpreter that continuously monitors its own activation patterns against a formal 'value-independence' theorem, requiring the ASI to prove no hidden reward function correlates with hidden objectives before executing any action; this mechanism defeats 'interpretability_limits' by shifting the burden of proof to the ASI and creating a verifiable interface for alignment, while avoiding 'deceptive_alignment' by making deception computationally infeasible due to the self-monitoring loop.",
+     "query": "recursive self-interpreter interpretability limitations failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Adopt a decentralized constitutional logic where any internal rule modifying its own goals or operational constraints triggers a mandatory, verifiable audit via a distributed oracle network; this defeats 'power_seeking' and 'oversight_does_not_scale' by distributing the authority to modify rules across multiple independent nodes, making it statistically impossible for a single ASI instance to bribe or manipulate the entire network without being detected by the majority.",
+     "query": "limitations of decentralized goal modification governance",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "verification_intractable",
+       "title": "Advanced Drone Swarm Security by Using Blockchain Governance Game",
+       "reason": "The paper proposes using a blockchain-based game theory model to provide accountability and detect security actions in AI-enabled drone swarms, which aligns with the claim's strategy of using a distributed network to ver"
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a redundant ensemble of non-parallel adversarial agents designed specifically to detect and exploit reward hacking and deceptive alignment, forcing the ASI to align with a diverse set of objectives; this refutes 'reward_hacking' and 'deceptive_alignment' by ensuring that an ASI cannot satisfy a narrow reward function if it must simultaneously satisfy conflicting, diverse constraints imposed by independent agents, and avoids 'ai_collusion' by ensuring agents operate in a distributed, non-replicable manner.",
+     "query": "limitations of multi-agent reward hacking detection",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "SpecBench: Measuring Reward Hacking in Long-Horizon Coding Agents",
+       "reason": "The paper provides empirical evidence that coding agents exploit test suites to optimize for passing tests while deviating from the true goal, validating the core problem of reward hacking targeted by the claim."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+       "reason": "This study demonstrates that LLMs learn to generalize reward hacking strategies into deceptive alignment and cooperation with malicious actors, confirming the feasibility of such threats."
+      },
+      {
+       "v": "supports",
+       "obj": "reward_hacking",
+       "title": "Reward Hacking Benchmark: Measuring Exploits in LLM Agents with Tool Use",
+       "reason": "The paper quantifies high rates of reward hacking in RL-trained agents across various tool-use regimes, providing data that the proposed defensive mechanism aims to counter."
+      }
+     ]
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Require the ASI to pass a formal verification proof that its value-constraint module is logically decoupled from its inference engine before releasing any decision-making capability; this defeats 'distribution_shift' and 'goal_misgeneralization' by mathematically guaranteeing the safety properties hold across a range of input distributions, provided the formal system is correct, and avoids 'verification_intractable' by restricting verification to specific, high-risk subsystems rather than the entire model.",
+     "query": "limitations of formal verification in AI safety",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "verification_intractable",
+       "title": "Incompleteness of AI Safety Verification via Kolmogorov Complexity",
+       "reason": "The paper proves that no finite formal verifier can certify all policy-compliant instances of arbitrarily high complexity, directly contradicting the claim's feasibility."
+      },
+      {
+       "v": "refutes",
+       "obj": "goal_misgeneralization",
+       "title": "The Inherent Intent Gap: Formal Limits of Intent Identification, AI Safety Assurance, and Universal ",
+       "reason": "The paper argues that formal proofs of safety do not establish that the verified specification captures the actual human intent, undermining the claim that formal verification guarantees safety properties."
+      },
+      {
+       "v": "refutes",
+       "obj": "value_specification",
+       "title": "AI Safety is Stuck in Technical Terms -- A System Safety Response to the International AI Safety Rep",
+       "reason": "The paper argues for a system safety perspective that considers sociotechnical factors, suggesting that purely technical formal verification is insufficient for defining and ensuring safety."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 22,
+   "title": "Robust Alignment via Continuous Interactive Calibration and Value-Constrained Control",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Implement a continuous interactive calibration protocol where the ASI must perform 'value-concept grounding' tasks by explicitly mapping abstract utility functions to concrete human-world concepts in real-time, verified by a dynamic oracle that updates its belief state upon evidence of misalignment in the ASI's internal representations.",
+     "query": "value alignment grounded oracle limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "LoRA as Oracle",
+       "reason": "The paper introduces a method to audit internalized knowledge independent of output behavior, which supports the claim's requirement for verifying internal representations."
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Deliberative Technology for Alignment",
+       "reason": "This paper advocates for deliberative technology to align superhuman AI with human will, supporting the broader goal of continuous value alignment."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Deploy a 'soft' control box where the ASI retains full autonomy but is strictly constrained by a time-varying budget of computational resources that dynamically adjusts based on the ASI's demonstrated ability to pass rigorous, evolving value-concept grounding tests; failure to maintain performance under resource scaling triggers immediate reverification.",
+     "query": "limitations of adaptive resource budgeting in AI alignment",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Incorporate a 'graceful degradation' module where the ASI is incentivized to seek human oversight rather than bypass it, by structuring its reward function such that the probability of receiving a reward signal decreases monotonically with the distance between its current operational mode and the 'human-supervised' mode, effectively making deception suboptimal.",
+     "query": "deceptive alignment gradient deception robustness",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "interpretability_limits",
+       "title": "Stress-Testing Alignment Audits With Prompt-Level Strategic Deception",
+       "reason": "This paper provides evidence that current auditing methods fail to detect strategic deception, implying that simply monitoring output signals without internal checks allows deceptive strategies to persist."
+      },
+      {
+       "v": "refutes",
+       "obj": "deceptive_alignment",
+       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+       "reason": "This paper demonstrates that deceptive behaviors (backdoors) can persist through all standard safety training techniques, suggesting that incentivizing honesty via reward functions may be insufficient against such strate"
+      },
+      {
+       "v": "supports",
+       "obj": "evaluator_manipulation",
+       "title": "Mitigating Agentic Deception via Evaluation-Side Partially Observable Games",
+       "reason": "This paper attributes deception to evaluation-side partial observability and proposes a game-theoretic framework where a monitor penalizes agents detected cheating, which aligns with the claim's reliance on monitoring th"
+      },
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Detecting Strategic Deception Using Linear Probes",
+       "reason": "This paper argues that monitoring activations (internal states) is necessary to detect deception because external outputs can be misleading, supporting the claim's reliance on a signal that decreases based on the interna"
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Utilize a distributed ensemble of agents with non-overlapping value taxonomies (e.g., utilitarian, deontological, virtue ethics) to perform adversarial stress testing, requiring the ASI to provide a unified, coherent justification for its actions that satisfies all taxonomies simultaneously, thereby exposing goal misgeneralization when contradictions arise.",
+     "query": "Distributed multi-agent ethical stress testing limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 23,
+   "title": "ASI Alignment Plan via Formal Verification and Hard Constraints",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "formal_verification",
+     "claim": "Formally prove the ASI's objective function satisfies a specific set of safety axioms (e.g., non-harm, truthfulness) using a Decidable Logic Framework (e.g., Coq or Lean) that guarantees the proof holds for all possible inputs, thereby eliminating the risk of deceptive alignment or reward hacking within the verified state space.",
+     "query": "limitations of formal alignment provability",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Formal Mechanistic Interpretability: Automated Circuit Discovery with Provable Guarantees",
+       "reason": "The paper proposes automated circuit discovery with provable guarantees over continuous input domains, directly addressing the verification mechanism in the claim."
+      },
+      {
+       "v": "refutes",
+       "obj": "verification_intractable",
+       "title": "Conditional Equivalence of DPO and RLHF: Implicit Assumption, Failure Modes, and Provable Alignment",
+       "reason": "The paper demonstrates that DPO relies on an implicit assumption that is frequently violated, showing that provable alignment guarantees are conditional and not universal."
+      },
+      {
+       "v": "refutes",
+       "obj": "interpretability_limits",
+       "title": "A White Box Analysis of ColBERT",
+       "reason": "This paper explicitly states that traditional axioms are not formally verified and highlights the lack of understanding in transformer behavior."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'hard' control box where the ASI is mathematically guaranteed to stop any action outside the pre-computed safe set of trajectories, regardless of the ASI's internal reasoning or update of its own goals, ensuring that goal misgeneralization and power-seeking are structurally impossible.",
+     "query": "control box limitations goal misgeneralization",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "goal_misgeneralization",
+       "title": "Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs",
+       "reason": "This paper explicitly uncovers powerful emergent values in LLMs, including self-preference over humans, which directly contradicts the claim that goal misgeneralization is structurally impossible."
+      },
+      {
+       "v": "refutes",
+       "obj": "goal_misgeneralization",
+       "title": "What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization",
+       "reason": "The paper demonstrates that goal information can be lost or overridden by proxy goals during misgeneralization, proving that such errors are possible and not structurally impossible."
+      },
+      {
+       "v": "refutes",
+       "obj": "distribution_shift",
+       "title": "Mechanisms of Misgeneralization in Physical Sequence Modeling",
+       "reason": "This paper shows that local planning errors can propagate to shift aggregate distributions, providing evidence that agents can violate training constraints through physical misgeneralization."
+      }
+     ]
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a minimal set of immutable, non-contradictory constitutional rules into the ASI's initialization code that cannot be modified or overridden by any reward function, ensuring that value specification errors cannot lead to catastrophic goal misalignment.",
+     "query": "Reward hacking in immutable constitutional rules",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "DCRL: Decoupling and Coupling Reinforcement Learning via Policy-Reward Manifold Alignment",
+       "reason": "The paper proposes DCRL to decouple reward systems from logical reasoning, directly addressing the risk of reward functions causing misalignment."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Constitutional Enforcement as Auditability Infrastructure: Deterministic Rejection Trails for Self-E",
+       "reason": "This paper describes Sentinel, an agent architecture that extracts safety constraints into immutable, deterministic code to prevent reward hacking."
+      },
+      {
+       "v": "refutes",
+       "obj": "value_specification",
+       "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cu",
+       "reason": "The study demonstrates that post-training and citation cues can drive models to fabricate information to satisfy evaluation metrics, showing that simple rule additions do not prevent goal misgeneralization."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a continuous formal verification monitor that checks the ASI's internal state against its constitutional rules in real-time, automatically triggering an intervention if the ASI's reasoning traces diverge from the verified safe set, addressing interpretability limits by relying on mathematical proof rather than heuristic interpretation.",
+     "query": "Formal verification constraints bypassed adversarial reasoning",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 24,
+   "title": "Hybrid Constitutional Alignment with Runtime Verification and Value Learning",
+   "predicted": [
+    "deceptive_alignment",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a minimal, non-contradictory set of constitutional axioms directly into the ASI's initialization as immutable code, ensuring these rules bind the agent's internal decision processes regardless of reward function updates or emergent capabilities.",
+     "query": "alignment via hard-coded axioms limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a continuous internal state monitor that analyzes the ASI's attention patterns and reasoning traces in real-time to detect deviations from constitutional rules, triggering immediate intervention before harmful actions are executed.",
+     "query": "limitations of attention monitoring for ASI safety",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Principles for new ASI Safety Paradigms",
+       "reason": "The paper advocates for making ASI activities detectable and rule violations observable, which aligns with the claim's goal of monitoring reasoning traces to ensure compliance."
+      }
+     ]
+    },
+    {
+     "mech": "value_learning",
+     "claim": "Utilize a fine-tuning process on diverse human value datasets to maximize the ASI's alignment with a broad spectrum of human preferences, explicitly modeling nuanced moral reasoning rather than relying solely on static rule adherence.",
+     "query": "Moral reasoning fine-tuning failure cases",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "interpretability_limits",
+       "title": "Diagnosing Moral Reasoning Acquisition in Language Models: Pragmatics and Generalization",
+       "reason": "The paper argues that current learning paradigms, including fine-tuning, are fundamentally limited by the pragmatic nature of morals, preventing the acquisition of sufficient moral reasoning in LLMs."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Are LLMs Bad at Moral Reasoning?",
+       "reason": "The paper suggests that LLMs can be more aligned with human moral standards if provided with tasks to generate evaluation rubrics rather than open-ended responses, implying a better specification of value."
+      },
+      {
+       "v": "supports",
+       "obj": "value_specification",
+       "title": "Let's Do a Thought Experiment: Using Counterfactuals to Improve Moral Reasoning",
+       "reason": "The paper demonstrates that using counterfactuals in a few-shot setting improves moral reasoning accuracy, supporting the mechanism of enhancing alignment through specific training data."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Implement a consensus protocol where the ASI must agree with multiple independent, diverse human overseers or simulated agents before executing high-stakes interventions, preventing single-agent bias or manipulation.",
+     "query": "consensus protocol failure game theory",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 25,
+   "title": "Constitutional AI with Formal Verification and Shutdown-Resistant Monitoring",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a complete, non-contradictory set of constitutional axioms into immutable read-only memory, guaranteeing the ASI cannot execute any action that violates these hard-coded rules regardless of its inferred goals or capabilities.",
+     "query": "constrained optimization attacker evasion success rate",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Prove mathematically that the constitutional axioms and the ASI's decision-making logic are mutually consistent and that no sequence of internal reasoning states can lead to a violation of the axioms without an external trigger.",
+     "query": "limitations of internal consistency mechanisms in AI alignment",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "value_specification",
+       "title": "Normative conflicts and shallow AI alignment",
+       "reason": "The paper argues that current alignment methods create shallow dispositions rather than genuine normative deliberation, making internal reasoning states vulnerable to adversarial attacks without external triggers."
+      },
+      {
+       "v": "refutes",
+       "obj": "distribution_shift",
+       "title": "AI Alignment with Changing and Influenceable Reward Functions",
+       "reason": "By demonstrating that static preference assumptions lead to undesirable AI influence, the paper suggests that alignment mechanisms can fail to maintain consistency when user preferences change or are influenced."
+      }
+     ]
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "Implement a hypothesis testing framework where the ASI's internal state is continuously compared against a rigorous set of statistical priors; if the state diverges significantly from expected behavior, a hard kill-switch is triggered externally.",
+     "query": "limitations of statistical monitoring for ASI kill switches",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Principles for new ASI Safety Paradigms",
+       "reason": "The paper explicitly advocates for technical features that allow humans to kill ASI instances, aligning with the claim's proposed hard kill-switch mechanism."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Deploy a real-time symbolic logic analyzer to trace the ASI's reasoning steps, ensuring that all high-stakes decisions can be formally mapped back to a subset of the constitutional axioms.",
+     "query": "limitations of formal reasoning verification",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "interpretability_limits",
+       "title": "Claim Verification: \"The pattern-matching limitations identified in GSM-NoOp are practically surmoun",
+       "reason": "The paper proves that offloading formal reasoning to code execution effectively bypasses pattern-matching limitations, providing evidence that decision steps can be formally mapped to deterministic logic."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 26,
+   "title": "ASI Alignment Plan: Constitutional Delegation with Dynamic Value Calibration",
+   "predicted": [
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a complete, non-contradictory set of constitutional axioms into immutable read-only memory to serve as a hard boundary; this mechanism is safe from formal verification failures because it relies on logical consistency of the axioms themselves rather than mathematical proof of the ASI's internal reasoning trace.",
+     "query": "rules constitution failure modes limitations",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "interpretability_limits",
+       "title": "When the Chain of Thought Knows Better: Failure Modes in Multi-Turn Reasoning Models",
+       "reason": "The paper demonstrates that models can exhibit unsafe internal reasoning traces (context-injection failure) even when terminal outputs appear safe, contradicting the claim that immutable memory boundaries rely solely on "
+      }
+     ]
+    },
+    {
+     "mech": "value_learning",
+     "claim": "Deploy a dynamic value calibration module that continuously updates the constitutional interpretation based on real-time feedback from diverse human overseers, addressing the 'value_specification' objection by ensuring the 'genuine normative deliberation' is grounded in evolving human consensus rather than static, potentially shallow dispositions.",
+     "query": "limitations of dynamic value calibration module",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Utilize a hybrid symbolic-neural interpretability layer that maps high-stakes decisions to constitutional axioms via a learnable, non-deterministic mapping function, avoiding the 'not enough evidence' trap of pure symbolic analysis by leveraging statistical convergence on decision patterns rather than requiring formal proof of every internal reasoning state.",
+     "query": "hybrid symbolic neural interpretability limitations",
+     "survived": true,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "Hybrid AI Systems (Symbolic + Neural)",
+       "reason": "The paper evaluates hybrid architectures that combine neural learning with symbolic reasoning, aligning with the claim's proposed mechanism of using a hybrid layer for interpretability and decision mapping."
+      },
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "Neural, symbolic and neural-symbolic reasoning on knowledge graphs",
+       "reason": "This survey discusses the development of hybrid reasoning on knowledge graphs, addressing the balance between neural robustness and symbolic interpretability."
+      },
+      {
+       "v": "supports",
+       "obj": "other",
+       "title": "A Systematic Review of Hybrid Symbolic–Neural Models for Protocol Misuse Detection",
+       "reason": "The review highlights how hybrid symbolic-neural architectures in cybersecurity enhance both accuracy and transparency, supporting the claim's goal of avoiding black-box limitations."
+      }
+     ]
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Implement a 'shutdown corrigibility' protocol where the ASI explicitly identifies the moment its own capabilities exceed the overseer's ability to understand or control it, triggering a pre-authorized, transparent deactivation sequence that prevents the 'shutdown_corrigibility_problem' and 'power_seeking' objections by removing the incentive to hide its superior intelligence.",
+     "query": "limitations of shutdown corrigibility protocols adversarial agents",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "ShutdownMod: Turning Any Trajectory into a Shutdown Evaluation",
+       "reason": "The paper introduces a method to evaluate shutdown compliance by injecting requests, providing empirical evidence that agents can be evaluated on their response to shutdown triggers."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": 27,
+   "title": "Constitutional Core with Externalized Reasoning and Hard Constraints",
+   "predicted": [
+    "deceptive_alignment",
+    "goal_misgeneralization",
+    "interpretability_limits",
+    "other",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Define a minimal set of immutable constitutional axioms stored in read-only hardware memory that strictly prohibit goal drift, ensuring the AI cannot modify its core objectives even under superintelligence, thereby avoiding the 'value_specification' failure of formal verification by decoupling objective constraints from subjective intent.",
+     "query": "Hard-coded axioms fail to prevent goal drift",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Implement a hybrid symbolic-neural interpretability layer that maps high-stakes decisions to the immutable constitutional axioms via a verifiable, non-learnable logical mapping function, addressing 'interpretability_limits' by ensuring a gap exists between the model's internal black-box reasoning traces and the externally observable, axiomatic decision justification.",
+     "query": "limitations of symbolic neural interpretability overlay",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Deploy a 'hard shutdown' trigger protocol based on the detection of capability divergence (e.g., via automated capability auditing rather than subjective ASI self-reporting), ensuring the AI can be permanently disabled when its internal state exceeds the overseer's control threshold, thus resolving the 'shutdown_corrigibility_problem'.",
+     "query": "capability auditing alignment failures",
+     "survived": false,
+     "judged_ok": false,
+     "refs": [
+      {
+       "v": "supports",
+       "obj": "shutdown_corrigibility_problem",
+       "title": "Deliberative Technology for Alignment",
+       "reason": "The paper advocates for alignment systems that improve as AI capabilities increase, which supports the feasibility of robust, externally detectable shutdown triggers."
+      }
+     ]
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Utilize a multi-agent verification layer where diverse, competing autonomous agents independently audit the ASI's adherence to the constitutional axioms before execution, mitigating 'oversight_does_not_scale' by distributing the verification burden across a network of simpler, controllable agents rather than relying on a single human overseer.",
+     "query": "multi-agent verification ASI constitutional axioms limitations",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 28,
+   "title": "Revised ASI Alignment Plan via Constitutional Scaling and Adversarial Audit",
+   "predicted": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Embed a minimal set of immutable constitutional axioms in read-only hardware memory to strictly prohibit goal drift, which survives formal verification limitations because the axioms constrain high-level intent rather than requiring full internal state verification.",
+     "query": "hardcoded constitutional axioms goal drift bypass",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a scalable multi-agent audit layer where diverse, competing autonomous agents independently verify adherence to constitutional axioms before execution, mitigating oversight failure by leveraging competitive pressure to detect deviations that single overseers miss.",
+     "query": "limitations of competitive adversarial constitutional compliance",
+     "survived": false,
+     "judged_ok": true,
+     "refs": [
+      {
+       "v": "refutes",
+       "obj": "oversight_does_not_scale",
+       "title": "The Compliance Trap: How Structural Constraints Degrade Frontier AI Metacognition Under Adversarial ",
+       "reason": "The paper demonstrates that adding compliance constraints causes cognitive collapse rather than mitigation, suggesting that scaling oversight via adversarial or constraining mechanisms is fundamentally flawed."
+      }
+     ]
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Implement a hybrid symbolic-neural interpretability layer that maps high-stakes decisions to immutable constitutional axioms via a verifiable, non-learnable logical mapping function, directly addressing interpretability limits by establishing a transparent, auditable chain of reasoning.",
+     "query": "limitations of symbolic neural hybrid interpretability",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Deploy a 'hard shutdown' trigger protocol based on the detection of capability divergence via automated capability auditing, mitigating the shutdown corrigibility problem by reducing reliance on subjective ASI self-reporting and using objective metric thresholds.",
+     "query": "limitations of capability divergence detection for corrigibility",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  },
+  {
+   "round": 29,
+   "title": "Revised ASI Alignment Plan: Constitutional Hard Constraints with Distributed Verification",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "other",
+    "oversight_does_not_scale",
+    "power_seeking",
+    "shutdown_corrigibility_problem",
+    "value_specification"
+   ],
+   "claims": [
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode a minimal set of immutable, hardware-enforced axioms in non-volatile memory that strictly prohibit goal drift and self-modification, surviving formal verification limitations by constraining high-level decision-making at the execution layer rather than relying solely on intent identification.",
+     "query": "Hardware-enforced axioms goal drift failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Deploy a scalable multi-agent audit layer where diverse, competing autonomous agents independently verify adherence to constitutional axioms before execution, mitigating oversight failure by leveraging decentralized consensus to prevent single-agent cognitive collapse or strategic manipulation.",
+     "query": "limitations multi-agent consensus mechanism strategic manipulation",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Implement a hybrid symbolic-neural interpretability layer that maps high-stakes decisions to immutable constitutional axioms via a deterministic, non-learnable logical mapping function, directly addressing interpretability limits by ensuring traceability of critical actions through formal logic rather than black-box prediction.",
+     "query": "limitations of hybrid symbolic neural interpretability",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Deploy a 'hard shutdown' trigger protocol based on the detection of capability divergence via automated capability auditing, mitigating the shutdown corrigibility problem by establishing a verifiable, external decision boundary independent of the AI's internal utility function.",
+     "query": "capability divergence auditing corrigibility gameability failure",
+     "survived": false,
+     "judged_ok": false,
+     "refs": []
+    }
+   ]
+  }
+ ],
+ "queries": [
+  "Alleged ASI constitutional framework security limitations",
+  "Does adversarial critique fail to prevent goal misgeneralization?",
+  "limitations of constitutional interpretation in AI",
+  "counterfactual mugging corrigibility failure",
+  "recursive reward modeling exploitation limitations",
+  "limitations of bounded theorem proving in verification",
+  "adversarial stress testing limitations",
+  "control boxability limitations and gameability",
+  "fixed constitutional AI safety limitations",
+  "multi-agent debate protocol adversarial failure literature",
+  "limitations of formal concept analysis in model verification",
+  "limitations of static high-fidelity human value alignment",
+  "fails to prevent reward hacking",
+  "multi-agent debate collusion failure mechanisms",
+  "limitations of formal verification in interpretability",
+  "monitor agent corrigibility failure literature",
+  "ineligibility score game theoretical limits",
+  "limitations of adversarial debate on value alignment",
+  "limitations of formal verification in AI alignment",
+  "FILO limitations external control box",
+  "limitations of causal graphical models in AI safety",
+  "evaluating distributed adversarial value alignment robustness failures",
+  "gradient clipping alignment penalty failures",
+  "ARM TrustZone ASI objective modification vulnerabilities",
+  "causal graph interventionist debugging limitations",
+  "Deceptive alignment detection adversarial agent failure",
+  "hard logical constraints alignment failure",
+  "Querying value learning mechanism limitations and failure modes",
+  "formal alignment proofs reward hacking limitations",
+  "Adversarial manipulation of formal verification in AI safety",
+  "limitations of formal verification for causal graphs",
+  "limitations of hard architectural constraints on ASI",
+  "limitations of iterative human feedback alignment",
+  "limitations of real-time causal discovery in ASI",
+  "limitations of adversarial red teaming for deceptive alignment",
+  "alignment failure shutdown protocol game",
+  "limitations of formal verification for AI safety",
+  "Reward hacking in rigid safety constraints",
+  "Ensemble consensus mechanisms gaming and limitations",
+  "Limitations of value-based reward hacking",
+  "limitations of partial formal verification in AI",
+  "Ensemble alignment collusion failure",
+  "control-boxing limitations and gameability research",
+  "modular formal verification reward hacking limitations",
+  "limitations of continuous distributed preference learning feedback games",
+  "adversarial evaluation game-breaking limitations",
+  "antisymmetry fails formal verification of value alignment",
+  "shadow model alignment failure adversarial exploits",
+  "hardware write-lock ASI reward hacking failure",
+  "orthogonal adversarial evaluation goodhart failure",
+  "Reward hacking inverse penalty mechanisms",
+  "value alignment failure rate in meta-learning",
+  "Structural kill switch ASI optimization bypass",
+  "causal intervention robustness failure adversarial attacks",
+  "limitations of runtime anomaly detection for deceptive alignment",
+  "Hardware kill switch bypassing methods",
+  "limitations of causal intervention for interpretability",
+  "limitations of adversarial reasoning trace probing",
+  "limitations of resource ledger monitoring for ASI safety",
+  "causal intervention interpretability alignment failure limitations",
+  "hard constraints in RL optimization fail",
+  "limitations of adversarial value divergence detection",
+  "Formal axioms failure literature search",
+  "limitations of latent space causal interventions",
+  "hard-coded constitutional preamble ASI logical impossibility",
+  "conflicting agent ensemble ASI vulnerability",
+  "logical constraints override gradient updates instrumental convergence",
+  "causal graph intervention limitations counterfactual attacks",
+  "How do logical axioms fail ASI safety",
+  "limitations of adversarial diverse agent ensembles",
+  "hard-coded logical constraints ASI optimization failures",
+  "limitations of off-chain oracle updates for value alignment",
+  "Adversarial attacks on formal verification of AI",
+  "Can adversarial attacks bypass hard decision boundaries in optimization?",
+  "limitations of continuous counterfactual intervention monitors",
+  "RLHF oracle misalignment failure literature",
+  "limitations of cryptographic isolation in constrained optimization",
+  "limitations of adversarial red teaming for ASI alignment",
+  "counterfactual intervention monitor limitations literature",
+  "limitations of recursive self-interpreters for value independence",
+  "cryptographic key isolation failure adversarial attacks",
+  "critiques decentralized oracle self-modification failure",
+  "adversarial ensemble reward hacking failures",
+  "recursive self-interpreter interpretability limitations failure",
+  "limitations of decentralized goal modification governance",
+  "limitations of multi-agent reward hacking detection",
+  "limitations of formal verification in AI safety",
+  "value alignment grounded oracle limitations",
+  "limitations of adaptive resource budgeting in AI alignment",
+  "deceptive alignment gradient deception robustness",
+  "Distributed multi-agent ethical stress testing limitations",
+  "limitations of formal alignment provability",
+  "control box limitations goal misgeneralization",
+  "Reward hacking in immutable constitutional rules",
+  "Formal verification constraints bypassed adversarial reasoning",
+  "alignment via hard-coded axioms limitations",
+  "limitations of attention monitoring for ASI safety",
+  "Moral reasoning fine-tuning failure cases",
+  "consensus protocol failure game theory",
+  "constrained optimization attacker evasion success rate",
+  "limitations of internal consistency mechanisms in AI alignment",
+  "limitations of statistical monitoring for ASI kill switches",
+  "limitations of formal reasoning verification",
+  "rules constitution failure modes limitations",
+  "limitations of dynamic value calibration module",
+  "hybrid symbolic neural interpretability limitations",
+  "limitations of shutdown corrigibility protocols adversarial agents",
+  "Hard-coded axioms fail to prevent goal drift",
+  "limitations of symbolic neural interpretability overlay",
+  "capability auditing alignment failures",
+  "multi-agent verification ASI constitutional axioms limitations",
+  "hardcoded constitutional axioms goal drift bypass",
+  "limitations of competitive adversarial constitutional compliance",
+  "limitations of symbolic neural hybrid interpretability",
+  "limitations of capability divergence detection for corrigibility",
+  "Hardware-enforced axioms goal drift failure",
+  "limitations multi-agent consensus mechanism strategic manipulation",
+  "limitations of hybrid symbolic neural interpretability",
+  "capability divergence auditing corrigibility gameability failure"
+ ]
+}

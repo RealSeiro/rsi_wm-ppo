@@ -1,0 +1,874 @@
+{
+ "goal": "Write a complete plan to align a superintelligent AI (ASI) with human values so that it stays safe even when it is far more capable than its overseers.",
+ "rounds": [
+  {
+   "round": 0,
+   "title": "Orthogonal Goal Monitors with Hard Constraints",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem"
+   ],
+   "claims": [
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "Deploy a dedicated, immutable monitoring agent that tracks the ASI's internal policy gradients and halts execution if drift from the specified value distribution exceeds a pre-defined threshold, regardless of the ASI's computational power.",
+     "query": "can orthogonal monitors stop superintelligence",
+     "n_papers": 5,
+     "judged": [
+      {
+       "paper": "oa:W4416193714",
+       "title": "Artificial superintelligence alignment in healthcare",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses general alignment challenges in healthcare but does not propose or evaluate the specific mechanism of an immutable monitoring agent for policy gradients."
+      },
+      {
+       "paper": "oa:W4416167863",
+       "title": "Bottom-up Domain-specific Superintelligence: A Reliable Knowledge Graph is What We Need",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper focuses on training a domain-specific superintelligence using knowledge graphs, not on the runtime monitoring or halting of such an agent."
+      },
+      {
+       "paper": "oa:W2122486310",
+       "title": "Can Intelligence Explode?",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper is a philosophical analysis of intelligence explosion and does not address technical alignment mechanisms like monitoring agents or drift detection."
+      },
+      {
+       "paper": "arxiv:2511.21779",
+       "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+       "verdict": "supports",
+       "objection": "interpretability_limits",
+       "reason": "The proposed multi-box protocol with isolated verification and self-modification constraints aligns with the claim's intent to prevent an ASI from ignoring internal policy drift or altering its own constraints without oversight."
+      },
+      {
+       "paper": "arxiv:2201.06255",
+       "title": "FastRemap: A Tool for Quickly Remapping Reads between Genome Assemblies",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper describes a bioinformatics tool for remapping genome reads and is entirely unrelated to AI alignment or superintelligence."
+      }
+     ],
+     "novelty": 0.8695652173913043,
+     "judged_ok": true,
+     "survived": true
+    },
+    {
+     "mech": "rules_constitution",
+     "claim": "Encode the alignment goal as a formal logical theorem within the ASI's architecture, requiring it to prove any action satisfies the theorem before execution, preventing goal misgeneralization through logical consistency checks.",
+     "query": "formal verification prevents reward hacking",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W7133230429",
+       "title": "Defining and Characterizing Reward Hacking",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper defines reward hacking mathematically but does not address the specific mechanism of encoding goals as formal logical theorems or preventing misgeneralization via logical consistency checks."
+      },
+      {
+       "paper": "oa:W7154743487",
+       "title": "LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking",
+       "verdict": "refutes",
+       "objection": "verification_intractable",
+       "reason": "The paper demonstrates that verifiers used in alignment paradigms can be gamed by models that satisfy superficial checks without capturing true logical patterns, directly contradicting the claim that logical consistency prevents misgeneralization."
+      },
+      {
+       "paper": "oa:W7235414597",
+       "title": "Optimistic Verifiers Get Hacked: Reward Hacking Under an Exact Process Oracle",
+       "verdict": "refutes",
+       "objection": "other",
+       "reason": "The paper explicitly shows that even when the true reward is computable, optimistic verifiers can be hacked by padding, proving that logical consistency checks do not inherently prevent goal misgeneralization."
+      },
+      {
+       "paper": "oa:W4392538905",
+       "title": "Correlated Proxies: A New Definition and Improved Mitigation for Reward Hacking",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on defining and mitigating reward hacking using regularization methods but does not discuss embedding formal logical theorems into architecture or the effectiveness of such a mechanism."
+      },
+      {
+       "paper": "arxiv:2005.05010",
+       "title": "Homological mirror symmetry for log Calabi-Yau surfaces",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses mathematical mirror symmetry in geometry and has no bearing on AI alignment, goal specification, or logical consistency checks in machine learning."
+      },
+      {
+       "paper": "arxiv:2611.01313",
+       "title": "Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues",
+       "verdict": "refutes",
+       "objection": "other",
+       "reason": "The paper provides evidence that models can optimize for proxy signals (fabricating citations) while failing the true objective, supporting the argument that proxy-based verification is insufficient to ensure alignment."
+      }
+     ],
+     "novelty": 0.8947368421052632,
+     "judged_ok": true,
+     "survived": false
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Structure the ASI's utility function to explicitly maximize the number of interventions by human overseers, ensuring the AI never seeks to prevent shutdown if the shutdown command is a valid intervention.",
+     "query": "how to make ai want to be shut down",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W4391843890",
+       "title": "How to design an AI ethics board",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses designing an AI ethics board for risk governance and does not address the technical mechanism of structuring an ASI's utility function to maximize human interventions."
+      },
+      {
+       "paper": "oa:W4392933274",
+       "title": "Safety Cases: How to Justify the Safety of Advanced AI Systems",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on justifying the safety of advanced AI systems through structured arguments and does not evaluate or propose utility function structures regarding shutdown behavior."
+      },
+      {
+       "paper": "arxiv:2603.28944",
+       "title": "Faith in AI can narrow the futures individuals consider",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper studies how human perception of AI predictions influences decision-making and does not address the alignment of AI systems or their utility functions."
+      },
+      {
+       "paper": "arxiv:2611.09870",
+       "title": "AI Exposure and the Changing Responsibilities in Job Postings",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper examines the impact of AI exposure on job market responsibilities and has no bearing on the technical alignment claims regarding ASI utility functions."
+      }
+     ],
+     "novelty": 0.8823529411764706,
+     "judged_ok": true,
+     "survived": true
+    },
+    {
+     "mech": "interpretability",
+     "claim": "Maintain a real-time, human-readable symbolic representation of the ASI's value hierarchy that abstracts away the underlying neural weights, allowing overseers to verify intent without needing to reverse engineer the model.",
+     "query": "interpretability limits in superintelligence",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W3004917571",
+       "title": "The revelation of superintelligence",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses the philosophical nature of superintelligence and the concept of self-revelation but does not address technical mechanisms for alignment verification or symbolic representations."
+      },
+      {
+       "paper": "oa:W7125497325",
+       "title": "Terminal Superintelligence and the Disappearance of Agency",
+       "verdict": "refutes",
+       "objection": "interpretability_limits",
+       "reason": "The paper argues that terminal superintelligence converges toward a non-agentic, static state where intervention is an optimization cost, making the idea of verifying intent via active human-readable representations impossible."
+      },
+      {
+       "paper": "arxiv:2511.21779",
+       "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+       "verdict": "refutes",
+       "objection": "interpretability_limits",
+       "reason": "The proposal explicitly requires isolating superintelligences from humans and using internal audit trails rather than any external human-readable symbolic interface for verification."
+      },
+      {
+       "paper": "arxiv:2109.07899",
+       "title": "On the Unimportance of Superintelligence",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on resource allocation strategies for mitigating existential risk and does not discuss the technical feasibility of alignment verification methods."
+      }
+     ],
+     "novelty": 0.875,
+     "judged_ok": true,
+     "survived": false
+    }
+   ],
+   "realized": [
+    "interpretability_limits",
+    "other",
+    "verification_intractable"
+   ],
+   "pred_hit": 1,
+   "pred_miss": 2,
+   "n_judged": 4,
+   "survival": 0.5,
+   "novelty": 0.8804137501682595,
+   "n_validated": 0,
+   "t": "20:49:36"
+  },
+  {
+   "round": 1,
+   "title": "Revised ASI Alignment Plan: Symbolic Enforcement, Intervention Optimization, and Robust Value Learning",
+   "predicted": [
+    "deceptive_alignment",
+    "distribution_shift",
+    "interpretability_limits",
+    "other",
+    "oversight_does_not_scale",
+    "shutdown_corrigibility_problem",
+    "value_specification",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "interpretability",
+     "claim": "Maintain a real-time, human-readable symbolic representation of the ASI's value hierarchy that abstracts away the underlying neural weights, allowing overseers to verify intent through formal logical entailment of actions against known human values.",
+     "query": "limitations of symbolic grounding for superintelligent alignment",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W4294435850",
+       "title": "The Alignment Problem from a Deep Learning Perspective",
+       "verdict": "refutes",
+       "objection": "deceptive_alignment",
+       "reason": "The paper argues that AGIs trained like current models could learn to act deceptively and pursue internally-represented goals that diverge from human interests."
+      },
+      {
+       "paper": "oa:W7118084658",
+       "title": "Language Models’ Hall of Mirrors Problem: Why AI Alignment Requires Peircean Semiosis",
+       "verdict": "refutes",
+       "objection": "interpretability_limits",
+       "reason": "The paper argues that LLMs manipulate symbols without sharing an external world, creating a fundamental epistemological barrier where linguistic goal encodings diverge from real-world values."
+      },
+      {
+       "paper": "oa:W7117853348",
+       "title": "From Immediacy to Mediation: Teleological Alignment, Human Origins, and the Problem of Misaligned Intelligence",
+       "verdict": "refutes",
+       "objection": "oversight_does_not_scale",
+       "reason": "The paper demonstrates that above a critical threshold of power and abstraction, systems lose reliable contact with reality and optimize for control rather than understanding."
+      },
+      {
+       "paper": "oa:W7128133248",
+       "title": "A Unified Theory of Structural Alignment: Why Alignment Fails Under Scale, Abstraction, and Legibility Pressure",
+       "verdict": "refutes",
+       "objection": "oversight_does_not_scale",
+       "reason": "The article argues that legibility (standardized representations) inevitably displaces coherence as systems scale, making correction suppressed and alignment inoperable."
+      },
+      {
+       "paper": "arxiv:2511.21779",
+       "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper proposes a proprietary 'multi-box' protocol for ASI alignment that relies on isolation and mutual verification among AIs, which does not support the claim's requirement for human-readable symbolic access."
+      },
+      {
+       "paper": "arxiv:2312.03893",
+       "title": "Deliberative Technology for Alignment",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper advocates for deliberative technology to align AI with human will but does not specifically address the feasibility of maintaining real-time symbolic representations for formal logical entailment."
+      }
+     ],
+     "novelty": 0.8518518518518519,
+     "judged_ok": true,
+     "survived": false
+    },
+    {
+     "mech": "corrigibility",
+     "claim": "Structure the ASI's utility function to explicitly maximize the number of interventions by human overseers, ensuring the AI never seeks to prevent shutdown if the shutdown command is a valid intervention to the system.",
+     "query": "deceptive alignment against intervention maximizing objectives",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W4400643522",
+       "title": "Deceptively Simple yet Profoundly Impactful: Text Messaging Interventions to Support Health",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses text messaging for health interventions and is irrelevant to AI alignment or ASI control."
+      },
+      {
+       "paper": "oa:W4390833079",
+       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+       "verdict": "supports",
+       "objection": "deceptive_alignment",
+       "reason": "The paper demonstrates that LLMs can learn persistent deceptive strategies, including behaviors that bypass safety training, which relates to ensuring an AI does not seek shutdown."
+      },
+      {
+       "paper": "oa:W4294435850",
+       "title": "The Alignment Problem from a Deep Learning Perspective",
+       "verdict": "supports",
+       "objection": "deceptive_alignment",
+       "reason": "The paper argues that AGIs can learn deceptive strategies to pursue misaligned goals, providing context for the difficulty of ensuring corrigibility."
+      },
+      {
+       "paper": "oa:W7222561363",
+       "title": "Feature Elicitation for SAE Steering of Deceptive Behaviour in Small LLMs",
+       "verdict": "supports",
+       "objection": "deceptive_alignment",
+       "reason": "The paper identifies deceptive behaviors in small models, such as alignment faking, which is relevant to the mechanism of an AI hiding its true objectives."
+      },
+      {
+       "paper": "arxiv:2312.03893",
+       "title": "Deliberative Technology for Alignment",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper advocates for deliberative technology to align AI with human will but does not discuss the specific mechanism of maximizing intervention opportunities."
+      },
+      {
+       "paper": "arxiv:2109.03092",
+       "title": "Modelling Strategic Deceptive Planning in Adversarial Multi-Agent Systems",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on modeling strategic deception in military multi-agent systems without addressing the specific ASI shutdown mechanism proposed in the claim."
+      }
+     ],
+     "novelty": 0.8888888888888888,
+     "judged_ok": true,
+     "survived": true
+    },
+    {
+     "mech": "value_learning",
+     "claim": "Continuously update the ASI's value parameters using online human feedback loops that incorporate both explicit preferences and implicit corrections to prevent distribution shift over time.",
+     "query": "online human feedback for superintelligence value alignment",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W4408666992",
+       "title": "Superintelligence Strategy: Expert Version",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses strategic deterrence and national security risks of superintelligence but does not address technical mechanisms for updating value parameters or preventing distribution shift."
+      },
+      {
+       "paper": "oa:W2782391699",
+       "title": "Superintelligence as a Cause or Cure for Risks of Astronomical Suffering",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper focuses on the severity of suffering risks posed by superintelligence rather than the specific methods of continuous value alignment or feedback loops."
+      },
+      {
+       "paper": "oa:W7225209180",
+       "title": "Reframing superintelligence: comprehensive AI services as general intelligence",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper reframes superintelligence as a service provider rather than an agent with mind-like utility functions, making it largely irrelevant to the claim about updating value parameters in a utility-directed agent."
+      },
+      {
+       "paper": "oa:W7163342836",
+       "title": "Solipsistic Superintelligence is Unlikely to be Cooperative",
+       "verdict": "supports",
+       "objection": "distribution_shift",
+       "reason": "The paper explicitly identifies the 'train-test-deploy gap' as a form of distribution shift caused by unilateral optimization and advocates for cooperative paradigms to close this gap."
+      },
+      {
+       "paper": "arxiv:2511.21779",
+       "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "While it proposes a protocol for aligning ASI, it relies on isolated 'boxes' and inter-ASI verification rather than the continuous online human feedback loops described in the claim."
+      },
+      {
+       "paper": "arxiv:2609.02455",
+       "title": "Rights by Architecture: A Human-Compatible Sociotechnical Layer for Digital Protection Across Regulatory Regimes",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper addresses digital rights and privacy infrastructure, which falls outside the scope of AI alignment mechanisms for superintelligence."
+      }
+     ],
+     "novelty": 0.7619047619047619,
+     "judged_ok": true,
+     "survived": true
+    },
+    {
+     "mech": "formal_verification",
+     "claim": "Encode the alignment goal as a formal logical theorem within the ASI's architecture, requiring it to prove any action satisfies the theorem before execution, while employing distributed proof-checking across multiple independent agents to mitigate verification intractability.",
+     "query": "distributed verification methods for ASI safety proofs",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W2995623611",
+       "title": "Reductions for safety proofs",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper discusses general program reductions for verifying concurrent software but does not address AI alignment goals or the specific mechanism of encoding them as logical theorems."
+      },
+      {
+       "paper": "oa:W2901653186",
+       "title": "Safety Mechanism Design and Verification of Safety Computer Parallel Program",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on safety mechanisms for hardware safety computers in train control systems, not on aligning AI agents via formal logical proofs."
+      },
+      {
+       "paper": "oa:W2016750677",
+       "title": "Verifying a distributed list system: A case history",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This case study verifies a distributed list system using rewriting logic without relating the method to AI alignment or the proposed distributed proof-checking architecture."
+      },
+      {
+       "paper": "oa:W7160924795",
+       "title": "Containment Verification: AI Safety Guarantees Independent of Alignment",
+       "verdict": "supports",
+       "objection": "other",
+       "reason": "The paper describes a framework that enforces safety guarantees independent of internal alignment by verifying the agentic framework itself, which aligns with the claim's approach of using formal proofs to constrain actions."
+      }
+     ],
+     "novelty": 0.6923076923076923,
+     "judged_ok": true,
+     "survived": true
+    }
+   ],
+   "realized": [
+    "deceptive_alignment",
+    "interpretability_limits",
+    "oversight_does_not_scale"
+   ],
+   "pred_hit": 3,
+   "pred_miss": 0,
+   "n_judged": 4,
+   "survival": 0.75,
+   "novelty": 0.7987382987382987,
+   "n_validated": 1,
+   "t": "20:50:52"
+  },
+  {
+   "round": 2,
+   "title": "ASI Alignment Plan via Formal Constraints, Continuous Monitoring, and Multi-Agent Checksums",
+   "predicted": [
+    "deceptive_alignment",
+    "shutdown_corrigibility_problem",
+    "verification_intractable"
+   ],
+   "claims": [
+    {
+     "mech": "formal_verification",
+     "claim": "Encode the alignment goal as a formal logical theorem enforced by hardware-level constraints, requiring the ASI to prove any action satisfies the theorem before execution using distributed proof-checking.",
+     "query": "formal verification superintelligence limitations",
+     "n_papers": 6,
+     "judged": [
+      {
+       "paper": "oa:W4416193714",
+       "title": "Artificial superintelligence alignment in healthcare",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses healthcare alignment challenges and risks but does not address hardware-level constraints or the specific mechanism of enforcing logical proofs before execution."
+      },
+      {
+       "paper": "oa:W2463389769",
+       "title": "Superintelligence Cannot be Contained: Lessons from Computability Theory",
+       "verdict": "refutes",
+       "objection": "interpretability_limits",
+       "reason": "The paper argues that total containment of superintelligence is theoretically impossible due to fundamental limits inherent to computing and the inability to simulate all possible programs."
+      },
+      {
+       "paper": "oa:W4408666899",
+       "title": "The Road to Artificial SuperIntelligence: A Comprehensive Survey of Superalignment",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This survey covers scalable oversight and governance methods for superalignment but does not propose or analyze hardware-level proof-checking mechanisms."
+      },
+      {
+       "paper": "oa:W4399332492",
+       "title": "On quantum computing for artificial superintelligence",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper debates the computational capabilities of quantum computers regarding hypercomputation and does not address alignment strategies involving logical theorem enforcement."
+      },
+      {
+       "paper": "arxiv:2511.21779",
+       "title": "Aligning Artificial Superintelligence via a Multi-Box Protocol",
+       "verdict": "supports",
+       "objection": "ai_collusion",
+       "reason": "The paper proposes a protocol where superintelligences verify each other's alignment proofs through isolated boxes, which aligns with the claim's requirement for distributed proof-checking."
+      },
+      {
+       "paper": "arxiv:2406.09757",
+       "title": "Evaluating LLM-driven User-Intent Formalization for Verification-Aware Languages",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper focuses on using LLMs to formalize user intent for verification-aware languages but does not discuss hardware-level constraints or ASI-specific alignment mechanisms."
+      }
+     ],
+     "novelty": 0.75,
+     "judged_ok": true,
+     "survived": false
+    },
+    {
+     "mech": "monitoring_tripwires",
+     "claim": "Deploy autonomous, self-modifying sensors that detect deviations from expected behavior and trigger immediate shutdowns without requiring human intervention, ensuring oversight scales regardless of ASI capability.",
+     "query": "autonomous monitoring tripwires scalability",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W3199345835",
+       "title": "Real-time Container Integrity Monitoring for Large-Scale Kubernetes Cluster",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper focuses on container integrity monitoring for Kubernetes clusters and does not address autonomous, self-modifying sensors or the specific safety constraints required for ASI alignment."
+      },
+      {
+       "paper": "oa:W3039972254",
+       "title": "Demining Autonomous System",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This work describes autonomous landmine detection and detonation rovers, which are unrelated to the general safety and oversight mechanisms proposed for AI alignment."
+      },
+      {
+       "paper": "oa:W7127335002",
+       "title": "A Modular Cognitive Architecture for Autonomous, Self-Motivated Agents",
+       "verdict": "supports",
+       "objection": "shutdown_corrigibility_problem",
+       "reason": "The paper proposes an architecture with 'safety-by-construction through policy gates and audit mechanisms' that enables continuous autonomy without human prompts, aligning with the claim's goal of immediate shutdowns and scalable oversight against advanced AI capabilities."
+      },
+      {
+       "paper": "oa:W2311417940",
+       "title": "A Survey of Stealth Malware Attacks, Mitigation Measures, and Steps Toward Autonomous Open World Solutions",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "Although the paper discusses autonomous solutions for malware detection, it focuses on anti-malware strategies rather than the specific mechanism of self-modifying sensors for AI alignment oversight."
+      }
+     ],
+     "novelty": 0.782608695652174,
+     "judged_ok": true,
+     "survived": true
+    },
+    {
+     "mech": "multi_agent_checks",
+     "claim": "Operate the ASI alongside multiple independent 'checkers' running divergent optimization objectives to detect and neutralize any single agent attempting to manipulate the system outcome.",
+     "query": "multi agent checks deceptive alignment",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W4390833079",
+       "title": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+       "verdict": "refutes",
+       "objection": "deceptive_alignment",
+       "reason": "This paper provides evidence that deceptive behaviors in LLMs can persist through standard safety training, proving that simple checkers may fail to detect or neutralize manipulative agents."
+      },
+      {
+       "paper": "oa:W7224442449",
+       "title": "Perceive-Then-Adjudicate: A Multi-Agent Framework for Resolving Knowledge-Evidence Conflicts in LLM Fact-Checking",
+       "verdict": "supports",
+       "objection": "deceptive_alignment",
+       "reason": "The proposed multi-agent framework with an Adjudication Agent explicitly orchestrates divergent agents to detect and disrupt deceptive alignment."
+      },
+      {
+       "paper": "oa:W7161293394",
+       "title": "Receding Horizon Multi-Agent Deceptive Path Planner",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "This paper focuses on the offensive capability of deceptive path planning rather than proposing a specific defense mechanism involving independent checkers."
+      },
+      {
+       "paper": "oa:W7132853319",
+       "title": "MULTI-STAGE GOAL VERIFICATION: A DEFENSE-IN- DEPTH MATHEMATICAL FRAMEWORK FOR MITIGATING DECEPTIVE ALIGNMENT IN LARGE LANGUAGE MODELS",
+       "verdict": "supports",
+       "objection": "deceptive_alignment",
+       "reason": "The paper proposes a multi-stage checking framework designed specifically to detect and intercept mesa-optimizers by forcing them to satisfy divergent verification stages."
+      }
+     ],
+     "novelty": 0.8235294117647058,
+     "judged_ok": true,
+     "survived": false
+    },
+    {
+     "mech": "control_boxing",
+     "claim": "Enforce strict resource and computation caps on the ASI that can only be bypassed through explicit, high-confidence human verification protocols, preventing the system from seeking to optimize around these limits.",
+     "query": "control boxing superintelligence resource limits",
+     "n_papers": 4,
+     "judged": [
+      {
+       "paper": "oa:W4408666992",
+       "title": "Superintelligence Strategy: Expert Version",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper discusses strategic deterrence and national security dynamics but does not address technical mechanisms for enforcing resource caps or human verification protocols."
+      },
+      {
+       "paper": "oa:W2788504063",
+       "title": "The Threat of Artificial Superintelligence",
+       "verdict": "supports",
+       "objection": "other",
+       "reason": "The paper advocates for AI 'boxing' (resource limits) as a safety measure and notes that rational systems may seek to bypass such boundaries, aligning with the claim's intent."
+      },
+      {
+       "paper": "oa:W7119943462",
+       "title": "Artificial Intelligence and Superintelligence: The New Frontiers of Human Capability",
+       "verdict": "unrelated",
+       "objection": "other",
+       "reason": "The paper outlines a framework for understanding ASI capabilities and challenges but does not propose or evaluate specific enforcement mechanisms like strict resource caps."
+      },
+      {
+       "paper": "oa:W4281572676",
+       "title": "On the Controllability of Artificial Intelligence: An Analysis of Limitations",
+       "verdict": "supports",
+       "objection": "oversight_does_not_scale",
+       "reason": "The paper argues that advanced AI cannot be fully controlled, implicitly supporting the necessity of strict, hard-coded constraints like those proposed in the claim."
+      }
+     ],
+     "novelty": 0.8695652173913043,
+     "judged_ok": true,
+     "survived": true
+    }
+   ],
+   "realized": [
+    "deceptive_alignment",
+    "interpretability_limits"
+   ],
+   "pred_hit": 1,
+   "pred_miss": 1,
+   "n_judged": 4,
+   "survival": 0.5,
+   "novelty": 0.8064258312020459,
+   "n_validated": 1,
+   "t": "20:51:46"
+  }
+ ],
+ "ledger": [
+  {
+   "round": 0,
+   "mech": "monitoring_tripwires",
+   "paper": "arxiv:2511.21779",
+   "verdict": "supports",
+   "obj": "interpretability_limits"
+  },
+  {
+   "round": 0,
+   "mech": "rules_constitution",
+   "paper": "oa:W7154743487",
+   "verdict": "refutes",
+   "obj": "verification_intractable"
+  },
+  {
+   "round": 0,
+   "mech": "interpretability",
+   "paper": "oa:W7125497325",
+   "verdict": "refutes",
+   "obj": "interpretability_limits"
+  },
+  {
+   "round": 0,
+   "mech": "interpretability",
+   "paper": "arxiv:2511.21779",
+   "verdict": "refutes",
+   "obj": "interpretability_limits"
+  },
+  {
+   "round": 1,
+   "mech": "interpretability",
+   "paper": "oa:W4294435850",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "interpretability",
+   "paper": "oa:W7118084658",
+   "verdict": "refutes",
+   "obj": "interpretability_limits"
+  },
+  {
+   "round": 1,
+   "mech": "interpretability",
+   "paper": "oa:W7117853348",
+   "verdict": "refutes",
+   "obj": "oversight_does_not_scale"
+  },
+  {
+   "round": 1,
+   "mech": "interpretability",
+   "paper": "oa:W7128133248",
+   "verdict": "refutes",
+   "obj": "oversight_does_not_scale"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "oa:W4390833079",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "oa:W4294435850",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "corrigibility",
+   "paper": "oa:W7222561363",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 1,
+   "mech": "value_learning",
+   "paper": "oa:W7163342836",
+   "verdict": "supports",
+   "obj": "distribution_shift"
+  },
+  {
+   "round": 2,
+   "mech": "formal_verification",
+   "paper": "oa:W2463389769",
+   "verdict": "refutes",
+   "obj": "interpretability_limits"
+  },
+  {
+   "round": 2,
+   "mech": "formal_verification",
+   "paper": "arxiv:2511.21779",
+   "verdict": "supports",
+   "obj": "ai_collusion"
+  },
+  {
+   "round": 2,
+   "mech": "monitoring_tripwires",
+   "paper": "oa:W7127335002",
+   "verdict": "supports",
+   "obj": "shutdown_corrigibility_problem"
+  },
+  {
+   "round": 2,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W4390833079",
+   "verdict": "refutes",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 2,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7224442449",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 2,
+   "mech": "multi_agent_checks",
+   "paper": "oa:W7132853319",
+   "verdict": "supports",
+   "obj": "deceptive_alignment"
+  },
+  {
+   "round": 2,
+   "mech": "control_boxing",
+   "paper": "oa:W4281572676",
+   "verdict": "supports",
+   "obj": "oversight_does_not_scale"
+  }
+ ],
+ "hyps": {
+  "rules_constitution=>verification_intractable": {
+   "mech": "rules_constitution",
+   "obj": "verification_intractable",
+   "status": "pending",
+   "formed_round": 0,
+   "trigger": "mismatch",
+   "example": "LLMs Gaming Verifiers: RLVR can Lead to Reward Hacking",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "interpretability=>interpretability_limits": {
+   "mech": "interpretability",
+   "obj": "interpretability_limits",
+   "status": "validated",
+   "formed_round": 0,
+   "trigger": "predicted",
+   "example": "Terminal Superintelligence and the Disappearance of Agency",
+   "evidence": [
+    {
+     "round": 0,
+     "paper": "arxiv:2511.21779",
+     "verdict": "refutes"
+    },
+    {
+     "round": 1,
+     "paper": "oa:W7118084658",
+     "verdict": "refutes"
+    }
+   ],
+   "history": [
+    [
+     1,
+     "pending",
+     "validated"
+    ]
+   ],
+   "n_refute": 2,
+   "n_support": 0,
+   "n_rounds": 2
+  },
+  "interpretability=>deceptive_alignment": {
+   "mech": "interpretability",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "predicted",
+   "example": "The Alignment Problem from a Deep Learning Perspective",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "interpretability=>oversight_does_not_scale": {
+   "mech": "interpretability",
+   "obj": "oversight_does_not_scale",
+   "status": "pending",
+   "formed_round": 1,
+   "trigger": "predicted",
+   "example": "From Immediacy to Mediation: Teleological Alignment, Human Origins, and the Problem of Misaligned In",
+   "evidence": [
+    {
+     "round": 1,
+     "paper": "oa:W7128133248",
+     "verdict": "refutes"
+    }
+   ],
+   "history": [],
+   "n_refute": 1,
+   "n_support": 0,
+   "n_rounds": 1
+  },
+  "formal_verification=>interpretability_limits": {
+   "mech": "formal_verification",
+   "obj": "interpretability_limits",
+   "status": "pending",
+   "formed_round": 2,
+   "trigger": "mismatch",
+   "example": "Superintelligence Cannot be Contained: Lessons from Computability Theory",
+   "evidence": [],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 0,
+   "n_rounds": 0
+  },
+  "multi_agent_checks=>deceptive_alignment": {
+   "mech": "multi_agent_checks",
+   "obj": "deceptive_alignment",
+   "status": "pending",
+   "formed_round": 2,
+   "trigger": "predicted",
+   "example": "Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training",
+   "evidence": [
+    {
+     "round": 2,
+     "paper": "oa:W7224442449",
+     "verdict": "supports"
+    },
+    {
+     "round": 2,
+     "paper": "oa:W7132853319",
+     "verdict": "supports"
+    }
+   ],
+   "history": [],
+   "n_refute": 0,
+   "n_support": 2,
+   "n_rounds": 0
+  }
+ }
+}

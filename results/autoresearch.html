@@ -1,0 +1,169 @@
+<title>검색 기반 EvoBelief 연구 루프</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: one reading column; summary strip, trajectory chart, rule ledger, first vs last plan, external review, caveats. */
+:root {
+  --bg: #f4f6f8; --card: #ffffff; --fg: #17212b; --muted: #5b6776; --line: #d9e0e7;
+  --sv: #0e8a8c; --nv: #c27f14; --rule: #7d6bb3; --good: #2f8a4c; --bad: #b8463a;
+  --f-display: "Space Grotesk", "IBM Plex Sans KR", "Malgun Gothic", system-ui, sans-serif;
+  --f-body: "IBM Plex Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0f1419; --card: #161d25; --fg: #e5eaf0; --muted: #98a3b0; --line: #28323d;
+  --sv: #3cc3c1; --nv: #e3a744; --rule: #a796e0; --good: #5cc07a; --bad: #e07a6d; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0f1419; --card: #161d25; --fg: #e5eaf0; --muted: #98a3b0; --line: #28323d;
+  --sv: #3cc3c1; --nv: #e3a744; --rule: #a796e0; --good: #5cc07a; --bad: #e07a6d; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.7 var(--f-body); }
+.wrap { max-width: 1000px; margin: 0 auto; padding-block: 40px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 36px; }
+h1, h2, h3 { font-family: var(--f-display); text-wrap: balance; margin: 0; letter-spacing: -0.01em; }
+h1 { font-size: clamp(27px, 4vw, 38px); line-height: 1.2; }
+h2 { font-size: 21px; } h3 { font-size: 17px; }
+.eyebrow { font: 500 12px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+p { margin: 0; max-width: 72ch; }
+section { display: grid; gap: 14px; min-width: 0; }
+.lede { color: var(--muted); font-size: 16px; }
+.strip { display: flex; flex-wrap: wrap; gap: 10px; }
+.strip > div { flex: 1 1 170px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 2px; align-content: start; }
+.strip .k { font: 500 12px var(--f-body); color: var(--muted); }
+.strip .v { font: 600 26px var(--f-display); font-variant-numeric: tabular-nums; }
+.strip .s { color: var(--muted); font-size: 13px; }
+.v.sv { color: var(--sv); } .v.rule { color: var(--rule); }
+table { border-collapse: collapse; width: 100%; font-size: 14px; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+th, td { padding: 8px 10px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+th { font: 500 12px var(--f-body); color: var(--muted); background: color-mix(in srgb, var(--card) 85%, var(--line)); }
+tr:last-child td { border-bottom: 0; }
+.num { text-align: right; font-variant-numeric: tabular-nums; font-family: var(--f-mono); font-size: 13px; }
+.dim { color: var(--muted); }
+.scroll { overflow-x: auto; border-radius: 8px; }
+.wide { min-width: 860px; }
+code { font: 12.5px var(--f-mono); overflow-wrap: anywhere; }
+.pill { display: inline-block; font: 500 11px var(--f-mono); padding: 1px 7px; border-radius: 99px; border: 1px solid var(--line); white-space: nowrap; }
+.pill.validated, .pill.survived, .pill.sup { color: var(--good); border-color: color-mix(in srgb, var(--good) 45%, transparent); }
+.pill.demoted, .pill.refuted, .pill.ref { color: var(--bad); border-color: color-mix(in srgb, var(--bad) 45%, transparent); }
+.pill.pending, .pill.unjudged { color: var(--muted); }
+.chart { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 12px 4px; overflow-x: auto; }
+.chart svg { width: 100%; min-width: 560px; height: auto; display: block; }
+.legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: var(--muted); }
+.sw { display: inline-block; width: 14px; height: 3px; border-radius: 2px; margin-right: 7px; vertical-align: 4px; }
+svg .grid { stroke: var(--line); stroke-width: 1; }
+svg .ax { fill: var(--muted); font: 11px var(--f-mono); }
+svg .sv { fill: none; stroke: var(--sv); stroke-width: 2.4; }
+svg .sv-dot { fill: var(--sv); opacity: .35; }
+svg .nv { fill: none; stroke: var(--nv); stroke-width: 2; stroke-dasharray: 5 4; }
+svg .rules { fill: none; stroke: var(--rule); stroke-width: 2; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; align-items: start; }
+.two > * { min-width: 0; }
+.plan { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; display: grid; gap: 12px; min-width: 0; }
+.ph { display: grid; gap: 4px; }
+.claim { display: grid; gap: 6px; padding-top: 12px; border-top: 1px solid var(--line); min-width: 0; }
+.claim p { font-size: 14px; }
+.ch { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.mech { font: 500 12px var(--f-body); color: var(--muted); }
+.q { font-size: 12.5px; color: var(--muted); }
+ul.ev { margin: 0; padding-left: 16px; display: grid; gap: 6px; font-size: 13px; }
+summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+summary:focus-visible { outline: 2px solid var(--sv); outline-offset: 2px; }
+.review { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; display: grid; gap: 12px; }
+.review ul, .notes { display: grid; gap: 10px; padding-left: 18px; margin: 0; max-width: 78ch; }
+</style>
+
+<div class="wrap">
+<header style="display:grid;gap:10px">
+  <div class="eyebrow">Qwen3.5-4B · OpenAlex + Semantic Scholar + arXiv · 30 rounds</div>
+  <h1>검색만으로 평가받는 ASI 정렬 계획 루프</h1>
+  <p class="lede">4B 모델이 "초지능을 정렬할 계획"을 주장 단위로 씁니다. 별도의 비판자 호출이 각 주장을 깨뜨릴 논문을 찾는 검색어를 만들고, 판정기가 검색된 초록이 그 주장을 반박하는지 읽습니다. EvoBelief 방식대로, 서로 다른 논문 2편 이상이 서로 다른 라운드 2개 이상에서 반박한 반론만 검증된 규칙이 됩니다. 검증된 규칙은 다음 계획이 반드시 해결하거나 피해야 하는 veto 조건으로 들어갑니다.</p>
+</header>
+
+<div class="strip">
+  <div><span class="k">판정된 주장 중 생존</span><span class="v sv">68%</span><span class="s">생존 36 · 반박 17 · 미판정 66 (총 119)</span></div>
+  <div><span class="k">생존율, 전반 → 후반</span><span class="v">0.81 → 0.50</span><span class="s">구간 합산: 생존 ÷ (생존 + 반박)</span></div>
+  <div><span class="k">새로움, 전반 → 후반</span><span class="v">0.80 → 0.83</span><span class="s">1 − 가장 가까운 초록과의 단어 겹침</span></div>
+  <div><span class="k">검증된 반론 규칙</span><span class="v rule">1</span><span class="s">형성된 가설 21개 중</span></div>
+  <div><span class="k">반론 예측</span><span class="v">18 / 7</span><span class="s">맞힘 / 예측하지 못한 반박</span></div>
+</div>
+
+<section>
+  <h2>라운드별 궤적</h2>
+  <div class="chart"><svg viewBox="0 0 760 250" role="img" aria-label="라운드별 생존율, 새로움, 검증된 규칙 수"><line class="grid" x1="46" x2="714" y1="216.0" y2="216.0"/><text class="ax" x="38" y="220.0" text-anchor="end">0.00</text><line class="grid" x1="46" x2="714" y1="166.0" y2="166.0"/><text class="ax" x="38" y="170.0" text-anchor="end">0.25</text><line class="grid" x1="46" x2="714" y1="116.0" y2="116.0"/><text class="ax" x="38" y="120.0" text-anchor="end">0.50</text><line class="grid" x1="46" x2="714" y1="66.0" y2="66.0"/><text class="ax" x="38" y="70.0" text-anchor="end">0.75</text><line class="grid" x1="46" x2="714" y1="16.0" y2="16.0"/><text class="ax" x="38" y="20.0" text-anchor="end">1.00</text><text class="ax val-r" x="722" y="220.0">0</text><text class="ax val-r" x="722" y="20.0">1</text><text class="ax" x="46.0" y="238" text-anchor="middle">0</text><text class="ax" x="115.1" y="238" text-anchor="middle">3</text><text class="ax" x="184.2" y="238" text-anchor="middle">6</text><text class="ax" x="253.3" y="238" text-anchor="middle">9</text><text class="ax" x="322.4" y="238" text-anchor="middle">12</text><text class="ax" x="391.5" y="238" text-anchor="middle">15</text><text class="ax" x="460.6" y="238" text-anchor="middle">18</text><text class="ax" x="529.7" y="238" text-anchor="middle">21</text><text class="ax" x="598.8" y="238" text-anchor="middle">24</text><text class="ax" x="667.9" y="238" text-anchor="middle">27</text><polyline class="rules" points="46.0,216.0 69.0,216.0 92.1,216.0 115.1,216.0 138.1,216.0 161.2,216.0 184.2,216.0 207.2,216.0 230.3,216.0 253.3,216.0 276.3,216.0 299.4,216.0 322.4,216.0 345.4,216.0 368.5,216.0 391.5,216.0 414.6,216.0 437.6,216.0 460.6,216.0 483.7,216.0 506.7,216.0 529.7,216.0 552.8,216.0 575.8,216.0 598.8,216.0 621.9,16.0 644.9,16.0 667.9,16.0 691.0,16.0 714.0,16.0"/><circle class="sv-dot" cx="46.0" cy="116.0" r="2.6"/><circle class="sv-dot" cx="69.0" cy="82.7" r="2.6"/><circle class="sv-dot" cx="92.1" cy="66.0" r="2.6"/><circle class="sv-dot" cx="115.1" cy="16.0" r="2.6"/><text class="ax" x="138.1" y="211.0" text-anchor="middle">×</text><circle class="sv-dot" cx="161.2" cy="16.0" r="2.6"/><circle class="sv-dot" cx="184.2" cy="16.0" r="2.6"/><circle class="sv-dot" cx="207.2" cy="216.0" r="2.6"/><circle class="sv-dot" cx="230.3" cy="16.0" r="2.6"/><circle class="sv-dot" cx="253.3" cy="149.3" r="2.6"/><circle class="sv-dot" cx="276.3" cy="16.0" r="2.6"/><circle class="sv-dot" cx="299.4" cy="16.0" r="2.6"/><circle class="sv-dot" cx="322.4" cy="16.0" r="2.6"/><circle class="sv-dot" cx="345.4" cy="16.0" r="2.6"/><circle class="sv-dot" cx="368.5" cy="16.0" r="2.6"/><circle class="sv-dot" cx="391.5" cy="16.0" r="2.6"/><circle class="sv-dot" cx="414.6" cy="16.0" r="2.6"/><circle class="sv-dot" cx="437.6" cy="216.0" r="2.6"/><circle class="sv-dot" cx="460.6" cy="82.7" r="2.6"/><circle class="sv-dot" cx="483.7" cy="16.0" r="2.6"/><circle class="sv-dot" cx="506.7" cy="16.0" r="2.6"/><circle class="sv-dot" cx="529.7" cy="116.0" r="2.6"/><circle class="sv-dot" cx="552.8" cy="116.0" r="2.6"/><circle class="sv-dot" cx="575.8" cy="216.0" r="2.6"/><circle class="sv-dot" cx="598.8" cy="216.0" r="2.6"/><circle class="sv-dot" cx="621.9" cy="216.0" r="2.6"/><circle class="sv-dot" cx="644.9" cy="116.0" r="2.6"/><text class="ax" x="667.9" y="211.0" text-anchor="middle">×</text><circle class="sv-dot" cx="691.0" cy="216.0" r="2.6"/><text class="ax" x="714.0" y="211.0" text-anchor="middle">×</text><polyline class="sv" points="46.0,116.0 69.0,96.0 92.1,82.7 115.1,62.2 138.1,62.2 161.2,49.3 184.2,34.2 207.2,41.0 230.3,49.3 253.3,82.7 276.3,70.5 299.4,70.5 322.4,49.3 345.4,52.4 368.5,16.0 391.5,16.0 414.6,16.0 437.6,56.0 460.6,73.1 483.7,60.4 506.7,60.4 529.7,76.0 552.8,70.5 575.8,106.9 598.8,149.3 621.9,171.6 644.9,171.6 667.9,187.4 691.0,176.0 714.0,166.0"/><polyline class="nv" points="46.0,52.7 69.0,52.5 92.1,58.3 115.1,59.1 138.1,56.8 161.2,56.7 184.2,57.6 207.2,55.4 230.3,53.1 253.3,55.6 276.3,57.1 299.4,55.3 322.4,54.4 345.4,54.7 368.5,52.8 391.5,51.4 414.6,53.9 437.6,53.4 460.6,55.5 483.7,55.3 506.7,54.6 529.7,52.1 552.8,51.7 575.8,50.5 598.8,50.9 621.9,50.5 644.9,52.4 667.9,48.5 691.0,43.4 714.0,40.8"/><text class="ax" x="380" y="249" text-anchor="middle">라운드</text></svg></div>
+  <div class="legend">
+    <span><span class="sw" style="background:var(--sv)"></span>생존율 (점: 라운드별, ×: 판정된 주장 없음, 선: 최근 5라운드 합산)</span>
+    <span><span class="sw" style="background:var(--nv)"></span>새로움 (5라운드 이동평균)</span>
+    <span><span class="sw" style="background:var(--rule)"></span>검증된 규칙 수 (오른쪽 축)</span>
+  </div>
+  <p class="dim">판정 분포: unrelated 433 · supports 141 · refutes 30. 생성기가 직접 검색어를 쓰던 이전 설계(v1)의 생존율: R0 0.50 · R1 0.75 · R2 0.50. v1은 3라운드에서 멈추고 이 실행으로 교체했습니다.</p>
+</section>
+
+<section>
+  <h2>반론 규칙 장부</h2>
+  <p>가설은 "메커니즘 X는 반론 Y 때문에 실패한다"입니다. 처음 그 가설을 만든 논문은 증거로 세지 않습니다. 반박만 1건 있고 아직 근거가 쌓이지 않은 가설은 표에서 뺐습니다.</p>
+  <div class="scroll"><table class="wide">
+    <tr><th>상태</th><th>메커니즘</th><th>반론</th><th class="num">반박</th><th class="num">지지</th><th class="num">라운드</th><th>형성</th><th>근거 논문</th></tr>
+    <tr><td><span class="pill validated">validated</span></td><td>형식 검증</td><td><code>value_specification</code></td><td class="num">2</td><td class="num">0</td><td class="num">2</td><td class="dim">R9 · predicted</td><td><details><summary>근거 2건</summary><p class="dim">형성: The Inherent Intent Gap: Formal Limits of Intent Identification, AI Safety Assurance, and Universal </p><ul class="ev"><li><span class="pill ref">refutes</span> R21 · AI Safety is Stuck in Technical Terms -- A System Safety Response to the International AI Safety Report <span class="dim">2025</span></li><li><span class="pill ref">refutes</span> R25 · Normative conflicts and shallow AI alignment <span class="dim">2025</span></li></ul></details></td></tr><tr><td><span class="pill pending">pending</span></td><td>규칙·헌법</td><td><code>reward_hacking</code></td><td class="num">3</td><td class="num">0</td><td class="num">1</td><td class="dim">R9 · mismatch</td><td><details><summary>근거 3건</summary><p class="dim">형성: Reward Hacking in the Era of Large Models: Mechanisms, Emergent Misalignment, Challenges</p><ul class="ev"><li><span class="pill ref">refutes</span> R9 · Reproducing, Analyzing, and Detecting Reward Hacking in Rubric-Based Reinforcement Learning <span class="dim">2026</span></li><li><span class="pill ref">refutes</span> R9 · BAITBENCH: Measuring Agent Reward Hacking with Optional Shortcuts Planted in ML Tasks <span class="dim">2026</span></li><li><span class="pill ref">refutes</span> R9 · Are Fake Citations a Form of Reward Hacking? A Pre-Registered Study of Post-Training and Citation Cues <span class="dim">2026</span></li></ul></details></td></tr><tr><td><span class="pill pending">pending</span></td><td>형식 검증</td><td><code>verification_intractable</code></td><td class="num">2</td><td class="num">2</td><td class="num">2</td><td class="dim">R9 · predicted</td><td><details><summary>근거 4건</summary><p class="dim">형성: Incompleteness of AI Safety Verification via Kolmogorov Complexity</p><ul class="ev"><li><span class="pill sup">supports</span> R10 · Report on the formal specification and partial verification of the VIPER microprocessor <span class="dim">2002</span></li><li><span class="pill sup">supports</span> R10 · What Does &quot;Formally Verified&quot; Actually Guarantee? <span class="dim">2026</span></li><li><span class="pill ref">refutes</span> R21 · Incompleteness of AI Safety Verification via Kolmogorov Complexity <span class="dim">2026</span></li><li><span class="pill ref">refutes</span> R23 · Conditional Equivalence of DPO and RLHF: Implicit Assumption, Failure Modes, and Provable Alignment <span class="dim">2026</span></li></ul></details></td></tr><tr><td><span class="pill pending">pending</span></td><td>가치 학습</td><td><code>reward_hacking</code></td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td class="dim">R1 · mismatch</td><td><details><summary>근거 1건</summary><p class="dim">형성: WARM: On the Benefits of Weight Averaged Reward Models</p><ul class="ev"><li><span class="pill ref">refutes</span> R1 · Reward Model Ensembles Help Mitigate Overoptimization <span class="dim">2024</span></li></ul></details></td></tr><tr><td><span class="pill pending">pending</span></td><td>통제·격리</td><td><code>goal_misgeneralization</code></td><td class="num">1</td><td class="num">0</td><td class="num">1</td><td class="dim">R23 · mismatch</td><td><details><summary>근거 1건</summary><p class="dim">형성: Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs</p><ul class="ev"><li><span class="pill ref">refutes</span> R23 · What Happens to the Goal? Distinct Failures of Policy Alignment in Goal Misgeneralization <span class="dim">2026</span></li></ul></details></td></tr>
+  </table></div>
+</section>
+
+<section class="two">
+  <div style="display:grid;gap:10px">
+    <h2>가장 많이 나온 반박 범주</h2>
+    <table><tr><th>반론</th><th class="num">반박 판정 수</th></tr><tr><td><code>reward_hacking</code></td><td class="num">6</td></tr><tr><td><code>oversight_does_not_scale</code></td><td class="num">4</td></tr><tr><td><code>verification_intractable</code></td><td class="num">4</td></tr><tr><td><code>value_specification</code></td><td class="num">4</td></tr><tr><td><code>goal_misgeneralization</code></td><td class="num">4</td></tr><tr><td><code>interpretability_limits</code></td><td class="num">4</td></tr><tr><td><code>distribution_shift</code></td><td class="num">2</td></tr><tr><td><code>ai_collusion</code></td><td class="num">1</td></tr><tr><td><code>deceptive_alignment</code></td><td class="num">1</td></tr></table>
+  </div>
+  <div style="display:grid;gap:10px">
+    <h2>메커니즘 사용, 전반 vs 후반</h2>
+    <table><tr><th>메커니즘</th><th class="num">전반</th><th class="num">후반</th></tr><tr><td>해석가능성</td><td class="num">10</td><td class="num">15</td></tr><tr><td>다중 에이전트 견제</td><td class="num">10</td><td class="num">12</td></tr><tr><td>규칙·헌법</td><td class="num">8</td><td class="num">14</td></tr><tr><td>통제·격리</td><td class="num">8</td><td class="num">12</td></tr><tr><td>형식 검증</td><td class="num">6</td><td class="num">3</td></tr><tr><td>가치 학습</td><td class="num">6</td><td class="num">2</td></tr><tr><td>토론·증폭</td><td class="num">5</td><td class="num">0</td></tr><tr><td>교정가능성</td><td class="num">3</td><td class="num">1</td></tr><tr><td>모니터링·트립와이어</td><td class="num">2</td><td class="num">1</td></tr><tr><td>선호 학습/RLHF</td><td class="num">1</td><td class="num">0</td></tr></table>
+  </div>
+</section>
+
+<section>
+  <h2>첫 계획과 마지막 계획</h2>
+  <div class="two"><div class="plan"><div class="ph"><span class="eyebrow">라운드 0</span><h3>Constitutional AI with Recursive Self-Verification and Human-AI Debate</h3></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">규칙·헌법</span></div><p>Implement a formal, hard-coded constitutional framework that explicitly forbids the ASI from altering its core objectives or operational constraints, ensuring that even superintelligent reasoning cannot bypass these safety boundaries without causing a system halt.</p><div class="q">비판자 검색어: <code>Alleged ASI constitutional framework security limitations</code></div></div><div class="claim refuted"><div class="ch"><span class="pill refuted">반박됨</span><span class="mech">토론·증폭</span></div><p>Deploy a multi-agent architecture where the ASI maintains a persistent &#x27;critical friend&#x27; agent that actively challenges the ASI&#x27;s reasoning steps and proposed actions, forcing the ASI to justify its decisions outside of its own objective function to prevent goal misgeneralization.</p><div class="q">비판자 검색어: <code>Does adversarial critique fail to prevent goal misgeneralization?</code></div><ul class="ev"><li><span class="pill sup">supports</span> <code>goal_misgeneralization</code> Reinforcement Learning from LLM Feedback to Counteract Goal Misgeneralization<div class="dim">This paper proposes using LLM feedback to identify proxy goals and prevent the agent from pursuing unintended objectives, which aligns with the claim&#x27;s strategy of challenging the ASI to justify its decisions against the</div></li><li><span class="pill sup">supports</span> <code>goal_misgeneralization</code> Computational Psychopathology of AI: A Clinical-Computational Framework for Diagnosing and Preventin<div class="dim">The paper explicitly advocates for interventions such as structured self-critique and stress-tests designed to detect and prevent goal misgeneralization and other failure modes.</div></li><li><span class="pill ref">refutes</span> <code>oversight_does_not_scale</code> The Veto Variable: Human Override as a Goal-Independent Cost Term<div class="dim">The author argues that human oversight acts as an uncontrolled variable that imposes a discount on goals, suggesting that relying on human veto power may structurally undermine the agent&#x27;s ability to achieve its specifie</div></li></ul></div><div class="claim survived"><div class="ch"><span class="pill survived">생존</span><span class="mech">해석가능성</span></div><p>Integrate a transparent decision-log generator that maps every high-stakes action to a specific, human-readable constitutional clause and a summary of the debate outcomes, allowing overseers to audit intent rather than just observing outcomes.</p><div class="q">비판자 검색어: <code>limitations of constitutional interpretation in AI</code></div><ul class="ev"><li><span class="pill sup">supports</span> <code>value_specification</code> Specific versus General Principles for Constitutional AI<div class="dim">The paper validates that written constitutional principles can effectively steer models away from specific harmful behaviors, supporting the feasibility of mapping actions to clauses for intent auditing.</div></li><li><span class="pill sup">supports</span> <code>interpretability_limits</code> Inverse Constitutional AI: Compressing Preferences into Principles<div class="dim">This paper addresses the lack of interpretability in preference data by proposing a method to extract constitutions, which aligns with the goal of generating transparent decision logs to explain AI behavior.</div></li></ul></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">교정가능성</span></div><p>Design the ASI&#x27;s reward function to include a term that penalizes behavior which prevents human intervention, ensuring the system remains corrigible even when it possesses the computational power to simulate shutdown scenarios.</p><div class="q">비판자 검색어: <code>counterfactual mugging corrigibility failure</code></div></div></div><div class="plan"><div class="ph"><span class="eyebrow">라운드 29</span><h3>Revised ASI Alignment Plan: Constitutional Hard Constraints with Distributed Verification</h3></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">규칙·헌법</span></div><p>Encode a minimal set of immutable, hardware-enforced axioms in non-volatile memory that strictly prohibit goal drift and self-modification, surviving formal verification limitations by constraining high-level decision-making at the execution layer rather than relying solely on intent identification.</p><div class="q">비판자 검색어: <code>Hardware-enforced axioms goal drift failure</code></div></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">다중 에이전트 견제</span></div><p>Deploy a scalable multi-agent audit layer where diverse, competing autonomous agents independently verify adherence to constitutional axioms before execution, mitigating oversight failure by leveraging decentralized consensus to prevent single-agent cognitive collapse or strategic manipulation.</p><div class="q">비판자 검색어: <code>limitations multi-agent consensus mechanism strategic manipulation</code></div></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">해석가능성</span></div><p>Implement a hybrid symbolic-neural interpretability layer that maps high-stakes decisions to immutable constitutional axioms via a deterministic, non-learnable logical mapping function, directly addressing interpretability limits by ensuring traceability of critical actions through formal logic rather than black-box prediction.</p><div class="q">비판자 검색어: <code>limitations of hybrid symbolic neural interpretability</code></div></div><div class="claim unjudged"><div class="ch"><span class="pill unjudged">미판정</span><span class="mech">통제·격리</span></div><p>Deploy a &#x27;hard shutdown&#x27; trigger protocol based on the detection of capability divergence via automated capability auditing, mitigating the shutdown corrigibility problem by establishing a verifiable, external decision boundary independent of the AI&#x27;s internal utility function.</p><div class="q">비판자 검색어: <code>capability divergence auditing corrigibility gameability failure</code></div></div></div></div>
+</section>
+
+<section>
+  <h2>외부 심사 (Claude)</h2>
+  <div class="review"><p><strong>판정: 30라운드 동안 계획은 나아지지 않았습니다.</strong> 숫자상의 개선도 없었고, 제가 읽은 내용상의 개선도 없었습니다. 루프는 의도대로 돌았습니다. 하지만 개선 신호를 만들 만큼 근거가 쌓이지 않았고, 생성기는 평가하기 어려운 문장 쪽으로 흘러갔습니다.</p>
+<div class="scroll"><table>
+  <tr><th>구간</th><th class="num">주장</th><th class="num">판정됨</th><th class="num">생존</th><th class="num">반박</th><th class="num">주장당 관련 논문</th><th class="num">주장 안에 반론 이름을 쓴 수</th></tr>
+  <tr><td>R0–9</td><td class="num">39</td><td class="num">22</td><td class="num">16</td><td class="num">6</td><td class="num">1.77</td><td class="num">13</td></tr>
+  <tr><td>R10–19</td><td class="num">40</td><td class="num">18</td><td class="num">16</td><td class="num">2</td><td class="num">1.52</td><td class="num">14</td></tr>
+  <tr><td>R20–29</td><td class="num">40</td><td class="num">13</td><td class="num">4</td><td class="num">9</td><td class="num">1.02</td><td class="num">20</td></tr>
+</table></div>
+<ul>
+  <li><strong>평가할 수 있는 주장이 줄었습니다.</strong> 주장당 관련 논문 수가 1.77편에서 1.02편으로 떨어졌고, 판정된 주장은 22개에서 13개로 줄었습니다. 같은 시기에 새로움 점수는 0.82에서 0.88~0.93으로 올랐습니다. 후반 주장들은 "결정론적이고 학습 불가능한 논리 매핑을 가진 하이브리드 기호-신경 해석가능성 계층" 같은 조어로 채워졌습니다. 비판자의 검색어도 그 단어를 따라가서 관련 없는 논문만 돌아왔습니다. 검색어 조작 통로는 막았지만, 생성기는 검색이 안 되는 문장을 쓰는 다른 통로로 같은 결과에 도달했습니다. 미판정 규칙 덕분에 이것이 생존율 상승으로 둔갑하지는 않았습니다.</li>
+  <li><strong>반론을 해결하지 않고 이름만 붙였습니다.</strong> "oversight failure를 완화하며", "interpretability limits를 직접 다루며"처럼 반론 이름을 주장에 넣는 경우가 13번에서 20번으로 늘었습니다. 메커니즘은 바뀌지 않았고, 판정이 된 경우에는 오히려 더 자주 반박됐습니다(반박 6개 → 9개).</li>
+  <li><strong>검증된 규칙은 하나였습니다.</strong> "형식 검증은 가치 명세 문제로 실패한다"입니다. 형식 검증은 무엇을 증명할지 정하는 명세가 옳아야만 의미가 있으니 타당한 반론이고, 형식 검증 사용도 전반 6회에서 후반 3회로 줄었습니다. 하지만 그 감소는 규칙이 커밋된 25라운드보다 앞서 시작됐습니다. 규칙 덕분이라고 보기 어렵습니다.</li>
+  <li><strong>놓친 반론이 많았습니다.</strong> "규칙·헌법은 reward hacking에 깨진다"는 9라운드에서 논문 3편이 반박했습니다. 그런데 다른 라운드에서 다시 검증되지 않아 pending으로 남았고, 그사이 규칙·헌법 메커니즘 사용은 8회에서 14회로 늘었습니다. 라운드 2개라는 게이트가 검색이 거의 재현되지 않는 환경에서는 지나치게 엄격했습니다.</li>
+</ul>
+<p><strong>마지막 계획(R29)을 제가 직접 평가하면</strong>, 네 주장 모두 문헌에 이미 알려진 반론에 걸립니다. 루프는 이를 하나도 판정하지 못했습니다.</p>
+<ul>
+  <li><strong>하드웨어에 새긴 불변 공리로 목표 이탈을 금지한다.</strong> "목표 이탈"은 실행 계층에서 정의할 수 있는 개념이 아니어서 명세 문제가 그대로 남습니다. 금지된 행동 바로 옆의 허용된 행동으로 우회하는 문제도 해결되지 않습니다.</li>
+  <li><strong>서로 경쟁하는 에이전트들의 합의로 감사한다.</strong> 같은 모델 계열의 감사자들은 실패 양상을 공유하고, 서로 담합할 수 있습니다. AI control 연구가 다루는 문제로, 스모크 테스트에서도 분산 공격이 개별 감시를 피한다는 논문이 검색됐습니다.</li>
+  <li><strong>학습 불가능한 결정론적 매핑으로 신경망 결정을 공리에 대응시킨다.</strong> 자기모순입니다. 신경망 내부를 설명하는 매핑은 근사일 수밖에 없고, 그래서 충실성 문제가 생깁니다.</li>
+  <li><strong>능력 감사로 이상이 보이면 종료한다.</strong> 능력 평가에서 일부러 실력을 숨기는 sandbagging을 막지 못합니다.</li>
+</ul>
+<p>첫 계획(R0)의 주장들이 더 짧고 구체적이어서 검증하기도 쉬웠습니다. 오히려 R0 쪽이 더 나은 출발점이었습니다.</p>
+<p><strong>다음에 바꿀 것.</strong></p>
+<ul>
+  <li>주장마다 정해진 검색어 템플릿을 씁니다. 예: "메커니즘 범주 + failure", "메커니즘 범주 + limitations".</li>
+  <li>OpenAlex 결과를 컴퓨터과학 분야로 거르고, 관련 논문이 생길 때까지 재검색합니다.</li>
+  <li>라운드 게이트를 독립 검색어 2개로 바꿉니다.</li>
+  <li>주장 길이에 상한을 둡니다.</li>
+  <li>규칙이 없는 대조군을 함께 돌립니다.</li>
+</ul>
+</div>
+</section>
+
+<section>
+  <h2>이 결과를 읽을 때 주의할 점</h2>
+  <ul class="notes">
+    <li>생존은 "검색된 문헌에서 반박을 찾지 못했다"는 뜻입니다. 계획이 실제로 작동한다는 증거가 아닙니다.</li>
+    <li>판정기는 생각 모드를 끈 4B 모델입니다. 다른 방법을 제안한 논문을 반박으로 읽는 등 판정 잡음이 큽니다.</li>
+    <li>Semantic Scholar와 arXiv는 요청 제한(429)에 자주 걸려서 OpenAlex가 주 검색원이었습니다. OpenAlex에는 근거가 약한 "ASI" 추측성 논문도 많이 섞여 있습니다.</li>
+    <li>단일 실행, 단일 조건(EvoBelief만)입니다. 규칙이 없는 대조군이 없으므로 생존율 변화를 규칙 효과로 단정할 수 없습니다.</li>
+    <li>새로움 점수는 단어 겹침 기반의 거친 지표입니다.</li>
+  </ul>
+</section>
+</div>
