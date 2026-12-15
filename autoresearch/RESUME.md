@@ -1,13 +1,14 @@
 # Search-only EvoBelief research loop: how to resume
 
 Everything is checkpointed, so a shutdown loses at most the round in progress.
+Run these from the repository root, inside WSL2 or Linux.
 
 1. Finish the model download (resumes where it stopped):
-   wsl -d Ubuntu-22.04 -- bash /mnt/c/Users/GCU/Downloads/rsi_wm-ppo/tools/dl_qwen35.sh
+   bash tools/dl_qwen35.sh
 2. Start the server (Qwen3.5-4B, text only, port 8000):
-   wsl -d Ubuntu-22.04 -- bash /mnt/c/Users/GCU/Downloads/rsi_wm-ppo/tools/serve35.sh
+   bash tools/serve35.sh
 3. Run or resume the loop (30 rounds by default):
-   wsl -d Ubuntu-22.04 -- bash /mnt/c/Users/GCU/Downloads/rsi_wm-ppo/tools/run_research.sh 30
+   bash tools/run_research.sh 30
 
 Files:
 - runs/autoresearch/state.json        checkpoint (rounds, ledger, hypotheses), rewritten after every round

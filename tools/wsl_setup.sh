@@ -2,7 +2,7 @@
 # One-shot WSL2 (Ubuntu 22.04) setup: two Python envs (vLLM server / ALFWorld agent), ALFWorld data, local copies of
 # the base model and the WM-PPO adapters on the Linux filesystem (faster loading than /mnt/c).
 set -euo pipefail
-WIN=/mnt/c/Users/GCU/Downloads/rsi_wm-ppo
+WIN=$(cd "$(dirname "$0")/.." && pwd)   # repository root
 W=$HOME/rsi
 mkdir -p "$W"
 log() { echo "[$(date +%H:%M:%S)] $*"; }
